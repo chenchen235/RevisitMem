@@ -99,8 +99,8 @@
         <img src="assets/teaser.png" alt="Revisit Memory Paradigm Comparison and Results" />
         <figcaption>
           <strong>External per-place memory transforms continuous satellite monitoring.</strong>
-          (a) Existing continual monitoring paradigms fail in three ways: single-date segmentation buries 0.4% new roofs among standing buildings, stateless change detection suffers cross-revisit amnesia (16.4%–39.3% repeat reports), and weight TTA or dense feature caches either lack per-building capacity (≤0.15 pts) or lock state to one backbone.
-          (b) Revisit Memory decouples a cumulative long-term map <em>M<sub>t−1</sub></em> (31.7 KB/tile) and 3-month evidence window <em>E<sub>t−1</sub></em> outside fixed weights, raising P@1 and P@5 across ResNet-18 U-Net, DOFA, and DINOv3 on 33 SpaceNet 7 test regions.
+          (a) Comparison of revisit monitoring paradigms on monthly PlanetScope imagery: stateless change detection repeatedly flags standing roofs (16.4%–39.3% repeats) and test-time adaptation updates per-place weights without recording individual structures (≤0.15 pts), whereas Revisit Memory maintains a cumulative long-term map <em>M<sub>t−1</sub></em> and three-month evidence window <em>E<sub>t−1</sub></em> outside fixed weights.
+          (b) Top-1 (P@1) and top-5 (P@5) report precision across ResNet-18 U-Net, DOFA, and DINOv3 on 33 SpaceNet 7 test regions under identical candidates and budgets.
         </figcaption>
       </figure>
     </div>
