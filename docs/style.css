@@ -1,16 +1,19 @@
 /* Revisit Memory — Clean Editorial Academic Project Page */
 :root {
-  --blue: #2f6db5;
-  --blue-dark: #204f88;
+  --blue: #2b5b8c;
+  --blue-dark: #1d436b;
   --blue-soft: #eaf2fb;
-  --blue-tint: #dce9f5;
-  --orange: #d9822b;
-  --red: #c0392b;
-  --red-soft: #fdf2f2;
+  --blue-tint: #dceaf7;
+  --orange: #b85d3b;
+  --red: #8b1a22;
+  --red-soft: #fcf2f2;
+  --green: #185a37;
+  --mint: #e8fcf0;
+  --mint-border: #78c89b;
   --ink: #161b22;
   --ink-muted: #525f72;
   --bg: #ffffff;
-  --bg-alt: #f6f8fb;
+  --bg-alt: #f7f8fa;
   --border: #dfe6ef;
   --radius: 14px;
   --shadow: 0 8px 30px rgba(22, 27, 34, 0.06);
@@ -101,7 +104,8 @@ body {
   font-weight: 600;
   letter-spacing: 0.02em;
 }
-.pill-blue { background: var(--blue-soft); color: var(--blue-dark); border: 1px solid #c9ddf2; }
+.pill-blue { background: var(--blue-tint); color: var(--blue-dark); border: 1px solid #b9d2eb; }
+.pill-mint { background: var(--mint); color: var(--green); border: 1px solid var(--mint-border); }
 .pill-soft { background: #f2f4f8; color: var(--ink-muted); border: 1px solid var(--border); }
 
 .paper-title {

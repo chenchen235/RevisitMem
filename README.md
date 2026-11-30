@@ -2,8 +2,8 @@
 
 # Revisit Memory: External Spatial State for New-Building Detection in Satellite Time Series
 
-[![Project Page](https://img.shields.io/badge/Project-Website-2F6DB5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chenchen235.github.io/revisit-memory/)
-[![Paper](https://img.shields.io/badge/Paper-IEEE%20TGRS-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white)](#citation)
+[![Project Page](https://img.shields.io/badge/Project-Website-2B5B8C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chenchen235.github.io/revisit-memory/)
+[![Paper](https://img.shields.io/badge/Paper-Preprint-8B1A22?style=for-the-badge&logo=arxiv&logoColor=white)](#citation)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](pyproject.toml)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.1%2B-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](requirements.txt)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2E8B57?style=for-the-badge)](LICENSE)
@@ -221,7 +221,7 @@ If you find **Revisit Memory** useful in your research, please consider citing:
 @article{revisitmemory2026,
   title   = {Revisit Memory: External Spatial State for New-Building Detection in Satellite Time Series},
   author  = {Author Names},
-  journal = {IEEE Transactions on Geoscience and Remote Sensing},
+  journal = {Preprint},
   year    = {2026}
 }
 ```

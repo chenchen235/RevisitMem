@@ -34,8 +34,8 @@
   <section id="top" class="hero">
     <div class="container">
       <div class="venue-row">
-        <span class="pill pill-blue">IEEE TGRS Manuscript</span>
-        <span class="pill pill-soft">Earth Observation · External Spatial Memory</span>
+        <span class="pill pill-blue">Preprint · Under Review</span>
+        <span class="pill pill-mint">Earth Observation · External Spatial Memory</span>
       </div>
 
       <h1 class="paper-title">
@@ -99,8 +99,8 @@
         <img src="assets/teaser.png" alt="Revisit Memory Paradigm Comparison and Results" />
         <figcaption>
           <strong>External per-place memory transforms continuous satellite monitoring.</strong>
-          (a) Stateless change detectors suffer cross-revisit amnesia and waste 16.4%–39.3% of analyst budgets on repeat reports, while test-time adaptation fails to store thousands of discrete buildings in network weights (≤0.15 pts gain). Revisit Memory decouples a cumulative long-term map <em>M<sub>t−1</sub></em> and a 3-month evidence window <em>E<sub>t−1</sub></em> outside fixed weights.
-          (b) Identical candidate pools across ResNet-18 U-Net, DOFA, and DINOv3 on 33 SpaceNet 7 test regions.
+          (a) Existing continual monitoring paradigms fail in three ways: single-date segmentation buries 0.4% new roofs among standing buildings, stateless change detection suffers cross-revisit amnesia (16.4%–39.3% repeat reports), and weight TTA or dense feature caches either lack per-building capacity (≤0.15 pts) or lock state to one backbone.
+          (b) Revisit Memory decouples a cumulative long-term map <em>M<sub>t−1</sub></em> (31.7 KB/tile) and 3-month evidence window <em>E<sub>t−1</sub></em> outside fixed weights, raising P@1 and P@5 across ResNet-18 U-Net, DOFA, and DINOv3 on 33 SpaceNet 7 test regions.
         </figcaption>
       </figure>
     </div>
@@ -551,7 +551,7 @@
         <pre id="bib-content"><code>@article{revisitmemory2026,
   title   = {Revisit Memory: External Spatial State for New-Building Detection in Satellite Time Series},
   author  = {Author Names},
-  journal = {IEEE Transactions on Geoscience and Remote Sensing},
+  journal = {Preprint},
   year    = {2026}
 }</code></pre>
       </div>
