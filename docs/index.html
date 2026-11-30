@@ -96,7 +96,7 @@
 
       <!-- Teaser Card -->
       <figure class="figure-card teaser-card">
-        <img src="assets/teaser.png?v=3" alt="Revisit Memory Paradigm Comparison and Results" />
+        <img src="assets/teaser.png?v=5" alt="Revisit Memory Paradigm Comparison and Results" />
         <figcaption>
           <strong>External per-place memory transforms continuous satellite monitoring.</strong>
           (a) Existing monitoring paradigms on monthly PlanetScope imagery: single-date segmentation buries rare new roofs (0.4% base rate; P@1 10.6%), stateless change detection repeatedly flags standing roofs (16.4%–39.3% repeats), and weight TTA or dense feature caches either fail to retain individual structures (≤0.15 pts) or lock memory to one backbone.
@@ -167,7 +167,7 @@
       </div>
 
       <figure class="figure-card">
-        <img src="assets/framework.png?v=4" alt="Revisit Memory five-step online architecture" />
+        <img src="assets/framework.png?v=5" alt="Revisit Memory five-step online architecture" />
         <figcaption>
           <strong>Revisit Memory overview during revisit <em>t</em>.</strong>
           A replaceable building extractor produces candidates <em>C<sub>t</sub></em> and calibrated roof quality <em>q(c)</em>. Reading cumulative map <em>M<sub>t−1</sub></em> yields novelty <em>n<sub>t</sub>(c)</em> (Eq. 1); a replaceable change scorer compares <em>x<sub>t</sub></em> with recent images <em>E<sub>t−1</sub></em> for multi-lag confirmation <em>p(c)</em> (Eq. 2). Lexicographic ranking emits top-<em>K</em> reports <em>R<sub>t</sub></em> (Eq. 3), and newly admitted outlines plus <em>x<sub>t</sub></em> update memory online (Eq. 4).
@@ -484,7 +484,7 @@
       </div>
 
       <figure class="figure-card">
-        <img src="assets/storage.png?v=3" alt="Per-place storage scalability and precision-storage trade-off" />
+        <img src="assets/storage.png?v=5" alt="Per-place storage scalability and precision-storage trade-off" />
         <figcaption>
           <strong>Storage scalability across all 33 SpaceNet 7 test regions (594.9 km², 23.7 months).</strong>
           (a) Log-scale per-tile footprint and global 10<sup>6</sup> km² urban projection.
@@ -503,7 +503,7 @@
       </div>
 
       <figure class="figure-card">
-        <img src="assets/qualitative_sn7.png?v=3" alt="Four-method qualitative comparison on SpaceNet 7" />
+        <img src="assets/qualitative_sn7.png?v=5" alt="Four-method qualitative comparison on SpaceNet 7" />
         <figcaption>
           <strong>Four consecutive monthly PlanetScope acquisitions (SpaceNet 7 region L15-1289E-1169N).</strong>
           Current image alone (0/10), ContUrbanCD (6/10, 2 repeats), and FC-Siam-diff (8/10, rank-1 repeat) waste slots on previously flagged structures, while Revisit Memory achieves 9/10 correct with zero repeats (57/240 across all scored months).
@@ -511,7 +511,7 @@
       </figure>
 
       <figure class="figure-card">
-        <img src="assets/qualitative_tscd.png?v=3" alt="Zero-shot WorldView-2 TSCD transfer" />
+        <img src="assets/qualitative_tscd.png?v=5" alt="Zero-shot WorldView-2 TSCD transfer" />
         <figcaption>
           <strong>Zero-shot cross-sensor transfer from 4 m PlanetScope to 0.5 m WorldView-2 (Chengdu TSCD).</strong>
           Without retraining or tuning, reading same-place history accurately localizes newly constructed building complexes matching ground truth, whereas reading other-place history yields spurious clutter.
@@ -519,7 +519,7 @@
       </figure>
 
       <figure class="figure-card">
-        <img src="assets/ablation.png?v=3" alt="Ablation, look-back synergy, threshold sensitivity and per-region scatter" />
+        <img src="assets/ablation.png?v=5" alt="Ablation, look-back synergy, threshold sensitivity and per-region scatter" />
         <figcaption>
           <strong>Mechanism ablations and look-back synergy.</strong>
           (a) Error composition across ablations and aligned warm-start.
@@ -530,7 +530,7 @@
       </figure>
 
       <figure class="figure-card">
-        <img src="assets/curves.png" alt="Operating curves across report budgets K=1 to 100" />
+        <img src="assets/curves.png?v=5" alt="Operating curves across report budgets K=1 to 100" />
         <figcaption>
           <strong>Operating curves across report budgets <em>K</em> = 1 to 100.</strong>
           Revisit Memory leads precision across all operational budgets (<em>K</em> ≤ 20, shaded) and extends three-month detection rate to 41.4% R@100 with DINOv3.
