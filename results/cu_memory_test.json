@@ -1,0 +1,5215 @@
+{
+  "area": "test",
+  "tiles": 60,
+  "choice": {
+    "band": 4,
+    "monotone": false
+  },
+  "tables": {
+    "standard": {
+      "buildings": {
+        "f1": 0.5990137788835833,
+        "iou": 0.4275657889099307,
+        "precision": 0.6120115695472222,
+        "recall": 0.5865565963224495
+      },
+      "buildings_first_and_last": {
+        "f1": 0.5990962055572154,
+        "iou": 0.42764978432763007,
+        "precision": 0.6128437633116653,
+        "recall": 0.5859518969632881
+      },
+      "buildings_last": {
+        "f1": 0.6051344732587897,
+        "iou": 0.4338299726085785,
+        "precision": 0.6175082973484173,
+        "recall": 0.593246808459575
+      },
+      "change_consecutive": {
+        "f1": 0.41596126573302605,
+        "iou": 0.26259538781134373,
+        "precision": 0.44260922873782743,
+        "recall": 0.39233984742397326
+      },
+      "change_first_to_last": {
+        "f1": 0.5514515485085267,
+        "iou": 0.3806925118319198,
+        "precision": 0.5716600052030367,
+        "recall": 0.5326230664139967
+      }
+    },
+    "band4_free/joint": {
+      "buildings": {
+        "f1": 0.5948223125202766,
+        "iou": 0.42330754168686574,
+        "precision": 0.6169924016015493,
+        "recall": 0.5741902137217143
+      },
+      "buildings_first_and_last": {
+        "f1": 0.594570407283445,
+        "iou": 0.42305243205687726,
+        "precision": 0.6181491136857564,
+        "recall": 0.5727243837357748
+      },
+      "buildings_last": {
+        "f1": 0.6012030746228058,
+        "iou": 0.42980011159281584,
+        "precision": 0.6243620894662599,
+        "recall": 0.5797006543365008
+      },
+      "change_consecutive": {
+        "f1": 0.42676849101965775,
+        "iou": 0.27126871575071554,
+        "precision": 0.4652031818462108,
+        "recall": 0.39420002090082557
+      },
+      "change_first_to_last": {
+        "f1": 0.540122382264603,
+        "iou": 0.36997784999434125,
+        "precision": 0.5815005399911061,
+        "recall": 0.504241769864704
+      }
+    },
+    "band4_free/monthly": {
+      "buildings": {
+        "f1": 0.5915065715217864,
+        "iou": 0.41995692671485957,
+        "precision": 0.6168943014192602,
+        "recall": 0.5681258628328174
+      },
+      "buildings_first_and_last": {
+        "f1": 0.590779789716843,
+        "iou": 0.4192246076276018,
+        "precision": 0.6176920133754737,
+        "recall": 0.566114736463373
+      },
+      "buildings_last": {
+        "f1": 0.5966825233714234,
+        "iou": 0.4251942509865503,
+        "precision": 0.6237602842183994,
+        "recall": 0.5718578733806586
+      },
+      "change_consecutive": {
+        "f1": 0.41301559441031527,
+        "iou": 0.2602518291645397,
+        "precision": 0.4472985158287232,
+        "recall": 0.38361375274323334
+      },
+      "change_first_to_last": {
+        "f1": 0.5165664258514537,
+        "iou": 0.34822349638941535,
+        "precision": 0.5594886290633432,
+        "recall": 0.4797606980741263
+      }
+    }
+  },
+  "paper_table_2": {
+    "change_first_to_last": {
+      "f1": 0.551,
+      "iou": 0.381
+    },
+    "change_consecutive": {
+      "f1": 0.414,
+      "iou": 0.261
+    },
+    "buildings": {
+      "f1": 0.596,
+      "iou": 0.424
+    }
+  },
+  "minus_released_weights_used_the_authors_way": {
+    "band4_free/joint": {
+      "buildings": {
+        "difference": -0.004191466363306695,
+        "ci95": [
+          -0.008999044058129246,
+          0.000256352572804247
+        ],
+        "tiles_higher": 19,
+        "tiles_lower": 37,
+        "tiles": 60
+      },
+      "buildings_first_and_last": {
+        "difference": -0.0045257982737704205,
+        "ci95": [
+          -0.009642927049922251,
+          5.718262728565106e-05
+        ],
+        "tiles_higher": 19,
+        "tiles_lower": 37,
+        "tiles": 60
+      },
+      "buildings_last": {
+        "difference": -0.003931398635983907,
+        "ci95": [
+          -0.00967194666545718,
+          0.001191502806690622
+        ],
+        "tiles_higher": 21,
+        "tiles_lower": 35,
+        "tiles": 60
+      },
+      "change_consecutive": {
+        "difference": 0.010807225286631694,
+        "ci95": [
+          -0.011264718368256184,
+          0.02397085737186307
+        ],
+        "tiles_higher": 25,
+        "tiles_lower": 20,
+        "tiles": 60
+      },
+      "change_first_to_last": {
+        "difference": -0.011329166243923772,
+        "ci95": [
+          -0.03026044572267942,
+          0.009983855499887976
+        ],
+        "tiles_higher": 18,
+        "tiles_lower": 29,
+        "tiles": 60
+      }
+    },
+    "band4_free/monthly": {
+      "buildings": {
+        "difference": -0.007507207361796886,
+        "ci95": [
+          -0.014216787843510248,
+          -0.0018223511007416048
+        ],
+        "tiles_higher": 19,
+        "tiles_lower": 37,
+        "tiles": 60
+      },
+      "buildings_first_and_last": {
+        "difference": -0.00831641584037246,
+        "ci95": [
+          -0.015751075559930536,
+          -0.0022192314983435863
+        ],
+        "tiles_higher": 17,
+        "tiles_lower": 39,
+        "tiles": 60
+      },
+      "buildings_last": {
+        "difference": -0.008451949887366306,
+        "ci95": [
+          -0.01732822330719242,
+          -0.0013146900593224036
+        ],
+        "tiles_higher": 18,
+        "tiles_lower": 38,
+        "tiles": 60
+      },
+      "change_consecutive": {
+        "difference": -0.0029456713227107856,
+        "ci95": [
+          -0.027460187076726567,
+          0.012568674405502134
+        ],
+        "tiles_higher": 20,
+        "tiles_lower": 25,
+        "tiles": 60
+      },
+      "change_first_to_last": {
+        "difference": -0.034885122657073,
+        "ci95": [
+          -0.06561429052867544,
+          -0.0032613342782939394
+        ],
+        "tiles_higher": 18,
+        "tiles_lower": 29,
+        "tiles": 60
+      }
+    }
+  },
+  "verdict": {
+    "the_memory_helps": false,
+    "lower_bound": -0.011264718368256184,
+    "row": "band4_free/joint",
+    "rule": "F1 of the change between consecutive evaluation months, joint row minus the authors' way: the lower bound of the 95% interval (10,000 paired draws over tiles) is above 0"
+  },
+  "per_tile": {
+    "L15-0331E-1257N_1327_3160_13": {
+      "standard": {
+        "buildings": [
+          16972,
+          6147,
+          19680
+        ],
+        "buildings_first_and_last": [
+          6776,
+          2494,
+          7854
+        ],
+        "buildings_last": [
+          3413,
+          1300,
+          3944
+        ],
+        "change_consecutive": [
+          46,
+          114,
+          276
+        ],
+        "change_first_to_last": [
+          31,
+          125,
+          121
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          16113,
+          6020,
+          20539
+        ],
+        "buildings_first_and_last": [
+          6447,
+          2480,
+          8183
+        ],
+        "buildings_last": [
+          3295,
+          1378,
+          4062
+        ],
+        "change_consecutive": [
+          58,
+          371,
+          264
+        ],
+        "change_first_to_last": [
+          36,
+          383,
+          116
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          16252,
+          5953,
+          20400
+        ],
+        "buildings_first_and_last": [
+          6496,
+          2430,
+          8134
+        ],
+        "buildings_last": [
+          3295,
+          1303,
+          4062
+        ],
+        "change_consecutive": [
+          54,
+          222,
+          268
+        ],
+        "change_first_to_last": [
+          34,
+          236,
+          118
+        ]
+      }
+    },
+    "L15-0357E-1223N_1429_3296_13": {
+      "standard": {
+        "buildings": [
+          16476,
+          16628,
+          6616
+        ],
+        "buildings_first_and_last": [
+          6574,
+          6657,
+          2640
+        ],
+        "buildings_last": [
+          3302,
+          3347,
+          1324
+        ],
+        "change_consecutive": [
+          25,
+          42,
+          29
+        ],
+        "change_first_to_last": [
+          25,
+          42,
+          29
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          16328,
+          16974,
+          6764
+        ],
+        "buildings_first_and_last": [
+          6518,
+          6811,
+          2696
+        ],
+        "buildings_last": [
+          3277,
+          3456,
+          1349
+        ],
+        "change_consecutive": [
+          18,
+          119,
+          36
+        ],
+        "change_first_to_last": [
+          18,
+          119,
+          36
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          16389,
+          16881,
+          6703
+        ],
+        "buildings_first_and_last": [
+          6543,
+          6768,
+          2671
+        ],
+        "buildings_last": [
+          3285,
+          3414,
+          1341
+        ],
+        "change_consecutive": [
+          19,
+          68,
+          35
+        ],
+        "change_first_to_last": [
+          19,
+          68,
+          35
+        ]
+      }
+    },
+    "L15-0358E-1220N_1433_3310_13": {
+      "standard": {
+        "buildings": [
+          232,
+          4369,
+          480
+        ],
+        "buildings_first_and_last": [
+          94,
+          1756,
+          216
+        ],
+        "buildings_last": [
+          48,
+          885,
+          126
+        ],
+        "change_consecutive": [
+          2,
+          14,
+          48
+        ],
+        "change_first_to_last": [
+          2,
+          14,
+          36
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          274,
+          4986,
+          438
+        ],
+        "buildings_first_and_last": [
+          115,
+          1994,
+          195
+        ],
+        "buildings_last": [
+          62,
+          1049,
+          112
+        ],
+        "change_consecutive": [
+          9,
+          118,
+          41
+        ],
+        "change_first_to_last": [
+          6,
+          115,
+          32
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          273,
+          4861,
+          439
+        ],
+        "buildings_first_and_last": [
+          114,
+          1935,
+          196
+        ],
+        "buildings_last": [
+          61,
+          979,
+          113
+        ],
+        "change_consecutive": [
+          8,
+          27,
+          42
+        ],
+        "change_first_to_last": [
+          7,
+          24,
+          31
+        ]
+      }
+    },
+    "L15-0361E-1300N_1446_2989_13": {
+      "standard": {
+        "buildings": [
+          47045,
+          70089,
+          37020
+        ],
+        "buildings_first_and_last": [
+          19057,
+          28286,
+          14856
+        ],
+        "buildings_last": [
+          9887,
+          14364,
+          7500
+        ],
+        "change_consecutive": [
+          641,
+          526,
+          296
+        ],
+        "change_first_to_last": [
+          646,
+          513,
+          247
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          42555,
+          60084,
+          41510
+        ],
+        "buildings_first_and_last": [
+          17252,
+          24195,
+          16661
+        ],
+        "buildings_last": [
+          9002,
+          12281,
+          8385
+        ],
+        "change_consecutive": [
+          642,
+          525,
+          295
+        ],
+        "change_first_to_last": [
+          669,
+          468,
+          224
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          42905,
+          60770,
+          41160
+        ],
+        "buildings_first_and_last": [
+          17397,
+          24484,
+          16516
+        ],
+        "buildings_last": [
+          9068,
+          12422,
+          8319
+        ],
+        "change_consecutive": [
+          638,
+          491,
+          299
+        ],
+        "change_first_to_last": [
+          662,
+          445,
+          231
+        ]
+      }
+    },
+    "L15-0368E-1245N_1474_3210_13": {
+      "standard": {
+        "buildings": [
+          28951,
+          17051,
+          7084
+        ],
+        "buildings_first_and_last": [
+          11591,
+          6855,
+          2823
+        ],
+        "buildings_last": [
+          5822,
+          3526,
+          1385
+        ],
+        "change_consecutive": [
+          0,
+          262,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          262,
+          0
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          29071,
+          17480,
+          6964
+        ],
+        "buildings_first_and_last": [
+          11642,
+          7053,
+          2772
+        ],
+        "buildings_last": [
+          5855,
+          3621,
+          1352
+        ],
+        "change_consecutive": [
+          0,
+          355,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          299,
+          0
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          29095,
+          17536,
+          6940
+        ],
+        "buildings_first_and_last": [
+          11650,
+          7061,
+          2764
+        ],
+        "buildings_last": [
+          5855,
+          3615,
+          1352
+        ],
+        "change_consecutive": [
+          0,
+          277,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          249,
+          0
+        ]
+      }
+    },
+    "L15-0387E-1276N_1549_3087_13": {
+      "standard": {
+        "buildings": [
+          30283,
+          21226,
+          23775
+        ],
+        "buildings_first_and_last": [
+          12101,
+          8503,
+          9480
+        ],
+        "buildings_last": [
+          6277,
+          4370,
+          4809
+        ],
+        "change_consecutive": [
+          353,
+          403,
+          258
+        ],
+        "change_first_to_last": [
+          401,
+          355,
+          210
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          26287,
+          17275,
+          27771
+        ],
+        "buildings_first_and_last": [
+          10506,
+          6941,
+          11075
+        ],
+        "buildings_last": [
+          5438,
+          3541,
+          5648
+        ],
+        "change_consecutive": [
+          288,
+          297,
+          323
+        ],
+        "change_first_to_last": [
+          331,
+          254,
+          280
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          26736,
+          17642,
+          27322
+        ],
+        "buildings_first_and_last": [
+          10691,
+          7075,
+          10890
+        ],
+        "buildings_last": [
+          5543,
+          3615,
+          5543
+        ],
+        "change_consecutive": [
+          315,
+          303,
+          296
+        ],
+        "change_first_to_last": [
+          359,
+          259,
+          252
+        ]
+      }
+    },
+    "L15-0434E-1218N_1736_3318_13": {
+      "standard": {
+        "buildings": [
+          20,
+          308,
+          97
+        ],
+        "buildings_first_and_last": [
+          8,
+          123,
+          37
+        ],
+        "buildings_last": [
+          4,
+          62,
+          20
+        ],
+        "change_consecutive": [
+          0,
+          1,
+          13
+        ],
+        "change_first_to_last": [
+          0,
+          1,
+          13
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          0,
+          154,
+          117
+        ],
+        "buildings_first_and_last": [
+          0,
+          65,
+          45
+        ],
+        "buildings_last": [
+          0,
+          32,
+          24
+        ],
+        "change_consecutive": [
+          0,
+          7,
+          13
+        ],
+        "change_first_to_last": [
+          0,
+          5,
+          13
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          0,
+          161,
+          117
+        ],
+        "buildings_first_and_last": [
+          0,
+          65,
+          45
+        ],
+        "buildings_last": [
+          0,
+          32,
+          24
+        ],
+        "change_consecutive": [
+          0,
+          1,
+          13
+        ],
+        "change_first_to_last": [
+          0,
+          1,
+          13
+        ]
+      }
+    },
+    "L15-0457E-1135N_1831_3648_13": {
+      "standard": {
+        "buildings": [
+          52551,
+          25894,
+          26197
+        ],
+        "buildings_first_and_last": [
+          20993,
+          10395,
+          10494
+        ],
+        "buildings_last": [
+          10597,
+          5127,
+          5363
+        ],
+        "change_consecutive": [
+          0,
+          60,
+          455
+        ],
+        "change_first_to_last": [
+          16,
+          44,
+          439
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          51998,
+          25748,
+          26750
+        ],
+        "buildings_first_and_last": [
+          20782,
+          10354,
+          10705
+        ],
+        "buildings_last": [
+          10508,
+          5125,
+          5452
+        ],
+        "change_consecutive": [
+          0,
+          132,
+          455
+        ],
+        "change_first_to_last": [
+          21,
+          111,
+          434
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          52053,
+          25649,
+          26695
+        ],
+        "buildings_first_and_last": [
+          20801,
+          10302,
+          10686
+        ],
+        "buildings_last": [
+          10511,
+          5081,
+          5449
+        ],
+        "change_consecutive": [
+          0,
+          83,
+          455
+        ],
+        "change_first_to_last": [
+          17,
+          66,
+          438
+        ]
+      }
+    },
+    "L15-0487E-1246N_1950_3207_13": {
+      "standard": {
+        "buildings": [
+          40895,
+          9695,
+          10933
+        ],
+        "buildings_first_and_last": [
+          14086,
+          3835,
+          4540
+        ],
+        "buildings_last": [
+          9049,
+          2665,
+          2128
+        ],
+        "change_consecutive": [
+          3317,
+          2796,
+          651
+        ],
+        "change_first_to_last": [
+          3330,
+          2783,
+          558
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          40835,
+          11930,
+          10993
+        ],
+        "buildings_first_and_last": [
+          13948,
+          4109,
+          4678
+        ],
+        "buildings_last": [
+          9055,
+          3127,
+          2122
+        ],
+        "change_consecutive": [
+          3445,
+          3856,
+          523
+        ],
+        "change_first_to_last": [
+          3464,
+          3425,
+          424
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          40823,
+          11901,
+          11005
+        ],
+        "buildings_first_and_last": [
+          13964,
+          4169,
+          4662
+        ],
+        "buildings_last": [
+          9053,
+          3197,
+          2124
+        ],
+        "change_consecutive": [
+          3443,
+          3588,
+          525
+        ],
+        "change_first_to_last": [
+          3458,
+          3485,
+          430
+        ]
+      }
+    },
+    "L15-0506E-1204N_2027_3374_13": {
+      "standard": {
+        "buildings": [
+          3898,
+          2020,
+          3687
+        ],
+        "buildings_first_and_last": [
+          1558,
+          816,
+          1470
+        ],
+        "buildings_last": [
+          800,
+          406,
+          761
+        ],
+        "change_consecutive": [
+          0,
+          38,
+          94
+        ],
+        "change_first_to_last": [
+          18,
+          20,
+          76
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          4063,
+          2011,
+          3522
+        ],
+        "buildings_first_and_last": [
+          1622,
+          813,
+          1406
+        ],
+        "buildings_last": [
+          839,
+          402,
+          722
+        ],
+        "change_consecutive": [
+          0,
+          47,
+          94
+        ],
+        "change_first_to_last": [
+          17,
+          30,
+          77
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          4064,
+          2039,
+          3521
+        ],
+        "buildings_first_and_last": [
+          1621,
+          825,
+          1407
+        ],
+        "buildings_last": [
+          836,
+          409,
+          725
+        ],
+        "change_consecutive": [
+          0,
+          44,
+          94
+        ],
+        "change_first_to_last": [
+          17,
+          27,
+          77
+        ]
+      }
+    },
+    "L15-0544E-1228N_2176_3279_13": {
+      "standard": {
+        "buildings": [
+          23438,
+          16915,
+          84824
+        ],
+        "buildings_first_and_last": [
+          9379,
+          6760,
+          33916
+        ],
+        "buildings_last": [
+          4710,
+          3412,
+          16954
+        ],
+        "change_consecutive": [
+          0,
+          105,
+          33
+        ],
+        "change_first_to_last": [
+          0,
+          105,
+          33
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          22260,
+          14671,
+          86002
+        ],
+        "buildings_first_and_last": [
+          8917,
+          5875,
+          34378
+        ],
+        "buildings_last": [
+          4484,
+          2967,
+          17180
+        ],
+        "change_consecutive": [
+          0,
+          122,
+          33
+        ],
+        "change_first_to_last": [
+          0,
+          122,
+          33
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          22470,
+          14862,
+          85792
+        ],
+        "buildings_first_and_last": [
+          8998,
+          5949,
+          34297
+        ],
+        "buildings_last": [
+          4526,
+          3003,
+          17138
+        ],
+        "change_consecutive": [
+          0,
+          113,
+          33
+        ],
+        "change_first_to_last": [
+          0,
+          113,
+          33
+        ]
+      }
+    },
+    "L15-0566E-1185N_2265_3451_13": {
+      "standard": {
+        "buildings": [
+          0,
+          0,
+          0
+        ],
+        "buildings_first_and_last": [
+          0,
+          0,
+          0
+        ],
+        "buildings_last": [
+          0,
+          0,
+          0
+        ],
+        "change_consecutive": [
+          0,
+          0,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          0,
+          0
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          0,
+          0,
+          0
+        ],
+        "buildings_first_and_last": [
+          0,
+          0,
+          0
+        ],
+        "buildings_last": [
+          0,
+          0,
+          0
+        ],
+        "change_consecutive": [
+          0,
+          0,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          0,
+          0
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          0,
+          0,
+          0
+        ],
+        "buildings_first_and_last": [
+          0,
+          0,
+          0
+        ],
+        "buildings_last": [
+          0,
+          0,
+          0
+        ],
+        "change_consecutive": [
+          0,
+          0,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "L15-0571E-1075N_2287_3888_13": {
+      "standard": {
+        "buildings": [
+          91382,
+          49657,
+          51576
+        ],
+        "buildings_first_and_last": [
+          36560,
+          19876,
+          20763
+        ],
+        "buildings_last": [
+          18288,
+          9953,
+          10490
+        ],
+        "change_consecutive": [
+          9,
+          55,
+          224
+        ],
+        "change_first_to_last": [
+          9,
+          55,
+          224
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          76506,
+          35458,
+          66452
+        ],
+        "buildings_first_and_last": [
+          30603,
+          14185,
+          26720
+        ],
+        "buildings_last": [
+          15302,
+          7094,
+          13476
+        ],
+        "change_consecutive": [
+          0,
+          4,
+          233
+        ],
+        "change_first_to_last": [
+          0,
+          4,
+          233
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          83109,
+          41215,
+          59849
+        ],
+        "buildings_first_and_last": [
+          33244,
+          16502,
+          24079
+        ],
+        "buildings_last": [
+          16623,
+          8265,
+          12155
+        ],
+        "change_consecutive": [
+          0,
+          30,
+          233
+        ],
+        "change_first_to_last": [
+          0,
+          30,
+          233
+        ]
+      }
+    },
+    "L15-0577E-1243N_2309_3217_13": {
+      "standard": {
+        "buildings": [
+          32312,
+          24584,
+          21997
+        ],
+        "buildings_first_and_last": [
+          12902,
+          9827,
+          8796
+        ],
+        "buildings_last": [
+          6590,
+          4989,
+          4405
+        ],
+        "change_consecutive": [
+          254,
+          175,
+          38
+        ],
+        "change_first_to_last": [
+          278,
+          151,
+          14
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          29776,
+          21812,
+          24533
+        ],
+        "buildings_first_and_last": [
+          11876,
+          8715,
+          9822
+        ],
+        "buildings_last": [
+          6069,
+          4413,
+          4926
+        ],
+        "change_consecutive": [
+          231,
+          142,
+          61
+        ],
+        "change_first_to_last": [
+          255,
+          118,
+          37
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          30014,
+          22130,
+          24295
+        ],
+        "buildings_first_and_last": [
+          11977,
+          8842,
+          9721
+        ],
+        "buildings_last": [
+          6122,
+          4481,
+          4873
+        ],
+        "change_consecutive": [
+          242,
+          145,
+          50
+        ],
+        "change_first_to_last": [
+          266,
+          121,
+          26
+        ]
+      }
+    },
+    "L15-0586E-1127N_2345_3680_13": {
+      "standard": {
+        "buildings": [
+          61895,
+          58452,
+          20081
+        ],
+        "buildings_first_and_last": [
+          24784,
+          23389,
+          7898
+        ],
+        "buildings_last": [
+          12417,
+          11698,
+          3955
+        ],
+        "change_consecutive": [
+          45,
+          12,
+          381
+        ],
+        "change_first_to_last": [
+          45,
+          12,
+          35
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          61164,
+          57618,
+          20812
+        ],
+        "buildings_first_and_last": [
+          24469,
+          23109,
+          8213
+        ],
+        "buildings_last": [
+          12264,
+          11587,
+          4108
+        ],
+        "change_consecutive": [
+          141,
+          77,
+          285
+        ],
+        "change_first_to_last": [
+          51,
+          125,
+          29
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          61237,
+          57555,
+          20739
+        ],
+        "buildings_first_and_last": [
+          24509,
+          23043,
+          8173
+        ],
+        "buildings_last": [
+          12282,
+          11517,
+          4090
+        ],
+        "change_consecutive": [
+          78,
+          36,
+          348
+        ],
+        "change_first_to_last": [
+          49,
+          37,
+          31
+        ]
+      }
+    },
+    "L15-0595E-1278N_2383_3079_13": {
+      "standard": {
+        "buildings": [
+          25820,
+          20103,
+          26914
+        ],
+        "buildings_first_and_last": [
+          10127,
+          8013,
+          10959
+        ],
+        "buildings_last": [
+          5247,
+          4047,
+          5327
+        ],
+        "change_consecutive": [
+          33,
+          417,
+          29
+        ],
+        "change_first_to_last": [
+          39,
+          409,
+          23
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          25605,
+          16805,
+          27129
+        ],
+        "buildings_first_and_last": [
+          10003,
+          6684,
+          11083
+        ],
+        "buildings_last": [
+          5217,
+          3448,
+          5357
+        ],
+        "change_consecutive": [
+          35,
+          650,
+          27
+        ],
+        "change_first_to_last": [
+          35,
+          618,
+          27
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          25648,
+          16940,
+          27086
+        ],
+        "buildings_first_and_last": [
+          10029,
+          6735,
+          11057
+        ],
+        "buildings_last": [
+          5223,
+          3435,
+          5351
+        ],
+        "change_consecutive": [
+          37,
+          539,
+          25
+        ],
+        "change_first_to_last": [
+          37,
+          521,
+          25
+        ]
+      }
+    },
+    "L15-0614E-0946N_2459_4406_13": {
+      "standard": {
+        "buildings": [
+          103294,
+          99009,
+          48322
+        ],
+        "buildings_first_and_last": [
+          41254,
+          39670,
+          19311
+        ],
+        "buildings_last": [
+          21311,
+          19316,
+          10387
+        ],
+        "change_consecutive": [
+          165,
+          175,
+          2784
+        ],
+        "change_first_to_last": [
+          189,
+          141,
+          2706
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          99956,
+          88980,
+          51660
+        ],
+        "buildings_first_and_last": [
+          39919,
+          35676,
+          20646
+        ],
+        "buildings_last": [
+          20663,
+          17372,
+          11035
+        ],
+        "change_consecutive": [
+          228,
+          279,
+          2721
+        ],
+        "change_first_to_last": [
+          258,
+          219,
+          2637
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          100340,
+          89819,
+          51276
+        ],
+        "buildings_first_and_last": [
+          40069,
+          36007,
+          20496
+        ],
+        "buildings_last": [
+          20729,
+          17510,
+          10969
+        ],
+        "change_consecutive": [
+          208,
+          220,
+          2741
+        ],
+        "change_first_to_last": [
+          235,
+          167,
+          2660
+        ]
+      }
+    },
+    "L15-0632E-0892N_2528_4620_13": {
+      "standard": {
+        "buildings": [
+          0,
+          2092,
+          0
+        ],
+        "buildings_first_and_last": [
+          0,
+          841,
+          0
+        ],
+        "buildings_last": [
+          0,
+          431,
+          0
+        ],
+        "change_consecutive": [
+          0,
+          21,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          21,
+          0
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          0,
+          1169,
+          0
+        ],
+        "buildings_first_and_last": [
+          0,
+          474,
+          0
+        ],
+        "buildings_last": [
+          0,
+          257,
+          0
+        ],
+        "change_consecutive": [
+          0,
+          40,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          40,
+          0
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          0,
+          1214,
+          0
+        ],
+        "buildings_first_and_last": [
+          0,
+          492,
+          0
+        ],
+        "buildings_last": [
+          0,
+          262,
+          0
+        ],
+        "change_consecutive": [
+          0,
+          32,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          32,
+          0
+        ]
+      }
+    },
+    "L15-0683E-1006N_2732_4164_13": {
+      "standard": {
+        "buildings": [
+          19083,
+          15683,
+          12742
+        ],
+        "buildings_first_and_last": [
+          7643,
+          6190,
+          5107
+        ],
+        "buildings_last": [
+          4011,
+          3106,
+          2714
+        ],
+        "change_consecutive": [
+          172,
+          229,
+          576
+        ],
+        "change_first_to_last": [
+          273,
+          128,
+          451
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          17742,
+          14214,
+          14083
+        ],
+        "buildings_first_and_last": [
+          7100,
+          5641,
+          5650
+        ],
+        "buildings_last": [
+          3716,
+          2820,
+          3009
+        ],
+        "change_consecutive": [
+          190,
+          141,
+          558
+        ],
+        "change_first_to_last": [
+          246,
+          85,
+          478
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          18019,
+          14535,
+          13806
+        ],
+        "buildings_first_and_last": [
+          7219,
+          5748,
+          5531
+        ],
+        "buildings_last": [
+          3784,
+          2882,
+          2941
+        ],
+        "change_consecutive": [
+          181,
+          184,
+          567
+        ],
+        "change_first_to_last": [
+          262,
+          103,
+          462
+        ]
+      }
+    },
+    "L15-0760E-0887N_3041_4643_13": {
+      "standard": {
+        "buildings": [
+          73503,
+          64399,
+          36981
+        ],
+        "buildings_first_and_last": [
+          29338,
+          25759,
+          14825
+        ],
+        "buildings_last": [
+          14819,
+          12902,
+          7468
+        ],
+        "change_consecutive": [
+          59,
+          366,
+          372
+        ],
+        "change_first_to_last": [
+          81,
+          344,
+          330
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          74985,
+          66826,
+          35499
+        ],
+        "buildings_first_and_last": [
+          29947,
+          26760,
+          14216
+        ],
+        "buildings_last": [
+          15147,
+          13391,
+          7140
+        ],
+        "change_consecutive": [
+          80,
+          291,
+          351
+        ],
+        "change_first_to_last": [
+          96,
+          275,
+          315
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          74978,
+          66639,
+          35506
+        ],
+        "buildings_first_and_last": [
+          29941,
+          26658,
+          14222
+        ],
+        "buildings_last": [
+          15140,
+          13326,
+          7147
+        ],
+        "change_consecutive": [
+          76,
+          259,
+          355
+        ],
+        "change_first_to_last": [
+          96,
+          239,
+          315
+        ]
+      }
+    },
+    "L15-0924E-1108N_3699_3757_13": {
+      "standard": {
+        "buildings": [
+          1744,
+          2769,
+          865
+        ],
+        "buildings_first_and_last": [
+          691,
+          1119,
+          340
+        ],
+        "buildings_last": [
+          351,
+          558,
+          197
+        ],
+        "change_consecutive": [
+          0,
+          8,
+          65
+        ],
+        "change_first_to_last": [
+          0,
+          8,
+          65
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          1752,
+          3218,
+          857
+        ],
+        "buildings_first_and_last": [
+          693,
+          1318,
+          338
+        ],
+        "buildings_last": [
+          353,
+          646,
+          195
+        ],
+        "change_consecutive": [
+          0,
+          71,
+          65
+        ],
+        "change_first_to_last": [
+          0,
+          53,
+          65
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          1776,
+          3090,
+          833
+        ],
+        "buildings_first_and_last": [
+          702,
+          1257,
+          329
+        ],
+        "buildings_last": [
+          358,
+          632,
+          190
+        ],
+        "change_consecutive": [
+          0,
+          21,
+          65
+        ],
+        "change_first_to_last": [
+          0,
+          21,
+          65
+        ]
+      }
+    },
+    "L15-0977E-1187N_3911_3441_13": {
+      "standard": {
+        "buildings": [
+          16311,
+          8456,
+          12322
+        ],
+        "buildings_first_and_last": [
+          6509,
+          3396,
+          4987
+        ],
+        "buildings_last": [
+          3371,
+          1767,
+          2541
+        ],
+        "change_consecutive": [
+          134,
+          237,
+          262
+        ],
+        "change_first_to_last": [
+          175,
+          196,
+          221
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          14881,
+          7069,
+          13752
+        ],
+        "buildings_first_and_last": [
+          5957,
+          2860,
+          5539
+        ],
+        "buildings_last": [
+          3137,
+          1511,
+          2775
+        ],
+        "change_consecutive": [
+          142,
+          369,
+          254
+        ],
+        "change_first_to_last": [
+          178,
+          301,
+          218
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          15002,
+          7100,
+          13631
+        ],
+        "buildings_first_and_last": [
+          6004,
+          2866,
+          5492
+        ],
+        "buildings_last": [
+          3141,
+          1499,
+          2771
+        ],
+        "change_consecutive": [
+          139,
+          287,
+          257
+        ],
+        "change_first_to_last": [
+          180,
+          230,
+          216
+        ]
+      }
+    },
+    "L15-1014E-1375N_4056_2688_13": {
+      "standard": {
+        "buildings": [
+          51591,
+          10235,
+          23333
+        ],
+        "buildings_first_and_last": [
+          20650,
+          4674,
+          9303
+        ],
+        "buildings_last": [
+          10358,
+          2255,
+          4702
+        ],
+        "change_consecutive": [
+          0,
+          1122,
+          167
+        ],
+        "change_first_to_last": [
+          0,
+          1086,
+          167
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          52316,
+          11419,
+          22608
+        ],
+        "buildings_first_and_last": [
+          20935,
+          5076,
+          9018
+        ],
+        "buildings_last": [
+          10523,
+          2200,
+          4537
+        ],
+        "change_consecutive": [
+          0,
+          1227,
+          167
+        ],
+        "change_first_to_last": [
+          0,
+          1083,
+          167
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          52490,
+          11016,
+          22434
+        ],
+        "buildings_first_and_last": [
+          21005,
+          4765,
+          8948
+        ],
+        "buildings_last": [
+          10555,
+          2125,
+          4505
+        ],
+        "change_consecutive": [
+          0,
+          850,
+          167
+        ],
+        "change_first_to_last": [
+          0,
+          768,
+          167
+        ]
+      }
+    },
+    "L15-1015E-1062N_4061_3941_13": {
+      "standard": {
+        "buildings": [
+          3292,
+          2609,
+          2576
+        ],
+        "buildings_first_and_last": [
+          1370,
+          1053,
+          1116
+        ],
+        "buildings_last": [
+          771,
+          540,
+          737
+        ],
+        "change_consecutive": [
+          130,
+          69,
+          400
+        ],
+        "change_first_to_last": [
+          163,
+          36,
+          367
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          3109,
+          2323,
+          2759
+        ],
+        "buildings_first_and_last": [
+          1300,
+          954,
+          1186
+        ],
+        "buildings_last": [
+          744,
+          515,
+          764
+        ],
+        "change_consecutive": [
+          149,
+          115,
+          381
+        ],
+        "change_first_to_last": [
+          173,
+          91,
+          357
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          3134,
+          2342,
+          2734
+        ],
+        "buildings_first_and_last": [
+          1308,
+          953,
+          1178
+        ],
+        "buildings_last": [
+          747,
+          502,
+          761
+        ],
+        "change_consecutive": [
+          144,
+          93,
+          386
+        ],
+        "change_first_to_last": [
+          170,
+          67,
+          360
+        ]
+      }
+    },
+    "L15-1025E-1366N_4102_2726_13": {
+      "standard": {
+        "buildings": [
+          4409,
+          3374,
+          13812
+        ],
+        "buildings_first_and_last": [
+          1794,
+          1359,
+          5446
+        ],
+        "buildings_last": [
+          1021,
+          818,
+          2861
+        ],
+        "change_consecutive": [
+          140,
+          385,
+          384
+        ],
+        "change_first_to_last": [
+          243,
+          282,
+          281
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          3387,
+          2041,
+          14834
+        ],
+        "buildings_first_and_last": [
+          1365,
+          814,
+          5875
+        ],
+        "buildings_last": [
+          754,
+          452,
+          3128
+        ],
+        "change_consecutive": [
+          103,
+          174,
+          421
+        ],
+        "change_first_to_last": [
+          138,
+          95,
+          386
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          3516,
+          2140,
+          14705
+        ],
+        "buildings_first_and_last": [
+          1423,
+          855,
+          5817
+        ],
+        "buildings_last": [
+          803,
+          493,
+          3079
+        ],
+        "change_consecutive": [
+          124,
+          192,
+          400
+        ],
+        "change_first_to_last": [
+          180,
+          134,
+          344
+        ]
+      }
+    },
+    "L15-1049E-1370N_4196_2710_13": {
+      "standard": {
+        "buildings": [
+          37946,
+          5662,
+          25858
+        ],
+        "buildings_first_and_last": [
+          15173,
+          2254,
+          10356
+        ],
+        "buildings_last": [
+          7591,
+          1122,
+          5155
+        ],
+        "change_consecutive": [
+          0,
+          33,
+          37
+        ],
+        "change_first_to_last": [
+          0,
+          33,
+          37
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          38577,
+          6535,
+          25227
+        ],
+        "buildings_first_and_last": [
+          15537,
+          2602,
+          9992
+        ],
+        "buildings_last": [
+          7787,
+          1318,
+          4959
+        ],
+        "change_consecutive": [
+          0,
+          1013,
+          37
+        ],
+        "change_first_to_last": [
+          0,
+          249,
+          37
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          38761,
+          6551,
+          25043
+        ],
+        "buildings_first_and_last": [
+          15593,
+          2620,
+          9936
+        ],
+        "buildings_last": [
+          7829,
+          1333,
+          4917
+        ],
+        "change_consecutive": [
+          0,
+          787,
+          37
+        ],
+        "change_first_to_last": [
+          0,
+          149,
+          37
+        ]
+      }
+    },
+    "L15-1138E-1216N_4553_3325_13": {
+      "standard": {
+        "buildings": [
+          19832,
+          11244,
+          21538
+        ],
+        "buildings_first_and_last": [
+          7946,
+          4504,
+          8495
+        ],
+        "buildings_last": [
+          4446,
+          2472,
+          4656
+        ],
+        "change_consecutive": [
+          518,
+          868,
+          1279
+        ],
+        "change_first_to_last": [
+          811,
+          575,
+          986
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          18099,
+          9418,
+          23271
+        ],
+        "buildings_first_and_last": [
+          7201,
+          3753,
+          9240
+        ],
+        "buildings_last": [
+          4051,
+          2137,
+          5051
+        ],
+        "change_consecutive": [
+          590,
+          838,
+          1207
+        ],
+        "change_first_to_last": [
+          772,
+          656,
+          1025
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          18190,
+          9442,
+          23180
+        ],
+        "buildings_first_and_last": [
+          7244,
+          3751,
+          9197
+        ],
+        "buildings_last": [
+          4076,
+          2111,
+          5026
+        ],
+        "change_consecutive": [
+          598,
+          781,
+          1199
+        ],
+        "change_first_to_last": [
+          793,
+          586,
+          1004
+        ]
+      }
+    },
+    "L15-1172E-1306N_4688_2967_13": {
+      "standard": {
+        "buildings": [
+          16913,
+          11732,
+          14147
+        ],
+        "buildings_first_and_last": [
+          6753,
+          4707,
+          5571
+        ],
+        "buildings_last": [
+          3498,
+          2395,
+          3018
+        ],
+        "change_consecutive": [
+          122,
+          206,
+          586
+        ],
+        "change_first_to_last": [
+          130,
+          198,
+          578
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          16919,
+          13462,
+          14141
+        ],
+        "buildings_first_and_last": [
+          6750,
+          5403,
+          5574
+        ],
+        "buildings_last": [
+          3522,
+          2760,
+          2994
+        ],
+        "change_consecutive": [
+          143,
+          380,
+          565
+        ],
+        "change_first_to_last": [
+          152,
+          261,
+          556
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          16980,
+          13385,
+          14080
+        ],
+        "buildings_first_and_last": [
+          6775,
+          5367,
+          5549
+        ],
+        "buildings_last": [
+          3535,
+          2727,
+          2981
+        ],
+        "change_consecutive": [
+          139,
+          287,
+          569
+        ],
+        "change_first_to_last": [
+          156,
+          226,
+          552
+        ]
+      }
+    },
+    "L15-1185E-0935N_4742_4450_13": {
+      "standard": {
+        "buildings": [
+          11129,
+          9717,
+          17114
+        ],
+        "buildings_first_and_last": [
+          4398,
+          3830,
+          6831
+        ],
+        "buildings_last": [
+          2409,
+          2108,
+          3667
+        ],
+        "change_consecutive": [
+          148,
+          658,
+          815
+        ],
+        "change_first_to_last": [
+          243,
+          563,
+          680
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          10585,
+          10511,
+          17658
+        ],
+        "buildings_first_and_last": [
+          4172,
+          4103,
+          7057
+        ],
+        "buildings_last": [
+          2334,
+          2382,
+          3742
+        ],
+        "change_consecutive": [
+          221,
+          986,
+          742
+        ],
+        "change_first_to_last": [
+          301,
+          870,
+          622
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          10654,
+          10356,
+          17589
+        ],
+        "buildings_first_and_last": [
+          4196,
+          4059,
+          7033
+        ],
+        "buildings_last": [
+          2336,
+          2309,
+          3740
+        ],
+        "change_consecutive": [
+          192,
+          865,
+          771
+        ],
+        "change_first_to_last": [
+          285,
+          754,
+          638
+        ]
+      }
+    },
+    "L15-1200E-0847N_4802_4803_13": {
+      "standard": {
+        "buildings": [
+          6060,
+          1985,
+          2325
+        ],
+        "buildings_first_and_last": [
+          2424,
+          794,
+          930
+        ],
+        "buildings_last": [
+          1212,
+          397,
+          465
+        ],
+        "change_consecutive": [
+          0,
+          0,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          0,
+          0
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          6060,
+          1930,
+          2325
+        ],
+        "buildings_first_and_last": [
+          2424,
+          772,
+          930
+        ],
+        "buildings_last": [
+          1212,
+          386,
+          465
+        ],
+        "change_consecutive": [
+          0,
+          0,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          0,
+          0
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          6085,
+          1955,
+          2300
+        ],
+        "buildings_first_and_last": [
+          2434,
+          782,
+          920
+        ],
+        "buildings_last": [
+          1217,
+          391,
+          460
+        ],
+        "change_consecutive": [
+          0,
+          0,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "L15-1203E-1203N_4815_3378_13": {
+      "standard": {
+        "buildings": [
+          9802,
+          10498,
+          4929
+        ],
+        "buildings_first_and_last": [
+          7217,
+          5244,
+          3677
+        ],
+        "buildings_last": [
+          7217,
+          5173,
+          3677
+        ],
+        "change_consecutive": [
+          5209,
+          7128,
+          5689
+        ],
+        "change_first_to_last": [
+          7215,
+          5104,
+          3679
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          9632,
+          8526,
+          5099
+        ],
+        "buildings_first_and_last": [
+          7150,
+          3926,
+          3744
+        ],
+        "buildings_last": [
+          7150,
+          3892,
+          3744
+        ],
+        "change_consecutive": [
+          5385,
+          6241,
+          5513
+        ],
+        "change_first_to_last": [
+          7147,
+          3861,
+          3747
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          9938,
+          8893,
+          4793
+        ],
+        "buildings_first_and_last": [
+          7359,
+          4218,
+          3535
+        ],
+        "buildings_last": [
+          7359,
+          4183,
+          3535
+        ],
+        "change_consecutive": [
+          5398,
+          6237,
+          5500
+        ],
+        "change_first_to_last": [
+          7357,
+          4150,
+          3537
+        ]
+      }
+    },
+    "L15-1204E-1202N_4816_3380_13": {
+      "standard": {
+        "buildings": [
+          16689,
+          7482,
+          11478
+        ],
+        "buildings_first_and_last": [
+          5864,
+          2715,
+          4452
+        ],
+        "buildings_last": [
+          3989,
+          1660,
+          2767
+        ],
+        "change_consecutive": [
+          1283,
+          1458,
+          1923
+        ],
+        "change_first_to_last": [
+          1492,
+          1243,
+          1704
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          15131,
+          6723,
+          13036
+        ],
+        "buildings_first_and_last": [
+          5338,
+          2632,
+          4978
+        ],
+        "buildings_last": [
+          3658,
+          1709,
+          3098
+        ],
+        "change_consecutive": [
+          1216,
+          1620,
+          1990
+        ],
+        "change_first_to_last": [
+          1403,
+          1375,
+          1793
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          15351,
+          6712,
+          12816
+        ],
+        "buildings_first_and_last": [
+          5393,
+          2589,
+          4923
+        ],
+        "buildings_last": [
+          3658,
+          1607,
+          3098
+        ],
+        "change_consecutive": [
+          1236,
+          1330,
+          1970
+        ],
+        "change_first_to_last": [
+          1385,
+          1163,
+          1811
+        ]
+      }
+    },
+    "L15-1204E-1204N_4819_3372_13": {
+      "standard": {
+        "buildings": [
+          8383,
+          4594,
+          2431
+        ],
+        "buildings_first_and_last": [
+          3882,
+          2015,
+          1117
+        ],
+        "buildings_last": [
+          3231,
+          1626,
+          1011
+        ],
+        "change_consecutive": [
+          2234,
+          1583,
+          1753
+        ],
+        "change_first_to_last": [
+          2559,
+          1258,
+          926
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          8484,
+          4737,
+          2330
+        ],
+        "buildings_first_and_last": [
+          3822,
+          2058,
+          1177
+        ],
+        "buildings_last": [
+          3178,
+          1640,
+          1064
+        ],
+        "change_consecutive": [
+          2342,
+          1496,
+          1645
+        ],
+        "change_first_to_last": [
+          2529,
+          1251,
+          956
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          8553,
+          4648,
+          2261
+        ],
+        "buildings_first_and_last": [
+          3898,
+          2016,
+          1101
+        ],
+        "buildings_last": [
+          3255,
+          1598,
+          987
+        ],
+        "change_consecutive": [
+          2385,
+          1425,
+          1602
+        ],
+        "change_first_to_last": [
+          2599,
+          1193,
+          886
+        ]
+      }
+    },
+    "L15-1209E-1113N_4838_3737_13": {
+      "standard": {
+        "buildings": [
+          10200,
+          7288,
+          5515
+        ],
+        "buildings_first_and_last": [
+          4059,
+          2927,
+          2200
+        ],
+        "buildings_last": [
+          2137,
+          1471,
+          1165
+        ],
+        "change_consecutive": [
+          143,
+          89,
+          220
+        ],
+        "change_first_to_last": [
+          156,
+          74,
+          189
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          9671,
+          6966,
+          6044
+        ],
+        "buildings_first_and_last": [
+          3839,
+          2789,
+          2420
+        ],
+        "buildings_last": [
+          2043,
+          1425,
+          1259
+        ],
+        "change_consecutive": [
+          150,
+          174,
+          213
+        ],
+        "change_first_to_last": [
+          164,
+          144,
+          181
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          9761,
+          7014,
+          5954
+        ],
+        "buildings_first_and_last": [
+          3872,
+          2815,
+          2387
+        ],
+        "buildings_last": [
+          2055,
+          1423,
+          1247
+        ],
+        "change_consecutive": [
+          146,
+          139,
+          217
+        ],
+        "change_first_to_last": [
+          158,
+          111,
+          187
+        ]
+      }
+    },
+    "L15-1210E-1025N_4840_4088_13": {
+      "standard": {
+        "buildings": [
+          5128,
+          2451,
+          5918
+        ],
+        "buildings_first_and_last": [
+          2035,
+          998,
+          2341
+        ],
+        "buildings_last": [
+          1088,
+          519,
+          1276
+        ],
+        "change_consecutive": [
+          68,
+          115,
+          284
+        ],
+        "change_first_to_last": [
+          79,
+          102,
+          273
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          5123,
+          2684,
+          5923
+        ],
+        "buildings_first_and_last": [
+          2031,
+          1079,
+          2345
+        ],
+        "buildings_last": [
+          1089,
+          567,
+          1275
+        ],
+        "change_consecutive": [
+          71,
+          131,
+          281
+        ],
+        "change_first_to_last": [
+          87,
+          115,
+          265
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          5080,
+          2575,
+          5966
+        ],
+        "buildings_first_and_last": [
+          2014,
+          1041,
+          2362
+        ],
+        "buildings_last": [
+          1079,
+          547,
+          1285
+        ],
+        "change_consecutive": [
+          70,
+          127,
+          282
+        ],
+        "change_first_to_last": [
+          86,
+          111,
+          266
+        ]
+      }
+    },
+    "L15-1276E-1107N_5105_3761_13": {
+      "standard": {
+        "buildings": [
+          3069,
+          3457,
+          4237
+        ],
+        "buildings_first_and_last": [
+          1209,
+          1376,
+          1681
+        ],
+        "buildings_last": [
+          692,
+          711,
+          976
+        ],
+        "change_consecutive": [
+          67,
+          154,
+          497
+        ],
+        "change_first_to_last": [
+          107,
+          114,
+          407
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          3267,
+          3583,
+          4039
+        ],
+        "buildings_first_and_last": [
+          1273,
+          1417,
+          1617
+        ],
+        "buildings_last": [
+          737,
+          758,
+          931
+        ],
+        "change_consecutive": [
+          105,
+          279,
+          459
+        ],
+        "change_first_to_last": [
+          126,
+          194,
+          388
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          3227,
+          3502,
+          4079
+        ],
+        "buildings_first_and_last": [
+          1257,
+          1396,
+          1633
+        ],
+        "buildings_last": [
+          722,
+          721,
+          946
+        ],
+        "change_consecutive": [
+          92,
+          189,
+          472
+        ],
+        "change_first_to_last": [
+          110,
+          135,
+          404
+        ]
+      }
+    },
+    "L15-1289E-1169N_5156_3514_13": {
+      "standard": {
+        "buildings": [
+          63518,
+          34625,
+          36219
+        ],
+        "buildings_first_and_last": [
+          25480,
+          13786,
+          14576
+        ],
+        "buildings_last": [
+          12852,
+          6887,
+          7428
+        ],
+        "change_consecutive": [
+          72,
+          142,
+          536
+        ],
+        "change_first_to_last": [
+          111,
+          101,
+          473
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          58959,
+          28041,
+          40778
+        ],
+        "buildings_first_and_last": [
+          23630,
+          11182,
+          16426
+        ],
+        "buildings_last": [
+          11884,
+          5661,
+          8396
+        ],
+        "change_consecutive": [
+          110,
+          252,
+          498
+        ],
+        "change_first_to_last": [
+          132,
+          218,
+          452
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          59284,
+          28285,
+          40453
+        ],
+        "buildings_first_and_last": [
+          23756,
+          11271,
+          16300
+        ],
+        "buildings_last": [
+          11947,
+          5687,
+          8333
+        ],
+        "change_consecutive": [
+          99,
+          202,
+          509
+        ],
+        "change_first_to_last": [
+          118,
+          171,
+          466
+        ]
+      }
+    },
+    "L15-1296E-1198N_5184_3399_13": {
+      "standard": {
+        "buildings": [
+          32916,
+          25994,
+          15539
+        ],
+        "buildings_first_and_last": [
+          13822,
+          7979,
+          6190
+        ],
+        "buildings_last": [
+          13687,
+          7853,
+          5701
+        ],
+        "change_consecutive": [
+          8396,
+          12951,
+          10494
+        ],
+        "change_first_to_last": [
+          13527,
+          7810,
+          5335
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          25697,
+          14621,
+          22758
+        ],
+        "buildings_first_and_last": [
+          9915,
+          4293,
+          10097
+        ],
+        "buildings_last": [
+          9803,
+          4120,
+          9585
+        ],
+        "change_consecutive": [
+          7062,
+          6684,
+          11828
+        ],
+        "change_first_to_last": [
+          9651,
+          4069,
+          9211
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          28679,
+          17291,
+          19776
+        ],
+        "buildings_first_and_last": [
+          11467,
+          5104,
+          8545
+        ],
+        "buildings_last": [
+          11367,
+          4951,
+          8021
+        ],
+        "change_consecutive": [
+          7961,
+          8172,
+          10929
+        ],
+        "change_first_to_last": [
+          11222,
+          4909,
+          7640
+        ]
+      }
+    },
+    "L15-1298E-1322N_5193_2903_13": {
+      "standard": {
+        "buildings": [
+          0,
+          261,
+          145
+        ],
+        "buildings_first_and_last": [
+          0,
+          255,
+          58
+        ],
+        "buildings_last": [
+          0,
+          2,
+          29
+        ],
+        "change_consecutive": [
+          0,
+          251,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          251,
+          0
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          5,
+          269,
+          140
+        ],
+        "buildings_first_and_last": [
+          2,
+          266,
+          56
+        ],
+        "buildings_last": [
+          1,
+          1,
+          28
+        ],
+        "change_consecutive": [
+          0,
+          264,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          264,
+          0
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          5,
+          227,
+          140
+        ],
+        "buildings_first_and_last": [
+          2,
+          224,
+          56
+        ],
+        "buildings_last": [
+          1,
+          1,
+          28
+        ],
+        "change_consecutive": [
+          0,
+          222,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          222,
+          0
+        ]
+      }
+    },
+    "L15-1335E-1166N_5342_3524_13": {
+      "standard": {
+        "buildings": [
+          2715,
+          1129,
+          2640
+        ],
+        "buildings_first_and_last": [
+          1314,
+          498,
+          1354
+        ],
+        "buildings_last": [
+          1082,
+          352,
+          1178
+        ],
+        "change_consecutive": [
+          721,
+          335,
+          1161
+        ],
+        "change_first_to_last": [
+          831,
+          225,
+          1021
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          2355,
+          838,
+          3000
+        ],
+        "buildings_first_and_last": [
+          1149,
+          390,
+          1519
+        ],
+        "buildings_last": [
+          925,
+          280,
+          1335
+        ],
+        "change_consecutive": [
+          621,
+          266,
+          1261
+        ],
+        "change_first_to_last": [
+          682,
+          189,
+          1170
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          2467,
+          849,
+          2888
+        ],
+        "buildings_first_and_last": [
+          1205,
+          385,
+          1463
+        ],
+        "buildings_last": [
+          981,
+          273,
+          1279
+        ],
+        "change_consecutive": [
+          655,
+          263,
+          1227
+        ],
+        "change_first_to_last": [
+          738,
+          180,
+          1114
+        ]
+      }
+    },
+    "L15-1389E-1284N_5557_3054_13": {
+      "standard": {
+        "buildings": [
+          0,
+          10,
+          0
+        ],
+        "buildings_first_and_last": [
+          0,
+          4,
+          0
+        ],
+        "buildings_last": [
+          0,
+          2,
+          0
+        ],
+        "change_consecutive": [
+          0,
+          0,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          0,
+          0
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          0,
+          0,
+          0
+        ],
+        "buildings_first_and_last": [
+          0,
+          0,
+          0
+        ],
+        "buildings_last": [
+          0,
+          0,
+          0
+        ],
+        "change_consecutive": [
+          0,
+          0,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          0,
+          0
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          0,
+          0,
+          0
+        ],
+        "buildings_first_and_last": [
+          0,
+          0,
+          0
+        ],
+        "buildings_last": [
+          0,
+          0,
+          0
+        ],
+        "change_consecutive": [
+          0,
+          0,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "L15-1438E-1134N_5753_3655_13": {
+      "standard": {
+        "buildings": [
+          57578,
+          24506,
+          86247
+        ],
+        "buildings_first_and_last": [
+          23054,
+          9814,
+          34471
+        ],
+        "buildings_last": [
+          11472,
+          4922,
+          17327
+        ],
+        "change_consecutive": [
+          163,
+          95,
+          310
+        ],
+        "change_first_to_last": [
+          163,
+          95,
+          310
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          53214,
+          20095,
+          90611
+        ],
+        "buildings_first_and_last": [
+          21308,
+          8057,
+          36217
+        ],
+        "buildings_last": [
+          10588,
+          4060,
+          18211
+        ],
+        "change_consecutive": [
+          161,
+          482,
+          312
+        ],
+        "change_first_to_last": [
+          161,
+          482,
+          312
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          54554,
+          20515,
+          89271
+        ],
+        "buildings_first_and_last": [
+          21825,
+          8218,
+          35700
+        ],
+        "buildings_last": [
+          10898,
+          4132,
+          17901
+        ],
+        "change_consecutive": [
+          159,
+          196,
+          314
+        ],
+        "change_first_to_last": [
+          159,
+          194,
+          314
+        ]
+      }
+    },
+    "L15-1439E-1134N_5759_3655_13": {
+      "standard": {
+        "buildings": [
+          86497,
+          54186,
+          51776
+        ],
+        "buildings_first_and_last": [
+          34689,
+          21794,
+          20772
+        ],
+        "buildings_last": [
+          17453,
+          10953,
+          10550
+        ],
+        "change_consecutive": [
+          136,
+          379,
+          739
+        ],
+        "change_first_to_last": [
+          159,
+          348,
+          442
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          84973,
+          52842,
+          53300
+        ],
+        "buildings_first_and_last": [
+          34056,
+          21250,
+          21405
+        ],
+        "buildings_last": [
+          17133,
+          10657,
+          10870
+        ],
+        "change_consecutive": [
+          111,
+          589,
+          764
+        ],
+        "change_first_to_last": [
+          136,
+          410,
+          465
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          85252,
+          52922,
+          53021
+        ],
+        "buildings_first_and_last": [
+          34178,
+          21270,
+          21283
+        ],
+        "buildings_last": [
+          17190,
+          10664,
+          10813
+        ],
+        "change_consecutive": [
+          109,
+          471,
+          766
+        ],
+        "change_first_to_last": [
+          136,
+          340,
+          465
+        ]
+      }
+    },
+    "L15-1479E-1101N_5916_3785_13": {
+      "standard": {
+        "buildings": [
+          0,
+          15,
+          45
+        ],
+        "buildings_first_and_last": [
+          0,
+          6,
+          18
+        ],
+        "buildings_last": [
+          0,
+          3,
+          9
+        ],
+        "change_consecutive": [
+          0,
+          0,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          0,
+          0
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          0,
+          10,
+          45
+        ],
+        "buildings_first_and_last": [
+          0,
+          4,
+          18
+        ],
+        "buildings_last": [
+          0,
+          2,
+          9
+        ],
+        "change_consecutive": [
+          0,
+          0,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          0,
+          0
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          0,
+          10,
+          45
+        ],
+        "buildings_first_and_last": [
+          0,
+          4,
+          18
+        ],
+        "buildings_last": [
+          0,
+          2,
+          9
+        ],
+        "change_consecutive": [
+          0,
+          0,
+          0
+        ],
+        "change_first_to_last": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "L15-1481E-1119N_5927_3715_13": {
+      "standard": {
+        "buildings": [
+          193,
+          353,
+          149
+        ],
+        "buildings_first_and_last": [
+          70,
+          261,
+          15
+        ],
+        "buildings_last": [
+          70,
+          244,
+          15
+        ],
+        "change_consecutive": [
+          75,
+          328,
+          112
+        ],
+        "change_first_to_last": [
+          70,
+          227,
+          15
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          192,
+          307,
+          150
+        ],
+        "buildings_first_and_last": [
+          69,
+          191,
+          16
+        ],
+        "buildings_last": [
+          69,
+          160,
+          16
+        ],
+        "change_consecutive": [
+          78,
+          268,
+          109
+        ],
+        "change_first_to_last": [
+          69,
+          161,
+          16
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          191,
+          298,
+          151
+        ],
+        "buildings_first_and_last": [
+          69,
+          196,
+          16
+        ],
+        "buildings_last": [
+          69,
+          181,
+          16
+        ],
+        "change_consecutive": [
+          78,
+          273,
+          109
+        ],
+        "change_first_to_last": [
+          69,
+          166,
+          16
+        ]
+      }
+    },
+    "L15-1538E-1163N_6154_3539_13": {
+      "standard": {
+        "buildings": [
+          11249,
+          6561,
+          13141
+        ],
+        "buildings_first_and_last": [
+          4533,
+          2692,
+          5368
+        ],
+        "buildings_last": [
+          2430,
+          1383,
+          2849
+        ],
+        "change_consecutive": [
+          207,
+          194,
+          604
+        ],
+        "change_first_to_last": [
+          226,
+          175,
+          561
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          10238,
+          5578,
+          14152
+        ],
+        "buildings_first_and_last": [
+          4132,
+          2291,
+          5769
+        ],
+        "buildings_last": [
+          2235,
+          1174,
+          3044
+        ],
+        "change_consecutive": [
+          198,
+          197,
+          613
+        ],
+        "change_first_to_last": [
+          210,
+          185,
+          577
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          10355,
+          5624,
+          14035
+        ],
+        "buildings_first_and_last": [
+          4177,
+          2312,
+          5724
+        ],
+        "buildings_last": [
+          2258,
+          1185,
+          3021
+        ],
+        "change_consecutive": [
+          210,
+          187,
+          601
+        ],
+        "change_first_to_last": [
+          224,
+          173,
+          563
+        ]
+      }
+    },
+    "L15-1615E-1205N_6460_3370_13": {
+      "standard": {
+        "buildings": [
+          30514,
+          14241,
+          23570
+        ],
+        "buildings_first_and_last": [
+          11864,
+          5431,
+          8948
+        ],
+        "buildings_last": [
+          6253,
+          3102,
+          4542
+        ],
+        "change_consecutive": [
+          583,
+          984,
+          1689
+        ],
+        "change_first_to_last": [
+          645,
+          922,
+          1361
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          29548,
+          20140,
+          24536
+        ],
+        "buildings_first_and_last": [
+          11471,
+          7572,
+          9341
+        ],
+        "buildings_last": [
+          6035,
+          4375,
+          4760
+        ],
+        "change_consecutive": [
+          476,
+          2191,
+          1796
+        ],
+        "change_first_to_last": [
+          539,
+          2080,
+          1467
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          29794,
+          19601,
+          24290
+        ],
+        "buildings_first_and_last": [
+          11589,
+          7378,
+          9223
+        ],
+        "buildings_last": [
+          6073,
+          4258,
+          4722
+        ],
+        "change_consecutive": [
+          482,
+          1939,
+          1790
+        ],
+        "change_first_to_last": [
+          540,
+          1875,
+          1466
+        ]
+      }
+    },
+    "L15-1615E-1206N_6460_3366_13": {
+      "standard": {
+        "buildings": [
+          5253,
+          4521,
+          7881
+        ],
+        "buildings_first_and_last": [
+          2514,
+          2147,
+          3433
+        ],
+        "buildings_last": [
+          247,
+          624,
+          190
+        ],
+        "change_consecutive": [
+          1593,
+          1346,
+          3862
+        ],
+        "change_first_to_last": [
+          1793,
+          1126,
+          3372
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          4316,
+          2606,
+          8818
+        ],
+        "buildings_first_and_last": [
+          1990,
+          1234,
+          3957
+        ],
+        "buildings_last": [
+          245,
+          411,
+          192
+        ],
+        "change_consecutive": [
+          1303,
+          611,
+          4152
+        ],
+        "change_first_to_last": [
+          1352,
+          560,
+          3813
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          4495,
+          2731,
+          8639
+        ],
+        "buildings_first_and_last": [
+          2083,
+          1290,
+          3864
+        ],
+        "buildings_last": [
+          247,
+          421,
+          190
+        ],
+        "change_consecutive": [
+          1381,
+          656,
+          4074
+        ],
+        "change_first_to_last": [
+          1436,
+          601,
+          3729
+        ]
+      }
+    },
+    "L15-1617E-1207N_6468_3360_13": {
+      "standard": {
+        "buildings": [
+          41868,
+          27983,
+          23577
+        ],
+        "buildings_first_and_last": [
+          16741,
+          11216,
+          9445
+        ],
+        "buildings_last": [
+          8374,
+          5675,
+          4761
+        ],
+        "change_consecutive": [
+          0,
+          179,
+          84
+        ],
+        "change_first_to_last": [
+          0,
+          179,
+          84
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          41331,
+          27398,
+          24114
+        ],
+        "buildings_first_and_last": [
+          16534,
+          11001,
+          9652
+        ],
+        "buildings_last": [
+          8278,
+          5583,
+          4857
+        ],
+        "change_consecutive": [
+          0,
+          219,
+          84
+        ],
+        "change_first_to_last": [
+          0,
+          219,
+          84
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          41338,
+          27485,
+          24107
+        ],
+        "buildings_first_and_last": [
+          16532,
+          11027,
+          9654
+        ],
+        "buildings_last": [
+          8272,
+          5586,
+          4863
+        ],
+        "change_consecutive": [
+          0,
+          207,
+          84
+        ],
+        "change_first_to_last": [
+          0,
+          207,
+          84
+        ]
+      }
+    },
+    "L15-1669E-1153N_6678_3579_13": {
+      "standard": {
+        "buildings": [
+          409,
+          1919,
+          105
+        ],
+        "buildings_first_and_last": [
+          157,
+          787,
+          42
+        ],
+        "buildings_last": [
+          93,
+          407,
+          23
+        ],
+        "change_consecutive": [
+          10,
+          46,
+          23
+        ],
+        "change_first_to_last": [
+          10,
+          46,
+          23
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          392,
+          1622,
+          122
+        ],
+        "buildings_first_and_last": [
+          153,
+          657,
+          46
+        ],
+        "buildings_last": [
+          88,
+          334,
+          28
+        ],
+        "change_consecutive": [
+          6,
+          28,
+          27
+        ],
+        "change_first_to_last": [
+          6,
+          28,
+          27
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          396,
+          1663,
+          118
+        ],
+        "buildings_first_and_last": [
+          154,
+          675,
+          45
+        ],
+        "buildings_last": [
+          89,
+          346,
+          27
+        ],
+        "change_consecutive": [
+          8,
+          33,
+          25
+        ],
+        "change_first_to_last": [
+          8,
+          33,
+          25
+        ]
+      }
+    },
+    "L15-1669E-1160N_6678_3548_13": {
+      "standard": {
+        "buildings": [
+          31071,
+          21548,
+          27422
+        ],
+        "buildings_first_and_last": [
+          12224,
+          8566,
+          10844
+        ],
+        "buildings_last": [
+          6374,
+          4375,
+          5538
+        ],
+        "change_consecutive": [
+          340,
+          416,
+          946
+        ],
+        "change_first_to_last": [
+          378,
+          378,
+          906
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          31107,
+          21403,
+          27386
+        ],
+        "buildings_first_and_last": [
+          12236,
+          8512,
+          10832
+        ],
+        "buildings_last": [
+          6385,
+          4360,
+          5527
+        ],
+        "change_consecutive": [
+          364,
+          426,
+          922
+        ],
+        "change_first_to_last": [
+          405,
+          385,
+          879
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          31143,
+          21434,
+          27350
+        ],
+        "buildings_first_and_last": [
+          12250,
+          8527,
+          10818
+        ],
+        "buildings_last": [
+          6394,
+          4356,
+          5518
+        ],
+        "change_consecutive": [
+          358,
+          411,
+          928
+        ],
+        "change_first_to_last": [
+          401,
+          368,
+          883
+        ]
+      }
+    },
+    "L15-1669E-1160N_6679_3549_13": {
+      "standard": {
+        "buildings": [
+          21274,
+          13203,
+          22135
+        ],
+        "buildings_first_and_last": [
+          8537,
+          5643,
+          9377
+        ],
+        "buildings_last": [
+          5634,
+          3730,
+          5987
+        ],
+        "change_consecutive": [
+          2148,
+          2962,
+          7570
+        ],
+        "change_first_to_last": [
+          2748,
+          2340,
+          5198
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          21818,
+          13140,
+          21591
+        ],
+        "buildings_first_and_last": [
+          8770,
+          5536,
+          9144
+        ],
+        "buildings_last": [
+          5816,
+          3327,
+          5805
+        ],
+        "change_consecutive": [
+          2474,
+          2734,
+          7244
+        ],
+        "change_first_to_last": [
+          2803,
+          2063,
+          5143
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          21937,
+          13277,
+          21472
+        ],
+        "buildings_first_and_last": [
+          8815,
+          5626,
+          9099
+        ],
+        "buildings_last": [
+          5841,
+          3451,
+          5780
+        ],
+        "change_consecutive": [
+          2401,
+          2740,
+          7317
+        ],
+        "change_first_to_last": [
+          2841,
+          2112,
+          5105
+        ]
+      }
+    },
+    "L15-1672E-1207N_6691_3363_13": {
+      "standard": {
+        "buildings": [
+          55096,
+          11878,
+          18696
+        ],
+        "buildings_first_and_last": [
+          23624,
+          5255,
+          7442
+        ],
+        "buildings_last": [
+          13694,
+          3120,
+          3853
+        ],
+        "change_consecutive": [
+          3445,
+          1304,
+          583
+        ],
+        "change_first_to_last": [
+          3680,
+          1069,
+          348
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          55357,
+          13892,
+          18435
+        ],
+        "buildings_first_and_last": [
+          23707,
+          5776,
+          7359
+        ],
+        "buildings_last": [
+          13652,
+          3217,
+          3895
+        ],
+        "change_consecutive": [
+          3334,
+          1265,
+          694
+        ],
+        "change_first_to_last": [
+          3689,
+          872,
+          339
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          55432,
+          14039,
+          18360
+        ],
+        "buildings_first_and_last": [
+          23763,
+          6000,
+          7303
+        ],
+        "buildings_last": [
+          13724,
+          3441,
+          3823
+        ],
+        "change_consecutive": [
+          3364,
+          1415,
+          664
+        ],
+        "change_first_to_last": [
+          3713,
+          1066,
+          315
+        ]
+      }
+    },
+    "L15-1690E-1211N_6763_3346_13": {
+      "standard": {
+        "buildings": [
+          109612,
+          22330,
+          54133
+        ],
+        "buildings_first_and_last": [
+          44223,
+          8849,
+          22539
+        ],
+        "buildings_last": [
+          23332,
+          4458,
+          11852
+        ],
+        "change_consecutive": [
+          1235,
+          1335,
+          3067
+        ],
+        "change_first_to_last": [
+          1274,
+          1296,
+          2776
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          114776,
+          30872,
+          48969
+        ],
+        "buildings_first_and_last": [
+          46115,
+          12128,
+          20647
+        ],
+        "buildings_last": [
+          24235,
+          5996,
+          10949
+        ],
+        "change_consecutive": [
+          1070,
+          1893,
+          3232
+        ],
+        "change_first_to_last": [
+          1100,
+          1759,
+          2950
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          114816,
+          30411,
+          48929
+        ],
+        "buildings_first_and_last": [
+          46214,
+          11959,
+          20548
+        ],
+        "buildings_last": [
+          24359,
+          5890,
+          10825
+        ],
+        "change_consecutive": [
+          1155,
+          1694,
+          3147
+        ],
+        "change_first_to_last": [
+          1200,
+          1479,
+          2850
+        ]
+      }
+    },
+    "L15-1691E-1211N_6764_3347_13": {
+      "standard": {
+        "buildings": [
+          8783,
+          6465,
+          14706
+        ],
+        "buildings_first_and_last": [
+          3520,
+          2591,
+          5842
+        ],
+        "buildings_last": [
+          1815,
+          1314,
+          2922
+        ],
+        "change_consecutive": [
+          98,
+          49,
+          364
+        ],
+        "change_first_to_last": [
+          98,
+          49,
+          142
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          9754,
+          8425,
+          13735
+        ],
+        "buildings_first_and_last": [
+          3905,
+          3231,
+          5457
+        ],
+        "buildings_last": [
+          2013,
+          1637,
+          2724
+        ],
+        "change_consecutive": [
+          108,
+          762,
+          354
+        ],
+        "change_first_to_last": [
+          108,
+          56,
+          132
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          9712,
+          8243,
+          13777
+        ],
+        "buildings_first_and_last": [
+          3890,
+          3195,
+          5472
+        ],
+        "buildings_last": [
+          2000,
+          1617,
+          2737
+        ],
+        "change_consecutive": [
+          102,
+          561,
+          360
+        ],
+        "change_first_to_last": [
+          102,
+          47,
+          138
+        ]
+      }
+    },
+    "L15-1703E-1219N_6813_3313_13": {
+      "standard": {
+        "buildings": [
+          57483,
+          58897,
+          46007
+        ],
+        "buildings_first_and_last": [
+          22438,
+          23153,
+          18199
+        ],
+        "buildings_last": [
+          12506,
+          12105,
+          9665
+        ],
+        "change_consecutive": [
+          1565,
+          2108,
+          2368
+        ],
+        "change_first_to_last": [
+          2163,
+          1510,
+          1694
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          57119,
+          63771,
+          46371
+        ],
+        "buildings_first_and_last": [
+          22279,
+          25250,
+          18358
+        ],
+        "buildings_last": [
+          12501,
+          13013,
+          9670
+        ],
+        "change_consecutive": [
+          1872,
+          1847,
+          2061
+        ],
+        "change_first_to_last": [
+          2288,
+          1357,
+          1569
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          57180,
+          63145,
+          46310
+        ],
+        "buildings_first_and_last": [
+          22296,
+          24966,
+          18341
+        ],
+        "buildings_last": [
+          12504,
+          12911,
+          9667
+        ],
+        "change_consecutive": [
+          1837,
+          1811,
+          2096
+        ],
+        "change_first_to_last": [
+          2298,
+          1334,
+          1559
+        ]
+      }
+    },
+    "L15-1709E-1112N_6838_3742_13": {
+      "standard": {
+        "buildings": [
+          6012,
+          3774,
+          1175
+        ],
+        "buildings_first_and_last": [
+          2457,
+          1575,
+          427
+        ],
+        "buildings_last": [
+          1436,
+          1042,
+          237
+        ],
+        "change_consecutive": [
+          359,
+          565,
+          319
+        ],
+        "change_first_to_last": [
+          419,
+          505,
+          193
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          5985,
+          3971,
+          1202
+        ],
+        "buildings_first_and_last": [
+          2428,
+          1609,
+          456
+        ],
+        "buildings_last": [
+          1407,
+          1013,
+          266
+        ],
+        "change_consecutive": [
+          354,
+          449,
+          324
+        ],
+        "change_first_to_last": [
+          388,
+          415,
+          224
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          6001,
+          3950,
+          1186
+        ],
+        "buildings_first_and_last": [
+          2441,
+          1591,
+          443
+        ],
+        "buildings_last": [
+          1418,
+          989,
+          255
+        ],
+        "change_consecutive": [
+          358,
+          434,
+          320
+        ],
+        "change_first_to_last": [
+          397,
+          385,
+          215
+        ]
+      }
+    },
+    "L15-1716E-1211N_6864_3345_13": {
+      "standard": {
+        "buildings": [
+          64249,
+          36187,
+          60099
+        ],
+        "buildings_first_and_last": [
+          25746,
+          14525,
+          24169
+        ],
+        "buildings_last": [
+          12784,
+          7220,
+          11700
+        ],
+        "change_consecutive": [
+          192,
+          233,
+          871
+        ],
+        "change_first_to_last": [
+          207,
+          218,
+          762
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          69299,
+          38183,
+          55049
+        ],
+        "buildings_first_and_last": [
+          27706,
+          15277,
+          22209
+        ],
+        "buildings_last": [
+          13833,
+          7653,
+          10651
+        ],
+        "change_consecutive": [
+          198,
+          323,
+          865
+        ],
+        "change_first_to_last": [
+          201,
+          306,
+          768
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          69150,
+          37942,
+          55198
+        ],
+        "buildings_first_and_last": [
+          27652,
+          15199,
+          22263
+        ],
+        "buildings_last": [
+          13786,
+          7592,
+          10698
+        ],
+        "change_consecutive": [
+          191,
+          252,
+          872
+        ],
+        "change_first_to_last": [
+          193,
+          250,
+          776
+        ]
+      }
+    },
+    "L15-1748E-1247N_6993_3202_13": {
+      "standard": {
+        "buildings": [
+          6829,
+          5002,
+          4834
+        ],
+        "buildings_first_and_last": [
+          2779,
+          2041,
+          2049
+        ],
+        "buildings_last": [
+          1450,
+          1108,
+          1162
+        ],
+        "change_consecutive": [
+          136,
+          380,
+          562
+        ],
+        "change_first_to_last": [
+          215,
+          301,
+          453
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          6086,
+          3924,
+          5577
+        ],
+        "buildings_first_and_last": [
+          2459,
+          1659,
+          2369
+        ],
+        "buildings_last": [
+          1296,
+          908,
+          1316
+        ],
+        "change_consecutive": [
+          125,
+          295,
+          573
+        ],
+        "change_first_to_last": [
+          163,
+          255,
+          505
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          6131,
+          3954,
+          5532
+        ],
+        "buildings_first_and_last": [
+          2481,
+          1639,
+          2347
+        ],
+        "buildings_last": [
+          1302,
+          899,
+          1310
+        ],
+        "change_consecutive": [
+          133,
+          275,
+          565
+        ],
+        "change_first_to_last": [
+          180,
+          228,
+          488
+        ]
+      }
+    },
+    "L15-1848E-0793N_7394_5018_13": {
+      "standard": {
+        "buildings": [
+          13021,
+          8768,
+          7805
+        ],
+        "buildings_first_and_last": [
+          5071,
+          3480,
+          3004
+        ],
+        "buildings_last": [
+          3052,
+          1977,
+          1826
+        ],
+        "change_consecutive": [
+          752,
+          773,
+          965
+        ],
+        "change_first_to_last": [
+          870,
+          655,
+          847
+        ]
+      },
+      "band4_free/monthly": {
+        "buildings": [
+          11485,
+          7115,
+          9341
+        ],
+        "buildings_first_and_last": [
+          4466,
+          2839,
+          3609
+        ],
+        "buildings_last": [
+          2700,
+          1612,
+          2178
+        ],
+        "change_consecutive": [
+          701,
+          626,
+          1016
+        ],
+        "change_first_to_last": [
+          789,
+          538,
+          928
+        ]
+      },
+      "band4_free/joint": {
+        "buildings": [
+          11810,
+          7353,
+          9016
+        ],
+        "buildings_first_and_last": [
+          4592,
+          2928,
+          3483
+        ],
+        "buildings_last": [
+          2781,
+          1668,
+          2097
+        ],
+        "change_consecutive": [
+          718,
+          678,
+          999
+        ],
+        "change_first_to_last": [
+          815,
+          577,
+          902
+        ]
+      }
+    }
+  },
+  "time": "2026-11-27 18:57:06 CST"
+}

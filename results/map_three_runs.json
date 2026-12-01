@@ -1,0 +1,5560 @@
+{
+  "runs": [
+    "seed0",
+    "seed1",
+    "seed2"
+  ],
+  "tables": {
+    "heldout": {
+      "regions": 6,
+      "region_names": [
+        "L15-0358E-1220N",
+        "L15-0434E-1218N",
+        "L15-0577E-1243N",
+        "L15-1049E-1370N",
+        "L15-1617E-1207N",
+        "L15-1669E-1160N"
+      ],
+      "windows": 68,
+      "windows_per_region": [
+        12,
+        13,
+        8,
+        13,
+        4,
+        18
+      ],
+      "regions_without_a_window": [
+        "L15-0571E-1075N",
+        "L15-1438E-1134N"
+      ],
+      "months": {
+        "1": {
+          "regions_with_new_buildings": 6,
+          "new_buildings_x_windows": 959,
+          "methods": {
+            "initial": {
+              "new_building_coverage": 0.10481663699899225,
+              "coverage_each_run": [
+                0.08472987339841333,
+                0.11824544500973767,
+                0.1114745925888258
+              ],
+              "iou": 0.27088344214205545,
+              "iou_each_run": [
+                0.2651244393391411,
+                0.26900582927915734,
+                0.27852005780786787
+              ],
+              "new_buildings_covered": 89.0,
+              "drawn_hectares_per_window": 0.0,
+              "wrongly_drawn_hectares_per_window": 0.0,
+              "share_of_drawn_area_that_is_wrong": null
+            },
+            "current": {
+              "new_building_coverage": 0.19362670793765388,
+              "coverage_each_run": [
+                0.1703051057550057,
+                0.2111320745255889,
+                0.19944294353236688
+              ],
+              "iou": 0.27798150132809896,
+              "iou_each_run": [
+                0.2719188835660279,
+                0.2777227201670826,
+                0.2843029002511865
+              ],
+              "new_buildings_covered": 134.66666666666666,
+              "drawn_hectares_per_window": 0.265921568627451,
+              "wrongly_drawn_hectares_per_window": 0.1762823529411765,
+              "share_of_drawn_area_that_is_wrong": 0.6629110750626751
+            },
+            "catalogue": {
+              "new_building_coverage": 0.2357594529471133,
+              "coverage_each_run": [
+                0.21297174363716784,
+                0.2439904182646465,
+                0.2503161969395256
+              ],
+              "iou": 0.27742166253822614,
+              "iou_each_run": [
+                0.2725313523920425,
+                0.27407108449622836,
+                0.2856625507264075
+              ],
+              "new_buildings_covered": 163.66666666666666,
+              "drawn_hectares_per_window": 0.7317098039215687,
+              "wrongly_drawn_hectares_per_window": 0.45857254901960787,
+              "share_of_drawn_area_that_is_wrong": 0.6267136869861618
+            },
+            "short": {
+              "new_building_coverage": 0.25393841340636086,
+              "coverage_each_run": [
+                0.2255826979827763,
+                0.26045796157305123,
+                0.2757745806632552
+              ],
+              "iou": 0.2787166096896559,
+              "iou_each_run": [
+                0.27276108066421884,
+                0.2772717723637846,
+                0.2861169760409641
+              ],
+              "new_buildings_covered": 170.66666666666666,
+              "drawn_hectares_per_window": 0.44618039215686284,
+              "wrongly_drawn_hectares_per_window": 0.26709803921568626,
+              "share_of_drawn_area_that_is_wrong": 0.5986324005062579
+            },
+            "full": {
+              "new_building_coverage": 0.26291174411318347,
+              "coverage_each_run": [
+                0.23114801178325706,
+                0.2711108588055177,
+                0.28647636175077557
+              ],
+              "iou": 0.27793457988542375,
+              "iou_each_run": [
+                0.2728928331495742,
+                0.274709690495828,
+                0.28620121601086906
+              ],
+              "new_buildings_covered": 183.33333333333334,
+              "drawn_hectares_per_window": 0.479278431372549,
+              "wrongly_drawn_hectares_per_window": 0.313843137254902,
+              "share_of_drawn_area_that_is_wrong": 0.6548242455979578
+            },
+            "wrong": {
+              "new_building_coverage": 0.15653315760291095,
+              "coverage_each_run": [
+                0.136339302114502,
+                0.16644195037566692,
+                0.1668182203185639
+              ],
+              "iou": 0.2794856504960132,
+              "iou_each_run": [
+                0.27312689618103236,
+                0.2805482286098409,
+                0.28478182669716634
+              ],
+              "new_buildings_covered": 108.33333333333333,
+              "drawn_hectares_per_window": 0.3425725490196079,
+              "wrongly_drawn_hectares_per_window": 0.20599215686274508,
+              "share_of_drawn_area_that_is_wrong": 0.6013095837721507
+            },
+            "conturban_best": {
+              "new_building_coverage": 0.22848634435415402,
+              "coverage_each_run": [
+                0.19917794921139068,
+                0.24139055775251275,
+                0.24489052609855858
+              ],
+              "iou": 0.27679798776282105,
+              "iou_each_run": [
+                0.27022685923954115,
+                0.27654901508898905,
+                0.28361808895993296
+              ],
+              "new_buildings_covered": 155.0,
+              "drawn_hectares_per_window": 0.44049411764705887,
+              "wrongly_drawn_hectares_per_window": 0.2993725490196079,
+              "share_of_drawn_area_that_is_wrong": 0.6796289372006481
+            },
+            "conturban_own": {
+              "new_building_coverage": 0.22585455004622815,
+              "coverage_each_run": [
+                0.20410810917235148,
+                0.2285650148677744,
+                0.24489052609855858
+              ],
+              "iou": 0.27612998633993563,
+              "iou_each_run": [
+                0.2694539793834961,
+                0.2753178906763778,
+                0.28361808895993296
+              ],
+              "new_buildings_covered": 153.33333333333334,
+              "drawn_hectares_per_window": 0.4481803921568628,
+              "wrongly_drawn_hectares_per_window": 0.30736470588235293,
+              "share_of_drawn_area_that_is_wrong": 0.6858057854855363
+            },
+            "refresh": {
+              "new_building_coverage": 0.3771082533580095,
+              "coverage_each_run": [
+                0.371075977634381,
+                0.31619890443749715,
+                0.44404987800215046
+              ],
+              "iou": 0.2751356666851933,
+              "iou_each_run": [
+                0.2698206277623463,
+                0.2725296706007004,
+                0.28305670169253316
+              ],
+              "new_buildings_covered": 280.6666666666667,
+              "drawn_hectares_per_window": 21.955058823529413,
+              "wrongly_drawn_hectares_per_window": 13.497960784313726,
+              "share_of_drawn_area_that_is_wrong": 0.6147995727457516
+            },
+            "full_capped_current": {
+              "new_building_coverage": 0.21672817513924972,
+              "coverage_each_run": [
+                0.17072460968912706,
+                0.24320390859228846,
+                0.23625600713633355
+              ],
+              "iou": 0.27759415226020717,
+              "iou_each_run": [
+                0.272068337322503,
+                0.27485753566411947,
+                0.28585658379399903
+              ],
+              "new_buildings_covered": 151.66666666666666,
+              "drawn_hectares_per_window": 0.21243137254901964,
+              "wrongly_drawn_hectares_per_window": 0.13472941176470588,
+              "share_of_drawn_area_that_is_wrong": 0.6342255861177774
+            },
+            "full_capped_conturban_best": {
+              "new_building_coverage": 0.25067059445367484,
+              "coverage_each_run": [
+                0.21710146767751745,
+                0.26432454378403575,
+                0.27058577189947125
+              ],
+              "iou": 0.27744238817269146,
+              "iou_each_run": [
+                0.2719068930812718,
+                0.2748557913420832,
+                0.2855644800947193
+              ],
+              "new_buildings_covered": 168.66666666666666,
+              "drawn_hectares_per_window": 0.3652,
+              "wrongly_drawn_hectares_per_window": 0.23414901960784315,
+              "share_of_drawn_area_that_is_wrong": 0.641152846680841
+            },
+            "full_capped_conturban_own": {
+              "new_building_coverage": 0.2522008262364101,
+              "coverage_each_run": [
+                0.22180935433496052,
+                0.2642073524747986,
+                0.27058577189947125
+              ],
+              "iou": 0.2775803656827203,
+              "iou_each_run": [
+                0.27232156439747307,
+                0.27485505255596854,
+                0.2855644800947193
+              ],
+              "new_buildings_covered": 171.0,
+              "drawn_hectares_per_window": 0.3680862745098039,
+              "wrongly_drawn_hectares_per_window": 0.23519215686274508,
+              "share_of_drawn_area_that_is_wrong": 0.6389593232618099
+            }
+          },
+          "coverage": {
+            "full_minus_current": {
+              "mean": 0.06928503617552963,
+              "ci95": [
+                0.028828499054371737,
+                0.12296752862790598
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 0,
+              "each_run": [
+                0.06084290602825132,
+                0.05997878427992883,
+                0.08703341821840871
+              ]
+            },
+            "full_minus_conturban_best": {
+              "mean": 0.03442539975902944,
+              "ci95": [
+                0.013791212969857728,
+                0.06366070576596891
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 0,
+              "each_run": [
+                0.03197006257186637,
+                0.02972030105300498,
+                0.04158583565221698
+              ]
+            },
+            "full_minus_conturban_own": {
+              "mean": 0.037057194066955304,
+              "ci95": [
+                0.01420767231855527,
+                0.06746440868469623
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 0,
+              "each_run": [
+                0.02703990261090558,
+                0.042545843937743355,
+                0.04158583565221698
+              ]
+            },
+            "full_minus_catalogue": {
+              "mean": 0.027152291166070142,
+              "ci95": [
+                -0.005408455429764167,
+                0.0649063736783035
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.01817626814608925,
+                0.027120440540871243,
+                0.03616016481124994
+              ]
+            },
+            "full_minus_short": {
+              "mean": 0.008973330706822541,
+              "ci95": [
+                0.0033115033115033075,
+                0.014504532336586799
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 0,
+              "each_run": [
+                0.005565313800480774,
+                0.010652897232466521,
+                0.010701781087520327
+              ]
+            },
+            "short_minus_wrong": {
+              "mean": 0.09740525580344998,
+              "ci95": [
+                0.029555607623098234,
+                0.1803726487937014
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 0,
+              "each_run": [
+                0.08924339586827428,
+                0.0940160111973843,
+                0.10895636034469132
+              ]
+            },
+            "full_minus_initial": {
+              "mean": 0.1580951071141912,
+              "ci95": [
+                0.06186665702498404,
+                0.25657249716336045
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 0,
+              "each_run": [
+                0.14641813838484372,
+                0.1528654137957801,
+                0.17500176916194976
+              ]
+            },
+            "refresh_minus_full": {
+              "mean": 0.11419650924482606,
+              "ci95": [
+                0.07129572981341609,
+                0.15472490472490474
+              ],
+              "regions": 6,
+              "regions_higher": 6,
+              "regions_lower": 0,
+              "each_run": [
+                0.13992796585112388,
+                0.04508804563197938,
+                0.15757351625137495
+              ]
+            }
+          },
+          "iou": {
+            "full_minus_current": {
+              "mean": -4.6921442675235146e-05,
+              "ci95": [
+                -0.0010200194369731075,
+                0.000727033058324116
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                0.0009739495835463194,
+                -0.003013029671254573,
+                0.0018983157596825482
+              ]
+            },
+            "full_minus_conturban_best": {
+              "mean": 0.0011365921226026937,
+              "ci95": [
+                6.446355460846946e-06,
+                0.003216370660463558
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                0.0026659739100330765,
+                -0.001839324593161033,
+                0.0025831270509360377
+              ]
+            },
+            "full_minus_conturban_own": {
+              "mean": 0.0018045935454881195,
+              "ci95": [
+                -3.0777435242092727e-06,
+                0.0052332847801874775
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.0034388537660781115,
+                -0.0006082001805497913,
+                0.0025831270509360377
+              ]
+            },
+            "full_minus_catalogue": {
+              "mean": 0.0005129173471976099,
+              "ci95": [
+                -0.0009387729655312821,
+                0.002425339698691104
+              ],
+              "regions": 6,
+              "regions_higher": 3,
+              "regions_lower": 3,
+              "each_run": [
+                0.0003614807575316852,
+                0.0006386059995996153,
+                0.0005386652844615291
+              ]
+            },
+            "full_minus_short": {
+              "mean": -0.0007820298042320911,
+              "ci95": [
+                -0.0019489013598831455,
+                -0.0001262936609935141
+              ],
+              "regions": 6,
+              "regions_higher": 0,
+              "regions_lower": 6,
+              "each_run": [
+                0.00013175248535536357,
+                -0.002562081867956608,
+                8.4239969904971e-05
+              ]
+            },
+            "short_minus_wrong": {
+              "mean": -0.0007690408063573854,
+              "ci95": [
+                -0.003246048026633965,
+                0.0009899366387607247
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                -0.000365815516813528,
+                -0.00327645624605636,
+                0.0013351493437977317
+              ]
+            },
+            "full_minus_initial": {
+              "mean": 0.007051137743368321,
+              "ci95": [
+                0.00018119540927606184,
+                0.01998614416906143
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.007768393810433136,
+                0.005703861216670669,
+                0.007681158203001161
+              ]
+            },
+            "refresh_minus_full": {
+              "mean": -0.0027989132002304534,
+              "ci95": [
+                -0.007207283822228617,
+                0.0015687288623814665
+              ],
+              "regions": 6,
+              "regions_higher": 3,
+              "regions_lower": 3,
+              "each_run": [
+                -0.003072205387227913,
+                -0.0021800198951275837,
+                -0.0031445143183358635
+              ]
+            }
+          },
+          "versus": {
+            "current": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.06928503617552963,
+                "ci95": [
+                  0.028828499054371737,
+                  0.12296752862790598
+                ],
+                "regions": 6,
+                "regions_higher": 5,
+                "regions_lower": 0,
+                "each_run": [
+                  0.06084290602825132,
+                  0.05997878427992883,
+                  0.08703341821840871
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.023101467201595862,
+                "ci95": [
+                  0.009823167934050877,
+                  0.03685809041816983
+                ],
+                "regions": 6,
+                "regions_higher": 5,
+                "regions_lower": 0,
+                "each_run": [
+                  0.000419503934121319,
+                  0.03207183406669958,
+                  0.036813063603966696
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 0.265921568627451,
+                "full_capped": 0.21243137254901964
+              }
+            },
+            "conturban_best": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.03442539975902944,
+                "ci95": [
+                  0.013791212969857728,
+                  0.06366070576596891
+                ],
+                "regions": 6,
+                "regions_higher": 5,
+                "regions_lower": 0,
+                "each_run": [
+                  0.03197006257186637,
+                  0.02972030105300498,
+                  0.04158583565221698
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.022184250099520825,
+                "ci95": [
+                  0.001344271364805245,
+                  0.052622426306636834
+                ],
+                "regions": 6,
+                "regions_higher": 4,
+                "regions_lower": 0,
+                "each_run": [
+                  0.01792351846612678,
+                  0.022933986031522996,
+                  0.0256952458009127
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 0.44049411764705887,
+                "full_capped": 0.3652
+              }
+            },
+            "conturban_own": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.037057194066955304,
+                "ci95": [
+                  0.01420767231855527,
+                  0.06746440868469623
+                ],
+                "regions": 6,
+                "regions_higher": 5,
+                "regions_lower": 0,
+                "each_run": [
+                  0.02703990261090558,
+                  0.042545843937743355,
+                  0.04158583565221698
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.026346276190181987,
+                "ci95": [
+                  0.007559875484403786,
+                  0.05481729642603525
+                ],
+                "regions": 6,
+                "regions_higher": 5,
+                "regions_lower": 0,
+                "each_run": [
+                  0.01770124516260904,
+                  0.035642337607024226,
+                  0.0256952458009127
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 0.4481803921568628,
+                "full_capped": 0.3680862745098039
+              }
+            }
+          }
+        },
+        "3": {
+          "regions_with_new_buildings": 6,
+          "new_buildings_x_windows": 3574,
+          "methods": {
+            "initial": {
+              "new_building_coverage": 0.07982186052081841,
+              "coverage_each_run": [
+                0.07276081184476167,
+                0.08600833580641215,
+                0.0806964339112814
+              ],
+              "iou": 0.2619804990511067,
+              "iou_each_run": [
+                0.25578755884430643,
+                0.26175663860951737,
+                0.26839729969949655
+              ],
+              "new_buildings_covered": 354.3333333333333,
+              "drawn_hectares_per_window": 0.0,
+              "wrongly_drawn_hectares_per_window": 0.0,
+              "share_of_drawn_area_that_is_wrong": null
+            },
+            "current": {
+              "new_building_coverage": 0.1787887424099065,
+              "coverage_each_run": [
+                0.16448192739894402,
+                0.19185205181988554,
+                0.18003224801089
+              ],
+              "iou": 0.2748960528357551,
+              "iou_each_run": [
+                0.2685881605649773,
+                0.2757134431556123,
+                0.2803865547866756
+              ],
+              "new_buildings_covered": 507.3333333333333,
+              "drawn_hectares_per_window": 0.7546901960784314,
+              "wrongly_drawn_hectares_per_window": 0.5141411764705883,
+              "share_of_drawn_area_that_is_wrong": 0.6812612369184083
+            },
+            "catalogue": {
+              "new_building_coverage": 0.2386827716364567,
+              "coverage_each_run": [
+                0.23704801057502287,
+                0.233552326977735,
+                0.24544797735661214
+              ],
+              "iou": 0.27539665172007605,
+              "iou_each_run": [
+                0.27010818074735,
+                0.2724526877155042,
+                0.2836290866973739
+              ],
+              "new_buildings_covered": 612.3333333333334,
+              "drawn_hectares_per_window": 2.0750039215686273,
+              "wrongly_drawn_hectares_per_window": 1.3874745098039214,
+              "share_of_drawn_area_that_is_wrong": 0.6686611506522075
+            },
+            "short": {
+              "new_building_coverage": 0.26299052666856393,
+              "coverage_each_run": [
+                0.2549431255388406,
+                0.24895044499105878,
+                0.2850780094757925
+              ],
+              "iou": 0.2770557790232379,
+              "iou_each_run": [
+                0.26977728610446006,
+                0.2774677174522362,
+                0.2839223335130174
+              ],
+              "new_buildings_covered": 644.3333333333334,
+              "drawn_hectares_per_window": 1.3376000000000001,
+              "wrongly_drawn_hectares_per_window": 0.7890588235294118,
+              "share_of_drawn_area_that_is_wrong": 0.5899064171122995
+            },
+            "full": {
+              "new_building_coverage": 0.2695690706289093,
+              "coverage_each_run": [
+                0.2540066940738758,
+                0.2636936373049231,
+                0.29100688050792894
+              ],
+              "iou": 0.2754192628847198,
+              "iou_each_run": [
+                0.26945364851748355,
+                0.27318906873393184,
+                0.2836150714027439
+              ],
+              "new_buildings_covered": 672.3333333333334,
+              "drawn_hectares_per_window": 1.4245882352941177,
+              "wrongly_drawn_hectares_per_window": 0.9158588235294118,
+              "share_of_drawn_area_that_is_wrong": 0.6428937154182839
+            },
+            "wrong": {
+              "new_building_coverage": 0.1476888049104166,
+              "coverage_each_run": [
+                0.14371916986434874,
+                0.14506629616514594,
+                0.15428094870175524
+              ],
+              "iou": 0.2773077005197698,
+              "iou_each_run": [
+                0.2705165107990938,
+                0.28021115375190403,
+                0.28119543700831146
+              ],
+              "new_buildings_covered": 425.6666666666667,
+              "drawn_hectares_per_window": 0.9007372549019609,
+              "wrongly_drawn_hectares_per_window": 0.5563686274509804,
+              "share_of_drawn_area_that_is_wrong": 0.6176813764759151
+            },
+            "conturban_best": {
+              "new_building_coverage": 0.23521245522290116,
+              "coverage_each_run": [
+                0.21748368787728034,
+                0.2440579836516945,
+                0.24409569413972865
+              ],
+              "iou": 0.27301568196434484,
+              "iou_each_run": [
+                0.2660991471045778,
+                0.274495299271831,
+                0.2784525995166256
+              ],
+              "new_buildings_covered": 587.0,
+              "drawn_hectares_per_window": 1.3354823529411766,
+              "wrongly_drawn_hectares_per_window": 0.8865647058823529,
+              "share_of_drawn_area_that_is_wrong": 0.6638535536840622
+            },
+            "conturban_own": {
+              "new_building_coverage": 0.23627378584574887,
+              "coverage_each_run": [
+                0.22886548124473705,
+                0.235860182152781,
+                0.24409569413972865
+              ],
+              "iou": 0.2716932795046387,
+              "iou_each_run": [
+                0.26421344818686154,
+                0.2724137908104289,
+                0.2784525995166256
+              ],
+              "new_buildings_covered": 595.3333333333334,
+              "drawn_hectares_per_window": 1.370901960784314,
+              "wrongly_drawn_hectares_per_window": 0.9145490196078432,
+              "share_of_drawn_area_that_is_wrong": 0.6671148235024887
+            },
+            "refresh": {
+              "new_building_coverage": 0.33172275509470484,
+              "coverage_each_run": [
+                0.326123054494926,
+                0.30386293630310907,
+                0.3651822744860794
+              ],
+              "iou": 0.2696249900692032,
+              "iou_each_run": [
+                0.2637746040966905,
+                0.26811614314295285,
+                0.27698422296796604
+              ],
+              "new_buildings_covered": 872.0,
+              "drawn_hectares_per_window": 25.79094117647059,
+              "wrongly_drawn_hectares_per_window": 15.481121568627449,
+              "share_of_drawn_area_that_is_wrong": 0.6002542312318202
+            },
+            "full_capped_current": {
+              "new_building_coverage": 0.20350595219558684,
+              "coverage_each_run": [
+                0.1787304440780163,
+                0.207664646853802,
+                0.22412276565494207
+              ],
+              "iou": 0.2746512924540567,
+              "iou_each_run": [
+                0.26812367346255,
+                0.2728308407785435,
+                0.2829993631210766
+              ],
+              "new_buildings_covered": 562.6666666666666,
+              "drawn_hectares_per_window": 0.6792784313725491,
+              "wrongly_drawn_hectares_per_window": 0.4329333333333334,
+              "share_of_drawn_area_that_is_wrong": 0.6373429706262702
+            },
+            "full_capped_conturban_best": {
+              "new_building_coverage": 0.24826249906582765,
+              "coverage_each_run": [
+                0.23759372855505786,
+                0.24080099374241593,
+                0.26639277490000907
+              ],
+              "iou": 0.27519572670403875,
+              "iou_each_run": [
+                0.26925472175855275,
+                0.2733090935015616,
+                0.283023364852002
+              ],
+              "new_buildings_covered": 628.3333333333334,
+              "drawn_hectares_per_window": 1.1645333333333332,
+              "wrongly_drawn_hectares_per_window": 0.746721568627451,
+              "share_of_drawn_area_that_is_wrong": 0.6412195746171151
+            },
+            "full_capped_conturban_own": {
+              "new_building_coverage": 0.2524756633389178,
+              "coverage_each_run": [
+                0.24418958828774218,
+                0.2468446268290021,
+                0.26639277490000907
+              ],
+              "iou": 0.27540233986501456,
+              "iou_each_run": [
+                0.26961519737426715,
+                0.2735684573687746,
+                0.283023364852002
+              ],
+              "new_buildings_covered": 628.6666666666666,
+              "drawn_hectares_per_window": 1.1714431372549021,
+              "wrongly_drawn_hectares_per_window": 0.7477803921568629,
+              "share_of_drawn_area_that_is_wrong": 0.6383411779671797
+            }
+          },
+          "coverage": {
+            "full_minus_current": {
+              "mean": 0.09078032821900277,
+              "ci95": [
+                0.02897956889915948,
+                0.17353580973413898
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 0,
+              "each_run": [
+                0.08952476667493177,
+                0.07184158548503759,
+                0.11097463249703898
+              ]
+            },
+            "full_minus_conturban_best": {
+              "mean": 0.03435661540600813,
+              "ci95": [
+                -0.0038320767206024386,
+                0.07777744787812946
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                0.03652300619659545,
+                0.01963565365322863,
+                0.046911186368200304
+              ]
+            },
+            "full_minus_conturban_own": {
+              "mean": 0.03329528478316039,
+              "ci95": [
+                -0.0037682521835509498,
+                0.07256103301117275
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.025141212829138723,
+                0.02783345515214214,
+                0.046911186368200304
+              ]
+            },
+            "full_minus_catalogue": {
+              "mean": 0.0308862989924526,
+              "ci95": [
+                -0.007508183907743827,
+                0.07690374675061855
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.016958683498852913,
+                0.03014131032718814,
+                0.045558903151316756
+              ]
+            },
+            "full_minus_short": {
+              "mean": 0.006578543960345327,
+              "ci95": [
+                -0.006943536446922537,
+                0.018563861283146882
+              ],
+              "regions": 6,
+              "regions_higher": 3,
+              "regions_lower": 2,
+              "each_run": [
+                -0.0009364314649648042,
+                0.014743192313864326,
+                0.005928871032136465
+              ]
+            },
+            "short_minus_wrong": {
+              "mean": 0.11530172175814735,
+              "ci95": [
+                0.02443640272416921,
+                0.2331136350539316
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 0,
+              "each_run": [
+                0.11122395567449185,
+                0.10388414882591286,
+                0.13079706077403724
+              ]
+            },
+            "full_minus_initial": {
+              "mean": 0.18974721010809084,
+              "ci95": [
+                0.06606422874842889,
+                0.3161829089021945
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 0,
+              "each_run": [
+                0.18124588222911409,
+                0.177685301498511,
+                0.21031044659664755
+              ]
+            },
+            "refresh_minus_full": {
+              "mean": 0.06215368446579555,
+              "ci95": [
+                -0.00592607612440721,
+                0.11799440950384345
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.07211636042105025,
+                0.04016929899818592,
+                0.07417539397815047
+              ]
+            }
+          },
+          "iou": {
+            "full_minus_current": {
+              "mean": 0.0005232100489646827,
+              "ci95": [
+                -0.002375268590160221,
+                0.0032590047963937737
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                0.0008654879525062132,
+                -0.0025243744216804295,
+                0.0032285166160682644
+              ]
+            },
+            "full_minus_conturban_best": {
+              "mean": 0.002403580920374968,
+              "ci95": [
+                3.744438665102516e-05,
+                0.006573335635375731
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                0.003354501412905752,
+                -0.0013062305378991012,
+                0.005162471886118253
+              ]
+            },
+            "full_minus_conturban_own": {
+              "mean": 0.0037259833800810708,
+              "ci95": [
+                -4.3528806817075586e-05,
+                0.010778692655730277
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                0.005240200330622012,
+                0.0007752779235029478,
+                0.005162471886118253
+              ]
+            },
+            "full_minus_catalogue": {
+              "mean": 2.2611164643740265e-05,
+              "ci95": [
+                -0.0009631172533615812,
+                0.0008464886467742632
+              ],
+              "regions": 6,
+              "regions_higher": 3,
+              "regions_lower": 3,
+              "each_run": [
+                -0.0006545322298664516,
+                0.0007363810184276842,
+                -1.4015294630011684e-05
+              ]
+            },
+            "full_minus_short": {
+              "mean": -0.001636516138518133,
+              "ci95": [
+                -0.0038498755534119573,
+                -0.00028292795999284676
+              ],
+              "regions": 6,
+              "regions_higher": 0,
+              "regions_lower": 6,
+              "each_run": [
+                -0.00032363758697653844,
+                -0.004278648718304368,
+                -0.000307262110273492
+              ]
+            },
+            "short_minus_wrong": {
+              "mean": -0.0002519214965318618,
+              "ci95": [
+                -0.004922542423097301,
+                0.00367353303051327
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                -0.0007392246946336644,
+                -0.002743436299667832,
+                0.0027268965047059107
+              ]
+            },
+            "full_minus_initial": {
+              "mean": 0.013438763833613017,
+              "ci95": [
+                0.0008871207846702459,
+                0.0357041475977085
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.013666089673177161,
+                0.01143243012441452,
+                0.015217771703247368
+              ]
+            },
+            "refresh_minus_full": {
+              "mean": -0.005794272815516622,
+              "ci95": [
+                -0.013654425207644025,
+                0.0029732322324008595
+              ],
+              "regions": 6,
+              "regions_higher": 2,
+              "regions_lower": 4,
+              "each_run": [
+                -0.005679044420793038,
+                -0.005072925590979021,
+                -0.006630848434777806
+              ]
+            }
+          },
+          "versus": {
+            "current": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.09078032821900277,
+                "ci95": [
+                  0.02897956889915948,
+                  0.17353580973413898
+                ],
+                "regions": 6,
+                "regions_higher": 5,
+                "regions_lower": 0,
+                "each_run": [
+                  0.08952476667493177,
+                  0.07184158548503759,
+                  0.11097463249703898
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.0247172097856803,
+                "ci95": [
+                  0.009745642312657307,
+                  0.04112131513831068
+                ],
+                "regions": 6,
+                "regions_higher": 5,
+                "regions_lower": 0,
+                "each_run": [
+                  0.014248516679072287,
+                  0.015812595033916466,
+                  0.04409051764405214
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 0.7546901960784314,
+                "full_capped": 0.6792784313725491
+              }
+            },
+            "conturban_best": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.03435661540600813,
+                "ci95": [
+                  -0.0038320767206024386,
+                  0.07777744787812946
+                ],
+                "regions": 6,
+                "regions_higher": 4,
+                "regions_lower": 2,
+                "each_run": [
+                  0.03652300619659545,
+                  0.01963565365322863,
+                  0.046911186368200304
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.013050043842926481,
+                "ci95": [
+                  -0.016797970168271184,
+                  0.05202455054031954
+                ],
+                "regions": 6,
+                "regions_higher": 3,
+                "regions_lower": 3,
+                "each_run": [
+                  0.02011004067777754,
+                  -0.003256989909278557,
+                  0.022297080760280457
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 1.3354823529411766,
+                "full_capped": 1.1645333333333332
+              }
+            },
+            "conturban_own": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.03329528478316039,
+                "ci95": [
+                  -0.0037682521835509498,
+                  0.07256103301117275
+                ],
+                "regions": 6,
+                "regions_higher": 5,
+                "regions_lower": 1,
+                "each_run": [
+                  0.025141212829138723,
+                  0.02783345515214214,
+                  0.046911186368200304
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.01620187749316889,
+                "ci95": [
+                  -0.012342444241881037,
+                  0.04982921805646481
+                ],
+                "regions": 6,
+                "regions_higher": 4,
+                "regions_lower": 2,
+                "each_run": [
+                  0.015324107043005126,
+                  0.010984444676221084,
+                  0.022297080760280457
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 1.370901960784314,
+                "full_capped": 1.1714431372549021
+              }
+            }
+          }
+        },
+        "6": {
+          "regions_with_new_buildings": 6,
+          "new_buildings_x_windows": 6790,
+          "methods": {
+            "initial": {
+              "new_building_coverage": 0.06880803801572107,
+              "coverage_each_run": [
+                0.0627387076939072,
+                0.07201379125460537,
+                0.07167161509865065
+              ],
+              "iou": 0.2598275526803247,
+              "iou_each_run": [
+                0.25407363817068734,
+                0.25997155735214034,
+                0.2654374625181465
+              ],
+              "new_buildings_covered": 557.0,
+              "drawn_hectares_per_window": 0.0,
+              "wrongly_drawn_hectares_per_window": 0.0,
+              "share_of_drawn_area_that_is_wrong": null
+            },
+            "current": {
+              "new_building_coverage": 0.17684614392365525,
+              "coverage_each_run": [
+                0.15935956439615825,
+                0.19661922929471484,
+                0.17455963808009256
+              ],
+              "iou": 0.27379721389554257,
+              "iou_each_run": [
+                0.2680679982655075,
+                0.2749058020627772,
+                0.2784178413583431
+              ],
+              "new_buildings_covered": 880.6666666666666,
+              "drawn_hectares_per_window": 1.4842274509803923,
+              "wrongly_drawn_hectares_per_window": 0.9928392156862744,
+              "share_of_drawn_area_that_is_wrong": 0.6689265954692214
+            },
+            "catalogue": {
+              "new_building_coverage": 0.23692233345592198,
+              "coverage_each_run": [
+                0.23093652425270014,
+                0.2367682170190212,
+                0.24306225909604465
+              ],
+              "iou": 0.2758622148724324,
+              "iou_each_run": [
+                0.27094059337187626,
+                0.27257907378889895,
+                0.28406697745652193
+              ],
+              "new_buildings_covered": 1115.3333333333333,
+              "drawn_hectares_per_window": 4.062972549019609,
+              "wrongly_drawn_hectares_per_window": 2.758674509803922,
+              "share_of_drawn_area_that_is_wrong": 0.6789793621592614
+            },
+            "short": {
+              "new_building_coverage": 0.2553427064902057,
+              "coverage_each_run": [
+                0.2426968267677744,
+                0.24679300456340578,
+                0.2765382881394368
+              ],
+              "iou": 0.27657364886197977,
+              "iou_each_run": [
+                0.26937067655202923,
+                0.2778423661621355,
+                0.28250790387177477
+              ],
+              "new_buildings_covered": 1159.0,
+              "drawn_hectares_per_window": 2.6047450980392157,
+              "wrongly_drawn_hectares_per_window": 1.5587921568627454,
+              "share_of_drawn_area_that_is_wrong": 0.5984432634257238
+            },
+            "full": {
+              "new_building_coverage": 0.2733756178573594,
+              "coverage_each_run": [
+                0.26385650582090386,
+                0.2624812165924619,
+                0.29378913115871247
+              ],
+              "iou": 0.2756317484860845,
+              "iou_each_run": [
+                0.27049715299698424,
+                0.2732893571362827,
+                0.28310873532498654
+              ],
+              "new_buildings_covered": 1249.0,
+              "drawn_hectares_per_window": 2.8519921568627455,
+              "wrongly_drawn_hectares_per_window": 1.8290431372549019,
+              "share_of_drawn_area_that_is_wrong": 0.6413212367550443
+            },
+            "wrong": {
+              "new_building_coverage": 0.14220926755464494,
+              "coverage_each_run": [
+                0.14194528993251443,
+                0.14128178947366044,
+                0.14340072325775993
+              ],
+              "iou": 0.27609505204234236,
+              "iou_each_run": [
+                0.2696348694925996,
+                0.27958293260029815,
+                0.27906735403412913
+              ],
+              "new_buildings_covered": 693.3333333333334,
+              "drawn_hectares_per_window": 1.6534666666666666,
+              "wrongly_drawn_hectares_per_window": 1.020886274509804,
+              "share_of_drawn_area_that_is_wrong": 0.6174217449256939
+            },
+            "conturban_best": {
+              "new_building_coverage": 0.23269910371714822,
+              "coverage_each_run": [
+                0.21405477024342956,
+                0.24145639757155213,
+                0.24258614333646297
+              ],
+              "iou": 0.2726258017695899,
+              "iou_each_run": [
+                0.266043718767433,
+                0.27425525178720866,
+                0.27757843475412797
+              ],
+              "new_buildings_covered": 1064.3333333333333,
+              "drawn_hectares_per_window": 2.664839215686275,
+              "wrongly_drawn_hectares_per_window": 1.757349019607843,
+              "share_of_drawn_area_that_is_wrong": 0.6594578049074806
+            },
+            "conturban_own": {
+              "new_building_coverage": 0.2363333683978742,
+              "coverage_each_run": [
+                0.2270523832856021,
+                0.2393615785715575,
+                0.24258614333646297
+              ],
+              "iou": 0.2712918093368788,
+              "iou_each_run": [
+                0.2635698273305793,
+                0.272727165925929,
+                0.27757843475412797
+              ],
+              "new_buildings_covered": 1101.0,
+              "drawn_hectares_per_window": 2.7270117647058822,
+              "wrongly_drawn_hectares_per_window": 1.8091450980392159,
+              "share_of_drawn_area_that_is_wrong": 0.6634166824851738
+            },
+            "refresh": {
+              "new_building_coverage": 0.32096876576272404,
+              "coverage_each_run": [
+                0.31930913087926677,
+                0.30289026118933876,
+                0.3407069052195666
+              ],
+              "iou": 0.2746192384769006,
+              "iou_each_run": [
+                0.2721613338549951,
+                0.2709237312493603,
+                0.2807726503263465
+              ],
+              "new_buildings_covered": 1747.0,
+              "drawn_hectares_per_window": 28.473678431372548,
+              "wrongly_drawn_hectares_per_window": 16.630235294117647,
+              "share_of_drawn_area_that_is_wrong": 0.5840564412567892
+            },
+            "full_capped_current": {
+              "new_building_coverage": 0.19229221871742522,
+              "coverage_each_run": [
+                0.17156697991274794,
+                0.19358143967595706,
+                0.21172823656357062
+              ],
+              "iou": 0.2736334946036769,
+              "iou_each_run": [
+                0.26731616377626416,
+                0.27260425267698657,
+                0.28098006735778
+              ],
+              "new_buildings_covered": 980.6666666666666,
+              "drawn_hectares_per_window": 1.4099921568627451,
+              "wrongly_drawn_hectares_per_window": 0.9071921568627451,
+              "share_of_drawn_area_that_is_wrong": 0.6434022717411861
+            },
+            "full_capped_conturban_best": {
+              "new_building_coverage": 0.245118305455028,
+              "coverage_each_run": [
+                0.24124527945337348,
+                0.23279999002058302,
+                0.2613096468911275
+              ],
+              "iou": 0.2751558487826948,
+              "iou_each_run": [
+                0.26995006562022567,
+                0.2735482018870678,
+                0.28196927884079087
+              ],
+              "new_buildings_covered": 1152.0,
+              "drawn_hectares_per_window": 2.4085411764705884,
+              "wrongly_drawn_hectares_per_window": 1.5624705882352943,
+              "share_of_drawn_area_that_is_wrong": 0.6487207291697196
+            },
+            "full_capped_conturban_own": {
+              "new_building_coverage": 0.24864790920061783,
+              "coverage_each_run": [
+                0.2487857121532082,
+                0.2358483685575179,
+                0.2613096468911275
+              ],
+              "iou": 0.27518628767808645,
+              "iou_each_run": [
+                0.2702199995011574,
+                0.27336958469231104,
+                0.28196927884079087
+              ],
+              "new_buildings_covered": 1156.0,
+              "drawn_hectares_per_window": 2.421835294117647,
+              "wrongly_drawn_hectares_per_window": 1.5601490196078431,
+              "share_of_drawn_area_that_is_wrong": 0.6442011244105912
+            }
+          },
+          "coverage": {
+            "full_minus_current": {
+              "mean": 0.09652947393370419,
+              "ci95": [
+                0.03135108254704796,
+                0.16999556343306343
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.10449694142474564,
+                0.06586198729774705,
+                0.1192294930786199
+              ]
+            },
+            "full_minus_conturban_best": {
+              "mean": 0.04067651414021118,
+              "ci95": [
+                -0.009166966051191678,
+                0.09794192394104366
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                0.0498017355774743,
+                0.02102481902090976,
+                0.05120298782224949
+              ]
+            },
+            "full_minus_conturban_own": {
+              "mean": 0.03704224945948522,
+              "ci95": [
+                -0.011713416324367329,
+                0.0877328619898865
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                0.03680412253530176,
+                0.023119638020904405,
+                0.05120298782224949
+              ]
+            },
+            "full_minus_catalogue": {
+              "mean": 0.03645328440143743,
+              "ci95": [
+                -0.011838705453052432,
+                0.09626431699495079
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.032919981568203756,
+                0.025712999573440674,
+                0.05072687206266782
+              ]
+            },
+            "full_minus_short": {
+              "mean": 0.018032911367153733,
+              "ci95": [
+                0.003561903331355787,
+                0.034980061802244895
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 1,
+              "each_run": [
+                0.02115967905312945,
+                0.015688212029056084,
+                0.017250843019275663
+              ]
+            },
+            "short_minus_wrong": {
+              "mean": 0.11313343893556073,
+              "ci95": [
+                0.024230517329108876,
+                0.2135639812675115
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.10075153683525999,
+                0.10551121508974536,
+                0.1331375648816769
+              ]
+            },
+            "full_minus_initial": {
+              "mean": 0.20456757984163831,
+              "ci95": [
+                0.08185460917209235,
+                0.3229808176251148
+              ],
+              "regions": 6,
+              "regions_higher": 6,
+              "regions_lower": 0,
+              "each_run": [
+                0.20111779812699668,
+                0.19046742533785652,
+                0.22211751606006183
+              ]
+            },
+            "refresh_minus_full": {
+              "mean": 0.04759314790536462,
+              "ci95": [
+                -0.0483284809869317,
+                0.11535763035763036
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.05545262505836288,
+                0.04040904459687691,
+                0.04691777406085407
+              ]
+            }
+          },
+          "iou": {
+            "full_minus_current": {
+              "mean": 0.0018345345905419492,
+              "ci95": [
+                -0.0010091743394977663,
+                0.004737060548481802
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                0.0024291547314768173,
+                -0.0016164449264944244,
+                0.004690893966643454
+              ]
+            },
+            "full_minus_conturban_best": {
+              "mean": 0.003005946716494618,
+              "ci95": [
+                0.0001364718902601687,
+                0.007735660662857499
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                0.004453434229551243,
+                -0.0009658946509259377,
+                0.00553030057085855
+              ]
+            },
+            "full_minus_conturban_own": {
+              "mean": 0.004339939149205748,
+              "ci95": [
+                0.00014799132422072445,
+                0.011924573779412216
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.00692732566640492,
+                0.0005621912103537727,
+                0.00553030057085855
+              ]
+            },
+            "full_minus_catalogue": {
+              "mean": -0.00023046638634786898,
+              "ci95": [
+                -0.0014332595232911095,
+                0.0010618042790460928
+              ],
+              "regions": 6,
+              "regions_higher": 2,
+              "regions_lower": 4,
+              "each_run": [
+                -0.00044344037489200033,
+                0.0007102833473837759,
+                -0.0009582421315353825
+              ]
+            },
+            "full_minus_short": {
+              "mean": -0.0009419003758952796,
+              "ci95": [
+                -0.001731306421654659,
+                -0.00022058891153998542
+              ],
+              "regions": 6,
+              "regions_higher": 1,
+              "regions_lower": 5,
+              "each_run": [
+                0.001126476444955037,
+                -0.004553009025852689,
+                0.0006008314532118137
+              ]
+            },
+            "short_minus_wrong": {
+              "mean": 0.00047859681963747695,
+              "ci95": [
+                -0.005234422269088028,
+                0.00563055860830811
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                -0.00026419294057042586,
+                -0.0017405664381627366,
+                0.003440549837645593
+              ]
+            },
+            "full_minus_initial": {
+              "mean": 0.015804195805759806,
+              "ci95": [
+                0.0016756957026029774,
+                0.03900460873935369
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.016423514826296923,
+                0.013317799784142423,
+                0.017671272806840065
+              ]
+            },
+            "refresh_minus_full": {
+              "mean": -0.0010125100091838979,
+              "ci95": [
+                -0.010106587127587332,
+                0.007662537938547335
+              ],
+              "regions": 6,
+              "regions_higher": 3,
+              "regions_lower": 3,
+              "each_run": [
+                0.0016641808580108025,
+                -0.002365625886922446,
+                -0.002336084998640048
+              ]
+            }
+          },
+          "versus": {
+            "current": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.09652947393370419,
+                "ci95": [
+                  0.03135108254704796,
+                  0.16999556343306343
+                ],
+                "regions": 6,
+                "regions_higher": 5,
+                "regions_lower": 1,
+                "each_run": [
+                  0.10449694142474564,
+                  0.06586198729774705,
+                  0.1192294930786199
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.015446074793769991,
+                "ci95": [
+                  0.0007586308136260106,
+                  0.030720941812491114
+                ],
+                "regions": 6,
+                "regions_higher": 4,
+                "regions_lower": 2,
+                "each_run": [
+                  0.012207415516589723,
+                  -0.003037789618757779,
+                  0.03716859848347804
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 1.4842274509803923,
+                "full_capped": 1.4099921568627451
+              }
+            },
+            "conturban_best": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.04067651414021118,
+                "ci95": [
+                  -0.009166966051191678,
+                  0.09794192394104366
+                ],
+                "regions": 6,
+                "regions_higher": 4,
+                "regions_lower": 2,
+                "each_run": [
+                  0.0498017355774743,
+                  0.02102481902090976,
+                  0.05120298782224949
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.012419201737879767,
+                "ci95": [
+                  -0.025252711852135488,
+                  0.06189376375645587
+                ],
+                "regions": 6,
+                "regions_higher": 3,
+                "regions_lower": 3,
+                "each_run": [
+                  0.027190509209943894,
+                  -0.008656407550969095,
+                  0.0187235035546645
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 2.664839215686275,
+                "full_capped": 2.4085411764705884
+              }
+            },
+            "conturban_own": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.03704224945948522,
+                "ci95": [
+                  -0.011713416324367329,
+                  0.0877328619898865
+                ],
+                "regions": 6,
+                "regions_higher": 4,
+                "regions_lower": 2,
+                "each_run": [
+                  0.03680412253530176,
+                  0.023119638020904405,
+                  0.05120298782224949
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.012314540802743667,
+                "ci95": [
+                  -0.022808721871221876,
+                  0.05057916094236381
+                ],
+                "regions": 6,
+                "regions_higher": 4,
+                "regions_lower": 2,
+                "each_run": [
+                  0.021733328867606067,
+                  -0.0035132100140395626,
+                  0.0187235035546645
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 2.7270117647058822,
+                "full_capped": 2.421835294117647
+              }
+            }
+          }
+        },
+        "12": {
+          "regions_with_new_buildings": 6,
+          "new_buildings_x_windows": 10636,
+          "methods": {
+            "initial": {
+              "new_building_coverage": 0.06066022825880727,
+              "coverage_each_run": [
+                0.05801586744428252,
+                0.06172880958969079,
+                0.06223600774244851
+              ],
+              "iou": 0.2552374299886042,
+              "iou_each_run": [
+                0.2488914108200432,
+                0.2566341268905367,
+                0.26018675225523274
+              ],
+              "new_buildings_covered": 675.3333333333334,
+              "drawn_hectares_per_window": 0.0,
+              "wrongly_drawn_hectares_per_window": 0.0,
+              "share_of_drawn_area_that_is_wrong": null
+            },
+            "current": {
+              "new_building_coverage": 0.19116571975249066,
+              "coverage_each_run": [
+                0.18517719785887432,
+                0.2007999803615327,
+                0.18751998103706494
+              ],
+              "iou": 0.2690441943932045,
+              "iou_each_run": [
+                0.2630898092405638,
+                0.27048835174042235,
+                0.2735544221986273
+              ],
+              "new_buildings_covered": 1311.3333333333333,
+              "drawn_hectares_per_window": 2.817780392156863,
+              "wrongly_drawn_hectares_per_window": 1.9439529411764709,
+              "share_of_drawn_area_that_is_wrong": 0.6898880220003507
+            },
+            "catalogue": {
+              "new_building_coverage": 0.2514730213850224,
+              "coverage_each_run": [
+                0.23389711083115286,
+                0.26187545923178246,
+                0.2586464940921319
+              ],
+              "iou": 0.27070499532591624,
+              "iou_each_run": [
+                0.2650743508305941,
+                0.26880997041162197,
+                0.2782306647355328
+              ],
+              "new_buildings_covered": 1757.3333333333333,
+              "drawn_hectares_per_window": 7.6923529411764715,
+              "wrongly_drawn_hectares_per_window": 5.426376470588235,
+              "share_of_drawn_area_that_is_wrong": 0.7054247916188728
+            },
+            "short": {
+              "new_building_coverage": 0.2616959725682871,
+              "coverage_each_run": [
+                0.24511125444846002,
+                0.25569243105677675,
+                0.28428423219962434
+              ],
+              "iou": 0.27229517781058393,
+              "iou_each_run": [
+                0.26585354097869035,
+                0.27511712665288474,
+                0.2759148658001768
+              ],
+              "new_buildings_covered": 1812.0,
+              "drawn_hectares_per_window": 4.704603921568627,
+              "wrongly_drawn_hectares_per_window": 2.970494117647059,
+              "share_of_drawn_area_that_is_wrong": 0.6314015307491869
+            },
+            "full": {
+              "new_building_coverage": 0.28330945010626607,
+              "coverage_each_run": [
+                0.2712399781979303,
+                0.2645071207105884,
+                0.3141812514102796
+              ],
+              "iou": 0.27074768239309216,
+              "iou_each_run": [
+                0.2654759114353198,
+                0.2698385063293998,
+                0.2769286294145568
+              ],
+              "new_buildings_covered": 2015.3333333333333,
+              "drawn_hectares_per_window": 5.445043137254903,
+              "wrongly_drawn_hectares_per_window": 3.705537254901961,
+              "share_of_drawn_area_that_is_wrong": 0.6805340493170259
+            },
+            "wrong": {
+              "new_building_coverage": 0.15030495921004888,
+              "coverage_each_run": [
+                0.1622237753611732,
+                0.14871641556283186,
+                0.1399746867061416
+              ],
+              "iou": 0.27231131306260653,
+              "iou_each_run": [
+                0.2662260138266412,
+                0.2778361895847687,
+                0.27287173577640983
+              ],
+              "new_buildings_covered": 932.0,
+              "drawn_hectares_per_window": 2.9029882352941176,
+              "wrongly_drawn_hectares_per_window": 1.8419764705882353,
+              "share_of_drawn_area_that_is_wrong": 0.6345104841258906
+            },
+            "conturban_best": {
+              "new_building_coverage": 0.24533279219310603,
+              "coverage_each_run": [
+                0.2318291547321074,
+                0.24828810698175488,
+                0.2558811148654559
+              ],
+              "iou": 0.2697432526107069,
+              "iou_each_run": [
+                0.2629277404627857,
+                0.2718134198959272,
+                0.2744885974734078
+              ],
+              "new_buildings_covered": 1614.3333333333333,
+              "drawn_hectares_per_window": 4.932980392156862,
+              "wrongly_drawn_hectares_per_window": 3.396894117647059,
+              "share_of_drawn_area_that_is_wrong": 0.6886088829884491
+            },
+            "conturban_own": {
+              "new_building_coverage": 0.24742960732525401,
+              "coverage_each_run": [
+                0.23571249918378764,
+                0.2506952079265185,
+                0.2558811148654559
+              ],
+              "iou": 0.2684841840810777,
+              "iou_each_run": [
+                0.25986694497697094,
+                0.2710970097928545,
+                0.2744885974734078
+              ],
+              "new_buildings_covered": 1669.6666666666667,
+              "drawn_hectares_per_window": 4.991843137254902,
+              "wrongly_drawn_hectares_per_window": 3.446407843137255,
+              "share_of_drawn_area_that_is_wrong": 0.6904078810922918
+            },
+            "refresh": {
+              "new_building_coverage": 0.3095591351528915,
+              "coverage_each_run": [
+                0.3104100881530884,
+                0.28851084485671524,
+                0.3297564724488709
+              ],
+              "iou": 0.267058075572452,
+              "iou_each_run": [
+                0.26553099229510807,
+                0.2640473224368428,
+                0.2715959119854051
+              ],
+              "new_buildings_covered": 3076.3333333333335,
+              "drawn_hectares_per_window": 26.591780392156867,
+              "wrongly_drawn_hectares_per_window": 15.667482352941176,
+              "share_of_drawn_area_that_is_wrong": 0.5891851587929868
+            },
+            "full_capped_current": {
+              "new_building_coverage": 0.20455266692903104,
+              "coverage_each_run": [
+                0.18067222728845966,
+                0.19871706439294823,
+                0.23426870910568517
+              ],
+              "iou": 0.26930881197954715,
+              "iou_each_run": [
+                0.26277753082416216,
+                0.2700146816482166,
+                0.2751342234662626
+              ],
+              "new_buildings_covered": 1447.6666666666667,
+              "drawn_hectares_per_window": 2.7334980392156862,
+              "wrongly_drawn_hectares_per_window": 1.8575921568627454,
+              "share_of_drawn_area_that_is_wrong": 0.6795659372032101
+            },
+            "full_capped_conturban_best": {
+              "new_building_coverage": 0.2535969821679916,
+              "coverage_each_run": [
+                0.2458717381986271,
+                0.2402633517645543,
+                0.2746558565407932
+              ],
+              "iou": 0.2705953056454073,
+              "iou_each_run": [
+                0.2651830953194189,
+                0.2706019213026773,
+                0.2760009003141256
+              ],
+              "new_buildings_covered": 1818.3333333333333,
+              "drawn_hectares_per_window": 4.579388235294118,
+              "wrongly_drawn_hectares_per_window": 3.121356862745098,
+              "share_of_drawn_area_that_is_wrong": 0.6816100104132412
+            },
+            "full_capped_conturban_own": {
+              "new_building_coverage": 0.2504403920620685,
+              "coverage_each_run": [
+                0.24794108371167609,
+                0.22872423593373603,
+                0.2746558565407932
+              ],
+              "iou": 0.27042184084600596,
+              "iou_each_run": [
+                0.2652891747644304,
+                0.2699754474594618,
+                0.2760009003141256
+              ],
+              "new_buildings_covered": 1810.6666666666667,
+              "drawn_hectares_per_window": 4.566007843137255,
+              "wrongly_drawn_hectares_per_window": 3.103725490196079,
+              "share_of_drawn_area_that_is_wrong": 0.6797459831044754
+            }
+          },
+          "coverage": {
+            "full_minus_current": {
+              "mean": 0.09214373035377543,
+              "ci95": [
+                0.04008590079755271,
+                0.1475085777052887
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.08606278033905594,
+                0.0637071403490557,
+                0.12666127037321462
+              ]
+            },
+            "full_minus_conturban_best": {
+              "mean": 0.03797665791316001,
+              "ci95": [
+                -0.013058793068120309,
+                0.10980141563515917
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.03941082346582284,
+                0.016219013728833536,
+                0.05830013654482366
+              ]
+            },
+            "full_minus_conturban_own": {
+              "mean": 0.035879842781012077,
+              "ci95": [
+                -0.01808822156919324,
+                0.10103895657455404
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.03552747901414262,
+                0.013811912784069978,
+                0.05830013654482366
+              ]
+            },
+            "full_minus_catalogue": {
+              "mean": 0.03183642872124366,
+              "ci95": [
+                -0.019855700551305863,
+                0.08643659495021283
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.03734286736677738,
+                0.0026316614788059766,
+                0.05553475731814763
+              ]
+            },
+            "full_minus_short": {
+              "mean": 0.021613477537979046,
+              "ci95": [
+                0.002564405441279421,
+                0.04185016144522971
+              ],
+              "regions": 6,
+              "regions_higher": 3,
+              "regions_lower": 2,
+              "each_run": [
+                0.026128723749470242,
+                0.008814689653811688,
+                0.029897019210655212
+              ]
+            },
+            "short_minus_wrong": {
+              "mean": 0.11139101335823814,
+              "ci95": [
+                0.016217029485001994,
+                0.21165428425294475
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                0.08288747908728682,
+                0.10697601549394486,
+                0.14430954549348274
+              ]
+            },
+            "full_minus_initial": {
+              "mean": 0.2226492218474588,
+              "ci95": [
+                0.0979916474394526,
+                0.3569871450405994
+              ],
+              "regions": 6,
+              "regions_higher": 6,
+              "regions_lower": 0,
+              "each_run": [
+                0.21322411075364775,
+                0.20277831112089764,
+                0.25194524366783105
+              ]
+            },
+            "refresh_minus_full": {
+              "mean": 0.026249685046625466,
+              "ci95": [
+                -0.11658468559758021,
+                0.12169050643998792
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.039170109955158176,
+                0.02400372414612678,
+                0.015575221038591413
+              ]
+            }
+          },
+          "iou": {
+            "full_minus_current": {
+              "mean": 0.00170348799988767,
+              "ci95": [
+                -0.001783429853578677,
+                0.005049385296700488
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                0.002386102194756011,
+                -0.0006498454110224807,
+                0.0033742072159294798
+              ]
+            },
+            "full_minus_conturban_best": {
+              "mean": 0.0010044297823852148,
+              "ci95": [
+                -0.00024337040233855028,
+                0.002255941210515493
+              ],
+              "regions": 6,
+              "regions_higher": 3,
+              "regions_lower": 3,
+              "each_run": [
+                0.0025481709725340557,
+                -0.0019749135665273684,
+                0.0024400319411489574
+              ]
+            },
+            "full_minus_conturban_own": {
+              "mean": 0.0022634983120143923,
+              "ci95": [
+                -0.0002345667557022054,
+                0.005786927790922533
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                0.005608966458348852,
+                -0.0012585034634546323,
+                0.0024400319411489574
+              ]
+            },
+            "full_minus_catalogue": {
+              "mean": 4.268706717584625e-05,
+              "ci95": [
+                -0.0015743280233153634,
+                0.0017700498334987287
+              ],
+              "regions": 6,
+              "regions_higher": 3,
+              "regions_lower": 3,
+              "each_run": [
+                0.00040156060472568145,
+                0.0010285359177778786,
+                -0.0013020353209760212
+              ]
+            },
+            "full_minus_short": {
+              "mean": -0.0015474954174918107,
+              "ci95": [
+                -0.0026315307252941338,
+                -0.0005306026437843919
+              ],
+              "regions": 6,
+              "regions_higher": 1,
+              "regions_lower": 5,
+              "each_run": [
+                -0.00037762954337054966,
+                -0.005278620323484848,
+                0.0010137636143799644
+              ]
+            },
+            "short_minus_wrong": {
+              "mean": -1.6135252022585547e-05,
+              "ci95": [
+                -0.008151215099777167,
+                0.006918812502542261
+              ],
+              "regions": 6,
+              "regions_higher": 4,
+              "regions_lower": 2,
+              "each_run": [
+                -0.0003724728479508078,
+                -0.002719062931883972,
+                0.0030431300237670233
+              ]
+            },
+            "full_minus_initial": {
+              "mean": 0.015510252404487918,
+              "ci95": [
+                0.0017996730567439046,
+                0.03571198273819636
+              ],
+              "regions": 6,
+              "regions_higher": 5,
+              "regions_lower": 1,
+              "each_run": [
+                0.0165845006152766,
+                0.013204379438863137,
+                0.01674187715932401
+              ]
+            },
+            "refresh_minus_full": {
+              "mean": -0.003689606820640134,
+              "ci95": [
+                -0.017277526989045798,
+                0.01245994442875082
+              ],
+              "regions": 6,
+              "regions_higher": 2,
+              "regions_lower": 4,
+              "each_run": [
+                5.50808597883252e-05,
+                -0.0057911838925570405,
+                -0.0053327174291516845
+              ]
+            }
+          },
+          "versus": {
+            "current": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.09214373035377543,
+                "ci95": [
+                  0.04008590079755271,
+                  0.1475085777052887
+                ],
+                "regions": 6,
+                "regions_higher": 5,
+                "regions_lower": 1,
+                "each_run": [
+                  0.08606278033905594,
+                  0.0637071403490557,
+                  0.12666127037321462
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.013386947176540367,
+                "ci95": [
+                  -0.009255622740600267,
+                  0.03624440897947177
+                ],
+                "regions": 6,
+                "regions_higher": 4,
+                "regions_lower": 2,
+                "each_run": [
+                  -0.004504970570414646,
+                  -0.002082915968584511,
+                  0.046748728068620245
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 2.817780392156863,
+                "full_capped": 2.7334980392156862
+              }
+            },
+            "conturban_best": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.03797665791316001,
+                "ci95": [
+                  -0.013058793068120309,
+                  0.10980141563515917
+                ],
+                "regions": 6,
+                "regions_higher": 5,
+                "regions_lower": 1,
+                "each_run": [
+                  0.03941082346582284,
+                  0.016219013728833536,
+                  0.05830013654482366
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.008264189974885485,
+                "ci95": [
+                  -0.034462744455369836,
+                  0.06632874571911908
+                ],
+                "regions": 6,
+                "regions_higher": 2,
+                "regions_lower": 4,
+                "each_run": [
+                  0.014042583466519673,
+                  -0.008024755217200565,
+                  0.01877474167533735
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 4.932980392156862,
+                "full_capped": 4.579388235294118
+              }
+            },
+            "conturban_own": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.035879842781012077,
+                "ci95": [
+                  -0.01808822156919324,
+                  0.10103895657455404
+                ],
+                "regions": 6,
+                "regions_higher": 5,
+                "regions_lower": 1,
+                "each_run": [
+                  0.03552747901414262,
+                  0.013811912784069978,
+                  0.05830013654482366
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.003010784736814457,
+                "ci95": [
+                  -0.03615582083097602,
+                  0.04880366781203444
+                ],
+                "regions": 6,
+                "regions_higher": 2,
+                "regions_lower": 4,
+                "each_run": [
+                  0.012228584527888433,
+                  -0.0219709719927824,
+                  0.01877474167533735
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 4.991843137254902,
+                "full_capped": 4.566007843137255
+              }
+            }
+          },
+          "coverage_by_region": {
+            "initial": [
+              0.0073245438806765215,
+              0.012731481481481483,
+              0.025507998270644188,
+              0.09144542772861357,
+              0.08734939759036144,
+              0.1396025206010664
+            ],
+            "current": [
+              0.04115061925689173,
+              0.34722222222222227,
+              0.2027669693039343,
+              0.11504424778761062,
+              0.2590361445783132,
+              0.1817741153659719
+            ],
+            "catalogue": [
+              0.08902650153149555,
+              0.4548611111111111,
+              0.24816255944660615,
+              0.18289085545722714,
+              0.3253012048192771,
+              0.20859589594441752
+            ],
+            "short": [
+              0.06818484485284325,
+              0.4236111111111111,
+              0.348465196714224,
+              0.11209439528023597,
+              0.3905622489959839,
+              0.22725803845532397
+            ],
+            "full": [
+              0.10194433346650687,
+              0.4733796296296296,
+              0.4038045827929097,
+              0.11209439528023597,
+              0.3865461847389558,
+              0.22208757472935856
+            ],
+            "wrong": [
+              0.01531495538686909,
+              0.4270833333333333,
+              0.04842196281884998,
+              0.12979351032448377,
+              0.12650602409638553,
+              0.15470996930037162
+            ],
+            "conturban_best": [
+              0.056265814356106,
+              0.4710648148148148,
+              0.20103761348897534,
+              0.1622418879056047,
+              0.3624497991967872,
+              0.21893682339634835
+            ],
+            "conturban_own": [
+              0.06671993607670795,
+              0.4479166666666667,
+              0.2261132728058798,
+              0.18289085545722714,
+              0.3433734939759036,
+              0.2175634189691388
+            ],
+            "refresh": [
+              0.2319882807297909,
+              0.16435185185185183,
+              0.42585386943363596,
+              0.168141592920354,
+              0.5421686746987951,
+              0.32485054128292135
+            ],
+            "full_capped_current": [
+              0.05433479824210947,
+              0.4016203703703704,
+              0.24427150886294857,
+              0.11209439528023597,
+              0.2248995983935743,
+              0.1900953304249475
+            ],
+            "full_capped_conturban_best": [
+              0.0869623118923958,
+              0.4444444444444444,
+              0.3428447903156074,
+              0.11209439528023597,
+              0.32429718875502006,
+              0.21093876232024558
+            ],
+            "full_capped_conturban_own": [
+              0.0870288986549474,
+              0.42476851851851855,
+              0.33073929961089493,
+              0.11209439528023597,
+              0.3363453815261044,
+              0.21166585878170951
+            ]
+          },
+          "regions_used": [
+            "L15-0358E-1220N",
+            "L15-0434E-1218N",
+            "L15-0577E-1243N",
+            "L15-1049E-1370N",
+            "L15-1617E-1207N",
+            "L15-1669E-1160N"
+          ]
+        }
+      }
+    },
+    "transfer33": {
+      "regions": 23,
+      "region_names": [
+        "L15-0331E-1257N",
+        "L15-0357E-1223N",
+        "L15-0368E-1245N",
+        "L15-0506E-1204N",
+        "L15-0544E-1228N",
+        "L15-0586E-1127N",
+        "L15-0595E-1278N",
+        "L15-0760E-0887N",
+        "L15-0977E-1187N",
+        "L15-1025E-1366N",
+        "L15-1200E-0847N",
+        "L15-1203E-1203N",
+        "L15-1204E-1202N",
+        "L15-1204E-1204N",
+        "L15-1209E-1113N",
+        "L15-1210E-1025N",
+        "L15-1289E-1169N",
+        "L15-1296E-1198N",
+        "L15-1298E-1322N",
+        "L15-1389E-1284N",
+        "L15-1615E-1206N",
+        "L15-1690E-1211N",
+        "L15-1716E-1211N"
+      ],
+      "windows": 225,
+      "windows_per_region": [
+        13,
+        13,
+        8,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        1,
+        12,
+        9,
+        9,
+        13,
+        13,
+        4,
+        13,
+        13,
+        1,
+        12,
+        9,
+        1,
+        5
+      ],
+      "regions_without_a_window": [
+        "L15-0387E-1276N",
+        "L15-0566E-1185N",
+        "L15-0683E-1006N",
+        "L15-0924E-1108N",
+        "L15-1015E-1062N",
+        "L15-1172E-1306N",
+        "L15-1439E-1134N",
+        "L15-1538E-1163N",
+        "L15-1615E-1205N",
+        "L15-1709E-1112N"
+      ],
+      "months": {
+        "1": {
+          "regions_with_new_buildings": 23,
+          "new_buildings_x_windows": 5409,
+          "methods": {
+            "initial": {
+              "new_building_coverage": 0.11762645920620216,
+              "coverage_each_run": [
+                0.11377732629890952,
+                0.10546582460636884,
+                0.13363622671332817
+              ],
+              "iou": 0.3182892764528606,
+              "iou_each_run": [
+                0.31735675189179297,
+                0.30440952550880895,
+                0.33310155195797997
+              ],
+              "new_buildings_covered": 817.3333333333334,
+              "drawn_hectares_per_window": 0.0,
+              "wrongly_drawn_hectares_per_window": 0.0,
+              "share_of_drawn_area_that_is_wrong": null
+            },
+            "current": {
+              "new_building_coverage": 0.14273604948972876,
+              "coverage_each_run": [
+                0.1359939901342542,
+                0.13020852404502425,
+                0.16200563428990788
+              ],
+              "iou": 0.31909797695193065,
+              "iou_each_run": [
+                0.3183552025019931,
+                0.30519344684905503,
+                0.33374528150474364
+              ],
+              "new_buildings_covered": 915.3333333333334,
+              "drawn_hectares_per_window": 0.1775928888888889,
+              "wrongly_drawn_hectares_per_window": 0.07992414814814816,
+              "share_of_drawn_area_that_is_wrong": 0.4500413763647527
+            },
+            "catalogue": {
+              "new_building_coverage": 0.21713318392797162,
+              "coverage_each_run": [
+                0.21641243134090704,
+                0.20291478285398282,
+                0.2320723375890251
+              ],
+              "iou": 0.31977747334287676,
+              "iou_each_run": [
+                0.3183599606977201,
+                0.30672958442587595,
+                0.3342428749050344
+              ],
+              "new_buildings_covered": 1150.3333333333333,
+              "drawn_hectares_per_window": 0.5545031111111112,
+              "wrongly_drawn_hectares_per_window": 0.2915128888888889,
+              "share_of_drawn_area_that_is_wrong": 0.5257191223052952
+            },
+            "short": {
+              "new_building_coverage": 0.22190569593708095,
+              "coverage_each_run": [
+                0.2112371899356348,
+                0.22118542249874326,
+                0.23329447537686468
+              ],
+              "iou": 0.31965298449047347,
+              "iou_each_run": [
+                0.3186773022197648,
+                0.30590875178210103,
+                0.3343728994695546
+              ],
+              "new_buildings_covered": 1126.0,
+              "drawn_hectares_per_window": 0.3664213333333333,
+              "wrongly_drawn_hectares_per_window": 0.15498666666666666,
+              "share_of_drawn_area_that_is_wrong": 0.422973917093619
+            },
+            "full": {
+              "new_building_coverage": 0.24167367098787806,
+              "coverage_each_run": [
+                0.24623109869518828,
+                0.2363239612910149,
+                0.24246595297743095
+              ],
+              "iou": 0.31954379818507617,
+              "iou_each_run": [
+                0.3185817471890262,
+                0.3055664249584268,
+                0.3344832224077755
+              ],
+              "new_buildings_covered": 1258.3333333333333,
+              "drawn_hectares_per_window": 0.4001682962962963,
+              "wrongly_drawn_hectares_per_window": 0.1985611851851852,
+              "share_of_drawn_area_that_is_wrong": 0.4961941938502912
+            },
+            "wrong": {
+              "new_building_coverage": 0.12998083430974286,
+              "coverage_each_run": [
+                0.128638316885813,
+                0.11663030265793135,
+                0.1446738833854842
+              ],
+              "iou": 0.31943928697220114,
+              "iou_each_run": [
+                0.31849619877671254,
+                0.30578438011447323,
+                0.3340372820254179
+              ],
+              "new_buildings_covered": 865.0,
+              "drawn_hectares_per_window": 0.22815525925925925,
+              "wrongly_drawn_hectares_per_window": 0.0864165925925926,
+              "share_of_drawn_area_that_is_wrong": 0.3787622203983253
+            },
+            "conturban_best": {
+              "new_building_coverage": 0.20399310398436754,
+              "coverage_each_run": [
+                0.20387764529921862,
+                0.1881675583225467,
+                0.21993410833133728
+              ],
+              "iou": 0.3192173154577156,
+              "iou_each_run": [
+                0.3182131760163332,
+                0.3054758716204597,
+                0.3339628987363538
+              ],
+              "new_buildings_covered": 1047.0,
+              "drawn_hectares_per_window": 0.2907828148148148,
+              "wrongly_drawn_hectares_per_window": 0.13906014814814815,
+              "share_of_drawn_area_that_is_wrong": 0.4782268451342582
+            },
+            "conturban_own": {
+              "new_building_coverage": 0.20222145560270197,
+              "coverage_each_run": [
+                0.20181260373456972,
+                0.18491765474219896,
+                0.21993410833133728
+              ],
+              "iou": 0.31925941155811693,
+              "iou_each_run": [
+                0.3183158200531459,
+                0.305499515884851,
+                0.3339628987363538
+              ],
+              "new_buildings_covered": 1044.3333333333333,
+              "drawn_hectares_per_window": 0.30383644444444446,
+              "wrongly_drawn_hectares_per_window": 0.14413274074074076,
+              "share_of_drawn_area_that_is_wrong": 0.47437607757780015
+            },
+            "refresh": {
+              "new_building_coverage": 0.4236285668606939,
+              "coverage_each_run": [
+                0.4205697395022968,
+                0.40194789313510293,
+                0.4483680679446821
+              ],
+              "iou": 0.32945327540647923,
+              "iou_each_run": [
+                0.329349080289869,
+                0.3166340320365845,
+                0.34237671389298424
+              ],
+              "new_buildings_covered": 2546.3333333333335,
+              "drawn_hectares_per_window": 23.46596266666667,
+              "wrongly_drawn_hectares_per_window": 11.420721777777779,
+              "share_of_drawn_area_that_is_wrong": 0.48669308564105407
+            },
+            "full_capped_current": {
+              "new_building_coverage": 0.17442427769566188,
+              "coverage_each_run": [
+                0.187515043935064,
+                0.15167875569766626,
+                0.18407903345425541
+              ],
+              "iou": 0.31886146786087943,
+              "iou_each_run": [
+                0.3179817378728182,
+                0.30499768296188784,
+                0.3336049827479321
+              ],
+              "new_buildings_covered": 1014.3333333333334,
+              "drawn_hectares_per_window": 0.13896296296296298,
+              "wrongly_drawn_hectares_per_window": 0.0708408888888889,
+              "share_of_drawn_area_that_is_wrong": 0.5097825159914712
+            },
+            "full_capped_conturban_best": {
+              "new_building_coverage": 0.21073543274854903,
+              "coverage_each_run": [
+                0.21089725268201412,
+                0.21151510146846303,
+                0.20979394409517008
+              ],
+              "iou": 0.31909565596408535,
+              "iou_each_run": [
+                0.3181106151952884,
+                0.3052523681600697,
+                0.33392398453689803
+              ],
+              "new_buildings_covered": 1086.0,
+              "drawn_hectares_per_window": 0.24111881481481484,
+              "wrongly_drawn_hectares_per_window": 0.11311644444444445,
+              "share_of_drawn_area_that_is_wrong": 0.4691315546292837
+            },
+            "full_capped_conturban_own": {
+              "new_building_coverage": 0.2026606252080729,
+              "coverage_each_run": [
+                0.2155896813722028,
+                0.18259825015684586,
+                0.20979394409517008
+              ],
+              "iou": 0.31912335848296025,
+              "iou_each_run": [
+                0.3181684109920354,
+                0.3052776799199472,
+                0.33392398453689803
+              ],
+              "new_buildings_covered": 1097.6666666666667,
+              "drawn_hectares_per_window": 0.24974696296296298,
+              "wrongly_drawn_hectares_per_window": 0.11679525925925925,
+              "share_of_drawn_area_that_is_wrong": 0.467654372544181
+            }
+          },
+          "coverage": {
+            "full_minus_current": {
+              "mean": 0.0989376214981493,
+              "ci95": [
+                0.06750110473499708,
+                0.13458943960088873
+              ],
+              "regions": 23,
+              "regions_higher": 21,
+              "regions_lower": 0,
+              "each_run": [
+                0.11023710856093416,
+                0.10611543724599067,
+                0.08046031868752304
+              ],
+              "ci95_groups_100km": [
+                0.0682042212935875,
+                0.13463715371537985
+              ]
+            },
+            "full_minus_conturban_best": {
+              "mean": 0.03768056700351051,
+              "ci95": [
+                0.01801358374770223,
+                0.06332155584340882
+              ],
+              "regions": 23,
+              "regions_higher": 19,
+              "regions_lower": 2,
+              "each_run": [
+                0.04235345339596976,
+                0.04815640296846819,
+                0.02253184464609358
+              ],
+              "ci95_groups_100km": [
+                0.01709039442655473,
+                0.06326899845211685
+              ]
+            },
+            "full_minus_conturban_own": {
+              "mean": 0.039452215385176057,
+              "ci95": [
+                0.019311775289291025,
+                0.06561605359692652
+              ],
+              "regions": 23,
+              "regions_higher": 18,
+              "regions_lower": 2,
+              "each_run": [
+                0.044418494960618615,
+                0.05140630654881598,
+                0.02253184464609358
+              ],
+              "ci95_groups_100km": [
+                0.018576942588473724,
+                0.06599304150458787
+              ]
+            },
+            "full_minus_catalogue": {
+              "mean": 0.0245404870599064,
+              "ci95": [
+                0.01321471602957897,
+                0.03603477304282091
+              ],
+              "regions": 23,
+              "regions_higher": 17,
+              "regions_lower": 4,
+              "each_run": [
+                0.029818667354281313,
+                0.033409178437032075,
+                0.010393615388405806
+              ],
+              "ci95_groups_100km": [
+                0.012875648067417833,
+                0.03807202283457255
+              ]
+            },
+            "full_minus_short": {
+              "mean": 0.019767975050797124,
+              "ci95": [
+                0.0019993640938074262,
+                0.036364654545558
+              ],
+              "regions": 23,
+              "regions_higher": 18,
+              "regions_lower": 4,
+              "each_run": [
+                0.034993908759553535,
+                0.01513853879227164,
+                0.009171477600566205
+              ],
+              "ci95_groups_100km": [
+                0.0014463997560756091,
+                0.035767210098840534
+              ]
+            },
+            "short_minus_wrong": {
+              "mean": 0.09192486162733805,
+              "ci95": [
+                0.061084173695516004,
+                0.13308685252590025
+              ],
+              "regions": 23,
+              "regions_higher": 22,
+              "regions_lower": 0,
+              "each_run": [
+                0.0825988730498218,
+                0.10455511984081188,
+                0.08862059199138049
+              ],
+              "ci95_groups_100km": [
+                0.06244651914973359,
+                0.1326584810147195
+              ]
+            },
+            "full_minus_initial": {
+              "mean": 0.12404721178167585,
+              "ci95": [
+                0.09132306796488236,
+                0.161280702129321
+              ],
+              "regions": 23,
+              "regions_higher": 23,
+              "regions_lower": 0,
+              "each_run": [
+                0.13245377239627884,
+                0.13085813668464602,
+                0.1088297262641027
+              ],
+              "ci95_groups_100km": [
+                0.09269778317368572,
+                0.15995460463994604
+              ]
+            },
+            "refresh_minus_full": {
+              "mean": 0.18195489587281588,
+              "ci95": [
+                0.12140754984961916,
+                0.24961847150628055
+              ],
+              "regions": 23,
+              "regions_higher": 22,
+              "regions_lower": 1,
+              "each_run": [
+                0.17433864080710848,
+                0.16562393184408802,
+                0.20590211496725125
+              ],
+              "ci95_groups_100km": [
+                0.1132860139077662,
+                0.24981715185628053
+              ]
+            }
+          },
+          "iou": {
+            "full_minus_current": {
+              "mean": 0.0004458212331455471,
+              "ci95": [
+                0.0001376084901499316,
+                0.0007925799844264033
+              ],
+              "regions": 23,
+              "regions_higher": 15,
+              "regions_lower": 8,
+              "each_run": [
+                0.00022654468703301443,
+                0.00037297810937174137,
+                0.0007379409030318851
+              ],
+              "ci95_groups_100km": [
+                0.00010373345869467508,
+                0.0007805691365011985
+              ]
+            },
+            "full_minus_conturban_best": {
+              "mean": 0.00032648272736060443,
+              "ci95": [
+                9.665014363676702e-05,
+                0.0005838503682400308
+              ],
+              "regions": 23,
+              "regions_higher": 17,
+              "regions_lower": 6,
+              "each_run": [
+                0.00036857117269290516,
+                9.055333796714687e-05,
+                0.0005203236714217612
+              ],
+              "ci95_groups_100km": [
+                8.95819032575554e-05,
+                0.000552374191044466
+              ]
+            },
+            "full_minus_conturban_own": {
+              "mean": 0.0002843866269592613,
+              "ci95": [
+                4.242193417393871e-05,
+                0.0005563179306203912
+              ],
+              "regions": 23,
+              "regions_higher": 14,
+              "regions_lower": 9,
+              "each_run": [
+                0.00026592713588021686,
+                6.690907357580573e-05,
+                0.0005203236714217612
+              ],
+              "ci95_groups_100km": [
+                3.798235396409094e-05,
+                0.0005222306450469301
+              ]
+            },
+            "full_minus_catalogue": {
+              "mean": -0.00023367515780063042,
+              "ci95": [
+                -0.0009523238739286101,
+                0.000343850787616616
+              ],
+              "regions": 23,
+              "regions_higher": 12,
+              "regions_lower": 11,
+              "each_run": [
+                0.00022178649130603006,
+                -0.0011631594674490903,
+                0.00024034750274116879
+              ],
+              "ci95_groups_100km": [
+                -0.0009750602714747392,
+                0.00026534407096232254
+              ]
+            },
+            "full_minus_short": {
+              "mean": -0.00010918630539731858,
+              "ci95": [
+                -0.0002767817571859774,
+                5.534831226709797e-05
+              ],
+              "regions": 23,
+              "regions_higher": 9,
+              "regions_lower": 14,
+              "each_run": [
+                -9.555503073869981e-05,
+                -0.00034232682367413525,
+                0.00011032293822087926
+              ],
+              "ci95_groups_100km": [
+                -0.00024137769291717403,
+                5.0381615347024614e-05
+              ]
+            },
+            "short_minus_wrong": {
+              "mean": 0.00021369751827228137,
+              "ci95": [
+                -4.7367009170560364e-05,
+                0.0004891836844299526
+              ],
+              "regions": 23,
+              "regions_higher": 16,
+              "regions_lower": 7,
+              "each_run": [
+                0.00018110344305229361,
+                0.00012437166762778633,
+                0.0003356174441367642
+              ],
+              "ci95_groups_100km": [
+                3.0169443585672977e-05,
+                0.0004201224948371584
+              ]
+            },
+            "full_minus_initial": {
+              "mean": 0.0012545217322155525,
+              "ci95": [
+                0.0007487654360120165,
+                0.0018863964562116932
+              ],
+              "regions": 23,
+              "regions_higher": 22,
+              "regions_lower": 1,
+              "each_run": [
+                0.0012249952972332185,
+                0.0011568994496178936,
+                0.0013816704497955459
+              ],
+              "ci95_groups_100km": [
+                0.0006216670331145696,
+                0.0019934977354911718
+              ]
+            },
+            "refresh_minus_full": {
+              "mean": 0.009909477221403059,
+              "ci95": [
+                0.0024068180743726793,
+                0.019492319457736277
+              ],
+              "regions": 23,
+              "regions_higher": 15,
+              "regions_lower": 8,
+              "each_run": [
+                0.010767333100842812,
+                0.011067607078157637,
+                0.007893491485208725
+              ],
+              "ci95_groups_100km": [
+                0.0021777527234868492,
+                0.019441340411668045
+              ]
+            }
+          },
+          "versus": {
+            "current": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.0989376214981493,
+                "ci95": [
+                  0.06750110473499708,
+                  0.13458943960088873
+                ],
+                "regions": 23,
+                "regions_higher": 21,
+                "regions_lower": 0,
+                "each_run": [
+                  0.11023710856093416,
+                  0.10611543724599067,
+                  0.08046031868752304
+                ],
+                "ci95_groups_100km": [
+                  0.0682042212935875,
+                  0.13463715371537985
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.03168822820593311,
+                "ci95": [
+                  0.01979859374159747,
+                  0.04524544236923949
+                ],
+                "regions": 23,
+                "regions_higher": 19,
+                "regions_lower": 2,
+                "each_run": [
+                  0.05152105380080979,
+                  0.021470231652642037,
+                  0.022073399164347522
+                ],
+                "ci95_groups_100km": [
+                  0.019806920669721874,
+                  0.0459727426101393
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 0.1775928888888889,
+                "full_capped": 0.13896296296296298
+              }
+            },
+            "conturban_best": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.03768056700351051,
+                "ci95": [
+                  0.01801358374770223,
+                  0.06332155584340882
+                ],
+                "regions": 23,
+                "regions_higher": 19,
+                "regions_lower": 2,
+                "each_run": [
+                  0.04235345339596976,
+                  0.04815640296846819,
+                  0.02253184464609358
+                ],
+                "ci95_groups_100km": [
+                  0.01709039442655473,
+                  0.06326899845211685
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.006742328764181543,
+                "ci95": [
+                  -0.004314374201997502,
+                  0.01940263971579778
+                ],
+                "regions": 23,
+                "regions_higher": 10,
+                "regions_lower": 10,
+                "each_run": [
+                  0.007019607382795562,
+                  0.023347543145916323,
+                  -0.010140164236167254
+                ],
+                "ci95_groups_100km": [
+                  -0.0044299711836948315,
+                  0.019535057520660183
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 0.2907828148148148,
+                "full_capped": 0.24111881481481484
+              }
+            },
+            "conturban_own": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.039452215385176057,
+                "ci95": [
+                  0.019311775289291025,
+                  0.06561605359692652
+                ],
+                "regions": 23,
+                "regions_higher": 18,
+                "regions_lower": 2,
+                "each_run": [
+                  0.044418494960618615,
+                  0.05140630654881598,
+                  0.02253184464609358
+                ],
+                "ci95_groups_100km": [
+                  0.018576942588473724,
+                  0.06599304150458787
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.00043916960537093106,
+                "ci95": [
+                  -0.024220883368751934,
+                  0.01925715854733773
+                ],
+                "regions": 23,
+                "regions_higher": 13,
+                "regions_lower": 9,
+                "each_run": [
+                  0.013777077637633141,
+                  -0.002319404585353095,
+                  -0.010140164236167254
+                ],
+                "ci95_groups_100km": [
+                  -0.02446064601695946,
+                  0.019621662205968064
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 0.30383644444444446,
+                "full_capped": 0.24974696296296298
+              }
+            }
+          }
+        },
+        "3": {
+          "regions_with_new_buildings": 23,
+          "new_buildings_x_windows": 16192,
+          "methods": {
+            "initial": {
+              "new_building_coverage": 0.08640446342057365,
+              "coverage_each_run": [
+                0.08548824856186464,
+                0.07813611950674239,
+                0.0955890221931139
+              ],
+              "iou": 0.3143649646785109,
+              "iou_each_run": [
+                0.31366580883487016,
+                0.30078609973239556,
+                0.3286429854682669
+              ],
+              "new_buildings_covered": 1741.6666666666667,
+              "drawn_hectares_per_window": 0.0,
+              "wrongly_drawn_hectares_per_window": 0.0,
+              "share_of_drawn_area_that_is_wrong": null
+            },
+            "current": {
+              "new_building_coverage": 0.13156467793013443,
+              "coverage_each_run": [
+                0.12352013460552967,
+                0.12583205942316844,
+                0.14534183976170514
+              ],
+              "iou": 0.3166519290516755,
+              "iou_each_run": [
+                0.31623511794299924,
+                0.3031672300114686,
+                0.33055343920055874
+              ],
+              "new_buildings_covered": 2190.3333333333335,
+              "drawn_hectares_per_window": 0.5342767407407408,
+              "wrongly_drawn_hectares_per_window": 0.2376794074074074,
+              "share_of_drawn_area_that_is_wrong": 0.4448619774798356
+            },
+            "catalogue": {
+              "new_building_coverage": 0.21051826827399633,
+              "coverage_each_run": [
+                0.2126697275233134,
+                0.19157724740845378,
+                0.22730782989022194
+              ],
+              "iou": 0.31847522773847564,
+              "iou_each_run": [
+                0.31688348081408274,
+                0.3066683192676117,
+                0.33187388313373256
+              ],
+              "new_buildings_covered": 2981.3333333333335,
+              "drawn_hectares_per_window": 1.6790755555555557,
+              "wrongly_drawn_hectares_per_window": 0.9054885925925926,
+              "share_of_drawn_area_that_is_wrong": 0.5392780507086792
+            },
+            "short": {
+              "new_building_coverage": 0.21881993571354544,
+              "coverage_each_run": [
+                0.21545489760258393,
+                0.21291525111635903,
+                0.2280896584216934
+              ],
+              "iou": 0.3182121923378767,
+              "iou_each_run": [
+                0.3172849514805587,
+                0.30504942141474484,
+                0.33230220411832656
+              ],
+              "new_buildings_covered": 3034.0,
+              "drawn_hectares_per_window": 1.1129671111111112,
+              "wrongly_drawn_hectares_per_window": 0.49382162962962967,
+              "share_of_drawn_area_that_is_wrong": 0.44369831300462376
+            },
+            "full": {
+              "new_building_coverage": 0.24367937558952785,
+              "coverage_each_run": [
+                0.24978311360372238,
+                0.22325586359531524,
+                0.2579991495695459
+              ],
+              "iou": 0.3179989389812548,
+              "iou_each_run": [
+                0.3171898701250715,
+                0.30423959407199985,
+                0.3325673527466931
+              ],
+              "new_buildings_covered": 3337.3333333333335,
+              "drawn_hectares_per_window": 1.2220752592592594,
+              "wrongly_drawn_hectares_per_window": 0.6264296296296297,
+              "share_of_drawn_area_that_is_wrong": 0.5125949689950597
+            },
+            "wrong": {
+              "new_building_coverage": 0.1104240381902915,
+              "coverage_each_run": [
+                0.11233160829818647,
+                0.09957358969975118,
+                0.11936691657293685
+              ],
+              "iou": 0.31748887189063657,
+              "iou_each_run": [
+                0.31657985149683865,
+                0.3045679040021105,
+                0.33131886017296064
+              ],
+              "new_buildings_covered": 1994.0,
+              "drawn_hectares_per_window": 0.6401185185185185,
+              "wrongly_drawn_hectares_per_window": 0.23602962962962962,
+              "share_of_drawn_area_that_is_wrong": 0.36872801333086463
+            },
+            "conturban_best": {
+              "new_building_coverage": 0.19566008469465163,
+              "coverage_each_run": [
+                0.1966209586502788,
+                0.18267168301113598,
+                0.20768761242254008
+              ],
+              "iou": 0.3173792292520829,
+              "iou_each_run": [
+                0.3165909150762289,
+                0.3040659831383591,
+                0.33148078954166055
+              ],
+              "new_buildings_covered": 2771.3333333333335,
+              "drawn_hectares_per_window": 0.939998814814815,
+              "wrongly_drawn_hectares_per_window": 0.43036681481481487,
+              "share_of_drawn_area_that_is_wrong": 0.45783761429486436
+            },
+            "conturban_own": {
+              "new_building_coverage": 0.1945248336985065,
+              "coverage_each_run": [
+                0.19227462611310236,
+                0.1836122625598771,
+                0.20768761242254008
+              ],
+              "iou": 0.31738229362664383,
+              "iou_each_run": [
+                0.316631513745633,
+                0.3040345775926381,
+                0.33148078954166055
+              ],
+              "new_buildings_covered": 2770.0,
+              "drawn_hectares_per_window": 0.9790340740740741,
+              "wrongly_drawn_hectares_per_window": 0.45130192592592594,
+              "share_of_drawn_area_that_is_wrong": 0.46096651574946135
+            },
+            "refresh": {
+              "new_building_coverage": 0.4217038675089594,
+              "coverage_each_run": [
+                0.42103268192724186,
+                0.39763443715212693,
+                0.44644448344750925
+              ],
+              "iou": 0.33147754073448554,
+              "iou_each_run": [
+                0.33054654809542044,
+                0.32041976183267185,
+                0.3434663122753644
+              ],
+              "new_buildings_covered": 7507.0,
+              "drawn_hectares_per_window": 29.474711703703708,
+              "wrongly_drawn_hectares_per_window": 13.954263703703703,
+              "share_of_drawn_area_that_is_wrong": 0.4734317283229017
+            },
+            "full_capped_current": {
+              "new_building_coverage": 0.17095987192844936,
+              "coverage_each_run": [
+                0.17578124371625076,
+                0.1599700008297884,
+                0.17712837123930894
+              ],
+              "iou": 0.31627074638385044,
+              "iou_each_run": [
+                0.3156728714610774,
+                0.3027381088908857,
+                0.3304012587995882
+              ],
+              "new_buildings_covered": 2519.3333333333335,
+              "drawn_hectares_per_window": 0.4839134814814815,
+              "wrongly_drawn_hectares_per_window": 0.2400663703703704,
+              "share_of_drawn_area_that_is_wrong": 0.49609357779290825
+            },
+            "full_capped_conturban_best": {
+              "new_building_coverage": 0.2127772910248474,
+              "coverage_each_run": [
+                0.21839018385922937,
+                0.20105851139953757,
+                0.21888317781577546
+              ],
+              "iou": 0.317002019675284,
+              "iou_each_run": [
+                0.3161328770768888,
+                0.3035683311751637,
+                0.3313048507737995
+              ],
+              "new_buildings_covered": 2859.0,
+              "drawn_hectares_per_window": 0.8279988148148149,
+              "wrongly_drawn_hectares_per_window": 0.3950506666666667,
+              "share_of_drawn_area_that_is_wrong": 0.47711501465738365
+            },
+            "full_capped_conturban_own": {
+              "new_building_coverage": 0.2138135359699476,
+              "coverage_each_run": [
+                0.22361434449274617,
+                0.19894308560132123,
+                0.21888317781577546
+              ],
+              "iou": 0.31706558878480584,
+              "iou_each_run": [
+                0.3163531985697693,
+                0.303538717010849,
+                0.3313048507737995
+              ],
+              "new_buildings_covered": 2890.6666666666665,
+              "drawn_hectares_per_window": 0.8496877037037037,
+              "wrongly_drawn_hectares_per_window": 0.40598755555555555,
+              "share_of_drawn_area_that_is_wrong": 0.4778079684875942
+            }
+          },
+          "coverage": {
+            "full_minus_current": {
+              "mean": 0.11211469765939346,
+              "ci95": [
+                0.08403282129963786,
+                0.14285637691592434
+              ],
+              "regions": 23,
+              "regions_higher": 23,
+              "regions_lower": 0,
+              "each_run": [
+                0.12626297899819275,
+                0.09742380417214683,
+                0.11265730980784078
+              ],
+              "ci95_groups_100km": [
+                0.08651439859495526,
+                0.14179368745869092
+              ]
+            },
+            "full_minus_conturban_best": {
+              "mean": 0.04801929089487625,
+              "ci95": [
+                0.030049018735102663,
+                0.07090100916543339
+              ],
+              "regions": 23,
+              "regions_higher": 19,
+              "regions_lower": 3,
+              "each_run": [
+                0.05316215495344364,
+                0.04058418058417927,
+                0.050311537147005835
+              ],
+              "ci95_groups_100km": [
+                0.03055486499759665,
+                0.07203649277336549
+              ]
+            },
+            "full_minus_conturban_own": {
+              "mean": 0.04915454189102138,
+              "ci95": [
+                0.03188514352011013,
+                0.07120982080834705
+              ],
+              "regions": 23,
+              "regions_higher": 22,
+              "regions_lower": 1,
+              "each_run": [
+                0.057508487490620055,
+                0.0396436010354382,
+                0.050311537147005835
+              ],
+              "ci95_groups_100km": [
+                0.031942525599045875,
+                0.07279441258420481
+              ]
+            },
+            "full_minus_catalogue": {
+              "mean": 0.033161107315531485,
+              "ci95": [
+                0.015283318078461623,
+                0.050885928325211716
+              ],
+              "regions": 23,
+              "regions_higher": 19,
+              "regions_lower": 4,
+              "each_run": [
+                0.037113386080409,
+                0.03167861618686153,
+                0.030691319679323925
+              ],
+              "ci95_groups_100km": [
+                0.014607851875610771,
+                0.0543180260179089
+              ]
+            },
+            "full_minus_short": {
+              "mean": 0.024859439875982384,
+              "ci95": [
+                0.014693366091184278,
+                0.036328134842769436
+              ],
+              "regions": 23,
+              "regions_higher": 20,
+              "regions_lower": 3,
+              "each_run": [
+                0.034328216001138445,
+                0.010340612478956231,
+                0.029909491147852463
+              ],
+              "ci95_groups_100km": [
+                0.01480953895745655,
+                0.03681726289506764
+              ]
+            },
+            "short_minus_wrong": {
+              "mean": 0.10839589752325395,
+              "ci95": [
+                0.08304860757385,
+                0.13413013510317523
+              ],
+              "regions": 23,
+              "regions_higher": 23,
+              "regions_lower": 0,
+              "each_run": [
+                0.10312328930439746,
+                0.11334166141660784,
+                0.10872274184875656
+              ],
+              "ci95_groups_100km": [
+                0.0858547871725764,
+                0.13295330982484882
+              ]
+            },
+            "full_minus_initial": {
+              "mean": 0.15727491216895423,
+              "ci95": [
+                0.12312734570950579,
+                0.19461666568356448
+              ],
+              "regions": 23,
+              "regions_higher": 23,
+              "regions_lower": 0,
+              "each_run": [
+                0.1642948650418578,
+                0.14511974408857284,
+                0.162410127376432
+              ],
+              "ci95_groups_100km": [
+                0.12631111040934465,
+                0.19377320251962152
+              ]
+            },
+            "refresh_minus_full": {
+              "mean": 0.17802449191943154,
+              "ci95": [
+                0.12147157729810407,
+                0.23405680313264296
+              ],
+              "regions": 23,
+              "regions_higher": 21,
+              "regions_lower": 2,
+              "each_run": [
+                0.1712495683235194,
+                0.17437857355681172,
+                0.18844533387796342
+              ],
+              "ci95_groups_100km": [
+                0.11161736899357064,
+                0.23730999923281523
+              ]
+            }
+          },
+          "iou": {
+            "full_minus_current": {
+              "mean": 0.0013470099295793201,
+              "ci95": [
+                0.0005788149459316882,
+                0.0023041858860069534
+              ],
+              "regions": 23,
+              "regions_higher": 16,
+              "regions_lower": 7,
+              "each_run": [
+                0.0009547521820722089,
+                0.001072364060531306,
+                0.0020139135461344462
+              ],
+              "ci95_groups_100km": [
+                0.0003617384122396546,
+                0.0025009999498974687
+              ]
+            },
+            "full_minus_conturban_best": {
+              "mean": 0.000619709729171971,
+              "ci95": [
+                8.382277336202695e-05,
+                0.0012182283903166874
+              ],
+              "regions": 23,
+              "regions_higher": 15,
+              "regions_lower": 8,
+              "each_run": [
+                0.0005989550488425937,
+                0.00017361093364081298,
+                0.0010865632050325066
+              ],
+              "ci95_groups_100km": [
+                5.512998311731717e-05,
+                0.0011409527857538272
+              ]
+            },
+            "full_minus_conturban_own": {
+              "mean": 0.0006166453546109513,
+              "ci95": [
+                8.471295345478333e-05,
+                0.0012287378770610372
+              ],
+              "regions": 23,
+              "regions_higher": 15,
+              "regions_lower": 8,
+              "each_run": [
+                0.0005583563794385683,
+                0.00020501647936177903,
+                0.0010865632050325066
+              ],
+              "ci95_groups_100km": [
+                8.860097014001209e-05,
+                0.0011020419187200263
+              ]
+            },
+            "full_minus_catalogue": {
+              "mean": -0.0004762887572208632,
+              "ci95": [
+                -0.001665109219941439,
+                0.0006772206610853774
+              ],
+              "regions": 23,
+              "regions_higher": 11,
+              "regions_lower": 12,
+              "each_run": [
+                0.000306389310988719,
+                -0.0024287251956118345,
+                0.0006934696129605262
+              ],
+              "ci95_groups_100km": [
+                -0.0016309641758463615,
+                0.0003704159926249666
+              ]
+            },
+            "full_minus_short": {
+              "mean": -0.00021325335662189664,
+              "ci95": [
+                -0.0006141811185374278,
+                0.00016667527170580236
+              ],
+              "regions": 23,
+              "regions_higher": 10,
+              "regions_lower": 13,
+              "each_run": [
+                -9.508135548718848e-05,
+                -0.000809827342745003,
+                0.0002651486283665014
+              ],
+              "ci95_groups_100km": [
+                -0.000510509854037896,
+                0.00012796498420018763
+              ]
+            },
+            "short_minus_wrong": {
+              "mean": 0.0007233204472401206,
+              "ci95": [
+                0.00014949535428094207,
+                0.0013473707303944
+              ],
+              "regions": 23,
+              "regions_higher": 17,
+              "regions_lower": 6,
+              "each_run": [
+                0.0007050999837200192,
+                0.00048151741263440624,
+                0.000983343945365936
+              ],
+              "ci95_groups_100km": [
+                4.318902485235287e-05,
+                0.0013943680223068198
+              ]
+            },
+            "full_minus_initial": {
+              "mean": 0.003633974302743922,
+              "ci95": [
+                0.002110035038054262,
+                0.005580835877387375
+              ],
+              "regions": 23,
+              "regions_higher": 22,
+              "regions_lower": 1,
+              "each_run": [
+                0.003524061290201268,
+                0.003453494339604338,
+                0.003924367278426159
+              ],
+              "ci95_groups_100km": [
+                0.0017073480859718044,
+                0.006042037906274924
+              ]
+            },
+            "refresh_minus_full": {
+              "mean": 0.013478601753230745,
+              "ci95": [
+                0.0018451335964653757,
+                0.02839402110722741
+              ],
+              "regions": 23,
+              "regions_higher": 13,
+              "regions_lower": 10,
+              "each_run": [
+                0.013356677970348988,
+                0.016180167760671965,
+                0.010898959528671285
+              ],
+              "ci95_groups_100km": [
+                0.0012898726620338245,
+                0.02803778078548885
+              ]
+            }
+          },
+          "versus": {
+            "current": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.11211469765939346,
+                "ci95": [
+                  0.08403282129963786,
+                  0.14285637691592434
+                ],
+                "regions": 23,
+                "regions_higher": 23,
+                "regions_lower": 0,
+                "each_run": [
+                  0.12626297899819275,
+                  0.09742380417214683,
+                  0.11265730980784078
+                ],
+                "ci95_groups_100km": [
+                  0.08651439859495526,
+                  0.14179368745869092
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.03939519399831495,
+                "ci95": [
+                  0.02676054513710882,
+                  0.053439697015736455
+                ],
+                "regions": 23,
+                "regions_higher": 21,
+                "regions_lower": 2,
+                "each_run": [
+                  0.052261109110721064,
+                  0.03413794140661998,
+                  0.031786531477603804
+                ],
+                "ci95_groups_100km": [
+                  0.026359982292922916,
+                  0.05524725571413172
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 0.5342767407407408,
+                "full_capped": 0.4839134814814815
+              }
+            },
+            "conturban_best": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.04801929089487625,
+                "ci95": [
+                  0.030049018735102663,
+                  0.07090100916543339
+                ],
+                "regions": 23,
+                "regions_higher": 19,
+                "regions_lower": 3,
+                "each_run": [
+                  0.05316215495344364,
+                  0.04058418058417927,
+                  0.050311537147005835
+                ],
+                "ci95_groups_100km": [
+                  0.03055486499759665,
+                  0.07203649277336549
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.017117206330195856,
+                "ci95": [
+                  0.002768009362584394,
+                  0.03321602307405105
+                ],
+                "regions": 23,
+                "regions_higher": 16,
+                "regions_lower": 6,
+                "each_run": [
+                  0.021769225208950603,
+                  0.018386828388401603,
+                  0.011195565393235374
+                ],
+                "ci95_groups_100km": [
+                  0.002903830386513619,
+                  0.03475094490228227
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 0.939998814814815,
+                "full_capped": 0.8279988148148149
+              }
+            },
+            "conturban_own": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.04915454189102138,
+                "ci95": [
+                  0.03188514352011013,
+                  0.07120982080834705
+                ],
+                "regions": 23,
+                "regions_higher": 22,
+                "regions_lower": 1,
+                "each_run": [
+                  0.057508487490620055,
+                  0.0396436010354382,
+                  0.050311537147005835
+                ],
+                "ci95_groups_100km": [
+                  0.031942525599045875,
+                  0.07279441258420481
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.01928870227144115,
+                "ci95": [
+                  0.00623217133810404,
+                  0.03427143919137241
+                ],
+                "regions": 23,
+                "regions_higher": 15,
+                "regions_lower": 8,
+                "each_run": [
+                  0.03133971837964387,
+                  0.0153308230414442,
+                  0.011195565393235374
+                ],
+                "ci95_groups_100km": [
+                  0.006016579870923435,
+                  0.03579629130156092
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 0.9790340740740741,
+                "full_capped": 0.8496877037037037
+              }
+            }
+          }
+        },
+        "6": {
+          "regions_with_new_buildings": 23,
+          "new_buildings_x_windows": 32820,
+          "methods": {
+            "initial": {
+              "new_building_coverage": 0.06925629017715917,
+              "coverage_each_run": [
+                0.06801962647679895,
+                0.06260199550915238,
+                0.07714724854552622
+              ],
+              "iou": 0.30670823266149094,
+              "iou_each_run": [
+                0.30596811291169834,
+                0.29413054093710633,
+                0.32002604413566826
+              ],
+              "new_buildings_covered": 2618.6666666666665,
+              "drawn_hectares_per_window": 0.0,
+              "wrongly_drawn_hectares_per_window": 0.0,
+              "share_of_drawn_area_that_is_wrong": null
+            },
+            "current": {
+              "new_building_coverage": 0.13244929490223986,
+              "coverage_each_run": [
+                0.12302444074105341,
+                0.12625609579437666,
+                0.14806734817128944
+              ],
+              "iou": 0.3112861707584452,
+              "iou_each_run": [
+                0.3111674270842056,
+                0.29882463574986146,
+                0.3238664494412684
+              ],
+              "new_buildings_covered": 3776.6666666666665,
+              "drawn_hectares_per_window": 1.1191063703703705,
+              "wrongly_drawn_hectares_per_window": 0.4712557037037037,
+              "share_of_drawn_area_that_is_wrong": 0.42110000995503283
+            },
+            "catalogue": {
+              "new_building_coverage": 0.21463954148845785,
+              "coverage_each_run": [
+                0.21293007906205688,
+                0.19936163767833984,
+                0.2316269077249769
+              ],
+              "iou": 0.31492206449779747,
+              "iou_each_run": [
+                0.3133679931017212,
+                0.3040708597173022,
+                0.3273273406743689
+              ],
+              "new_buildings_covered": 5651.0,
+              "drawn_hectares_per_window": 3.4046885925925925,
+              "wrongly_drawn_hectares_per_window": 1.7957072592592596,
+              "share_of_drawn_area_that_is_wrong": 0.5274218802759489
+            },
+            "short": {
+              "new_building_coverage": 0.23373452171971384,
+              "coverage_each_run": [
+                0.2287461734850318,
+                0.23474922772602014,
+                0.23770816394808977
+              ],
+              "iou": 0.31421264696717816,
+              "iou_each_run": [
+                0.3131709630350235,
+                0.3021455547330278,
+                0.32732142313348295
+              ],
+              "new_buildings_covered": 5694.666666666667,
+              "drawn_hectares_per_window": 2.2853025185185185,
+              "wrongly_drawn_hectares_per_window": 0.9967952592592594,
+              "share_of_drawn_area_that_is_wrong": 0.4361765023150837
+            },
+            "full": {
+              "new_building_coverage": 0.25893718773967417,
+              "coverage_each_run": [
+                0.2647359412257057,
+                0.23676596721615065,
+                0.2753096547771661
+              ],
+              "iou": 0.3142124714608788,
+              "iou_each_run": [
+                0.3134287475404077,
+                0.30119534985622937,
+                0.3280133169859993
+              ],
+              "new_buildings_covered": 6283.0,
+              "drawn_hectares_per_window": 2.504708740740741,
+              "wrongly_drawn_hectares_per_window": 1.247405037037037,
+              "share_of_drawn_area_that_is_wrong": 0.4980239884770516
+            },
+            "wrong": {
+              "new_building_coverage": 0.10357012887744683,
+              "coverage_each_run": [
+                0.10544647479807207,
+                0.09318244468772453,
+                0.11208146714654388
+              ],
+              "iou": 0.3122892567909089,
+              "iou_each_run": [
+                0.31125058191834615,
+                0.3006257814581957,
+                0.3249914069961851
+              ],
+              "new_buildings_covered": 3317.3333333333335,
+              "drawn_hectares_per_window": 1.2767644444444444,
+              "wrongly_drawn_hectares_per_window": 0.46737303703703703,
+              "share_of_drawn_area_that_is_wrong": 0.3660605047945269
+            },
+            "conturban_best": {
+              "new_building_coverage": 0.20486458836166774,
+              "coverage_each_run": [
+                0.20817144258759906,
+                0.19334005915999478,
+                0.21308226333740946
+              ],
+              "iou": 0.3127585576778755,
+              "iou_each_run": [
+                0.3118216502362184,
+                0.3006340324900119,
+                0.32581999030739633
+              ],
+              "new_buildings_covered": 5067.0,
+              "drawn_hectares_per_window": 1.914360888888889,
+              "wrongly_drawn_hectares_per_window": 0.848907851851852,
+              "share_of_drawn_area_that_is_wrong": 0.4434419114906621
+            },
+            "conturban_own": {
+              "new_building_coverage": 0.2011153568226019,
+              "coverage_each_run": [
+                0.20125408450057514,
+                0.18900972262982113,
+                0.21308226333740946
+              ],
+              "iou": 0.31288604341579546,
+              "iou_each_run": [
+                0.3124160713508061,
+                0.3004220685891837,
+                0.32581999030739633
+              ],
+              "new_buildings_covered": 5094.333333333333,
+              "drawn_hectares_per_window": 2.003486814814815,
+              "wrongly_drawn_hectares_per_window": 0.8826642962962963,
+              "share_of_drawn_area_that_is_wrong": 0.4405640654929303
+            },
+            "refresh": {
+              "new_building_coverage": 0.43560557918762927,
+              "coverage_each_run": [
+                0.4401665335586905,
+                0.4057115225956763,
+                0.46093868140852085
+              ],
+              "iou": 0.32901300867416333,
+              "iou_each_run": [
+                0.3288134273492869,
+                0.3173903553192759,
+                0.3408352433539274
+              ],
+              "new_buildings_covered": 14989.0,
+              "drawn_hectares_per_window": 34.43354311111111,
+              "wrongly_drawn_hectares_per_window": 16.132553481481484,
+              "share_of_drawn_area_that_is_wrong": 0.46851273566082097
+            },
+            "full_capped_current": {
+              "new_building_coverage": 0.1721357864164982,
+              "coverage_each_run": [
+                0.1806322273239882,
+                0.15951570523674388,
+                0.17625942668876252
+              ],
+              "iou": 0.3108049178402697,
+              "iou_each_run": [
+                0.3104513229823511,
+                0.2981074521390831,
+                0.323855978399375
+              ],
+              "new_buildings_covered": 4409.666666666667,
+              "drawn_hectares_per_window": 1.052114962962963,
+              "wrongly_drawn_hectares_per_window": 0.4884219259259259,
+              "share_of_drawn_area_that_is_wrong": 0.4642286661815298
+            },
+            "full_capped_conturban_best": {
+              "new_building_coverage": 0.22094938878781117,
+              "coverage_each_run": [
+                0.22781865133827525,
+                0.21153308616812794,
+                0.2234964288570303
+              ],
+              "iou": 0.31227618247650074,
+              "iou_each_run": [
+                0.3113220717189731,
+                0.29985066084053297,
+                0.3256558148699962
+              ],
+              "new_buildings_covered": 5264.666666666667,
+              "drawn_hectares_per_window": 1.770624,
+              "wrongly_drawn_hectares_per_window": 0.8228124444444445,
+              "share_of_drawn_area_that_is_wrong": 0.46470196068981584
+            },
+            "full_capped_conturban_own": {
+              "new_building_coverage": 0.22340828379253325,
+              "coverage_each_run": [
+                0.2350233308249972,
+                0.2117050916955723,
+                0.2234964288570303
+              ],
+              "iou": 0.31244664926508575,
+              "iou_each_run": [
+                0.31180692774235275,
+                0.2998772051829084,
+                0.3256558148699962
+              ],
+              "new_buildings_covered": 5346.333333333333,
+              "drawn_hectares_per_window": 1.8282263703703705,
+              "wrongly_drawn_hectares_per_window": 0.8456912592592593,
+              "share_of_drawn_area_that_is_wrong": 0.4625746969659645
+            }
+          },
+          "coverage": {
+            "full_minus_current": {
+              "mean": 0.12648789283743428,
+              "ci95": [
+                0.09577259486587125,
+                0.15900353538766412
+              ],
+              "regions": 23,
+              "regions_higher": 23,
+              "regions_lower": 0,
+              "each_run": [
+                0.14171150048465228,
+                0.1105098714217739,
+                0.12724230660587663
+              ],
+              "ci95_groups_100km": [
+                0.09871413895334646,
+                0.15874255079160524
+              ]
+            },
+            "full_minus_conturban_best": {
+              "mean": 0.05407259937800639,
+              "ci95": [
+                0.036642464300717256,
+                0.07495618525612606
+              ],
+              "regions": 23,
+              "regions_higher": 22,
+              "regions_lower": 1,
+              "each_run": [
+                0.056564498638106635,
+                0.04342590805615589,
+                0.06222739143975667
+              ],
+              "ci95_groups_100km": [
+                0.03681492602105157,
+                0.07703043598509045
+              ]
+            },
+            "full_minus_conturban_own": {
+              "mean": 0.05782183091707223,
+              "ci95": [
+                0.040118563901445546,
+                0.07824734036921871
+              ],
+              "regions": 23,
+              "regions_higher": 22,
+              "regions_lower": 1,
+              "each_run": [
+                0.06348185672513053,
+                0.04775624458632949,
+                0.06222739143975667
+              ],
+              "ci95_groups_100km": [
+                0.039689202140555456,
+                0.08057208955814157
+              ]
+            },
+            "full_minus_catalogue": {
+              "mean": 0.04429764625121626,
+              "ci95": [
+                0.023546450129296403,
+                0.06496554390441793
+              ],
+              "regions": 23,
+              "regions_higher": 17,
+              "regions_lower": 5,
+              "each_run": [
+                0.051805862163648825,
+                0.037404329537810754,
+                0.043682747052189226
+              ],
+              "ci95_groups_100km": [
+                0.02035394347484864,
+                0.06993906115979565
+              ]
+            },
+            "full_minus_short": {
+              "mean": 0.025202666019960244,
+              "ci95": [
+                0.013982243048068587,
+                0.03744745387392455
+              ],
+              "regions": 23,
+              "regions_higher": 20,
+              "regions_lower": 3,
+              "each_run": [
+                0.03598976774067388,
+                0.002016739490130489,
+                0.037601490829076364
+              ],
+              "ci95_groups_100km": [
+                0.01403568363698448,
+                0.03793823654266281
+              ]
+            },
+            "short_minus_wrong": {
+              "mean": 0.13016439284226705,
+              "ci95": [
+                0.09885678574495314,
+                0.16118160586006175
+              ],
+              "regions": 23,
+              "regions_higher": 23,
+              "regions_lower": 0,
+              "each_run": [
+                0.12329969868695968,
+                0.1415667830382956,
+                0.12562669680154578
+              ],
+              "ci95_groups_100km": [
+                0.1019405266244917,
+                0.16175372253549858
+              ]
+            },
+            "full_minus_initial": {
+              "mean": 0.18968089756251497,
+              "ci95": [
+                0.1484128007149181,
+                0.23224409374631022
+              ],
+              "regions": 23,
+              "regions_higher": 23,
+              "regions_lower": 0,
+              "each_run": [
+                0.1967163147489067,
+                0.1741639717069982,
+                0.19816240623163986
+              ],
+              "ci95_groups_100km": [
+                0.1520195151036965,
+                0.23363399318669875
+              ]
+            },
+            "refresh_minus_full": {
+              "mean": 0.17666839144795504,
+              "ci95": [
+                0.11561170629554267,
+                0.23556394093906055
+              ],
+              "regions": 23,
+              "regions_higher": 18,
+              "regions_lower": 5,
+              "each_run": [
+                0.17543059233298475,
+                0.16894555537952569,
+                0.18562902663135472
+              ],
+              "ci95_groups_100km": [
+                0.10527973916688743,
+                0.23840952830648485
+              ]
+            }
+          },
+          "iou": {
+            "full_minus_current": {
+              "mean": 0.0029263007024336353,
+              "ci95": [
+                0.001364109392804071,
+                0.004800975382209915
+              ],
+              "regions": 23,
+              "regions_higher": 17,
+              "regions_lower": 6,
+              "each_run": [
+                0.002261320456202002,
+                0.002370714106367975,
+                0.00414686754473093
+              ],
+              "ci95_groups_100km": [
+                0.0008314736865564321,
+                0.0054979633786824845
+              ]
+            },
+            "full_minus_conturban_best": {
+              "mean": 0.0014539137830032534,
+              "ci95": [
+                0.00043859342991867394,
+                0.0026801705259714165
+              ],
+              "regions": 23,
+              "regions_higher": 14,
+              "regions_lower": 9,
+              "each_run": [
+                0.001607097304189274,
+                0.0005613173662174998,
+                0.0021933266786029857
+              ],
+              "ci95_groups_100km": [
+                0.0002958895288163967,
+                0.0026915088386814424
+              ]
+            },
+            "full_minus_conturban_own": {
+              "mean": 0.001326428045083423,
+              "ci95": [
+                0.0003561109731287902,
+                0.002448495177402193
+              ],
+              "regions": 23,
+              "regions_higher": 16,
+              "regions_lower": 7,
+              "each_run": [
+                0.0010126761896015342,
+                0.0007732812670457491,
+                0.0021933266786029857
+              ],
+              "ci95_groups_100km": [
+                0.00032652093765360673,
+                0.0023488119756926167
+              ]
+            },
+            "full_minus_catalogue": {
+              "mean": -0.0007095930369186285,
+              "ci95": [
+                -0.002167204466400932,
+                0.0006825251400319637
+              ],
+              "regions": 23,
+              "regions_higher": 11,
+              "regions_lower": 12,
+              "each_run": [
+                6.0754438686476456e-05,
+                -0.002875509861072807,
+                0.0006859763116304442
+              ],
+              "ci95_groups_100km": [
+                -0.002041248050845841,
+                0.0007813520186999703
+              ]
+            },
+            "full_minus_short": {
+              "mean": -1.7550629930219124e-07,
+              "ci95": [
+                -0.0005955609719393581,
+                0.0006478581071148682
+              ],
+              "regions": 23,
+              "regions_higher": 9,
+              "regions_lower": 14,
+              "each_run": [
+                0.0002577845053841609,
+                -0.0009502048767984488,
+                0.0006918938525163813
+              ],
+              "ci95_groups_100km": [
+                -0.0005700992883027245,
+                0.00052195154993254
+              ]
+            },
+            "short_minus_wrong": {
+              "mean": 0.0019233901762690814,
+              "ci95": [
+                0.0007381069896017946,
+                0.0033554849100107275
+              ],
+              "regions": 23,
+              "regions_higher": 18,
+              "regions_lower": 5,
+              "each_run": [
+                0.0019203811166772764,
+                0.0015197732748321567,
+                0.0023300161372978114
+              ],
+              "ci95_groups_100km": [
+                0.00047710101814643456,
+                0.003525475865704946
+              ]
+            },
+            "full_minus_initial": {
+              "mean": 0.00750423879938779,
+              "ci95": [
+                0.004462162775695649,
+                0.011334385175014039
+              ],
+              "regions": 23,
+              "regions_higher": 22,
+              "regions_lower": 1,
+              "each_run": [
+                0.007460634628709343,
+                0.007064808919123017,
+                0.007987272850331012
+              ],
+              "ci95_groups_100km": [
+                0.0036060542123365633,
+                0.01240016901801351
+              ]
+            },
+            "refresh_minus_full": {
+              "mean": 0.014800537213284597,
+              "ci95": [
+                -0.0012692529233565494,
+                0.03415366051414401
+              ],
+              "regions": 23,
+              "regions_higher": 13,
+              "regions_lower": 10,
+              "each_run": [
+                0.015384679808879309,
+                0.01619500546304649,
+                0.012821926367927998
+              ],
+              "ci95_groups_100km": [
+                -0.003936668476011973,
+                0.03394468525851039
+              ]
+            }
+          },
+          "versus": {
+            "current": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.12648789283743428,
+                "ci95": [
+                  0.09577259486587125,
+                  0.15900353538766412
+                ],
+                "regions": 23,
+                "regions_higher": 23,
+                "regions_lower": 0,
+                "each_run": [
+                  0.14171150048465228,
+                  0.1105098714217739,
+                  0.12724230660587663
+                ],
+                "ci95_groups_100km": [
+                  0.09871413895334646,
+                  0.15874255079160524
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.03968649151425834,
+                "ci95": [
+                  0.02691668136453587,
+                  0.053330839318020455
+                ],
+                "regions": 23,
+                "regions_higher": 22,
+                "regions_lower": 1,
+                "each_run": [
+                  0.0576077865829348,
+                  0.03325960944236719,
+                  0.028192078517473053
+                ],
+                "ci95_groups_100km": [
+                  0.02633454121570194,
+                  0.05527496646245904
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 1.1191063703703705,
+                "full_capped": 1.052114962962963
+              }
+            },
+            "conturban_best": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.05407259937800639,
+                "ci95": [
+                  0.036642464300717256,
+                  0.07495618525612606
+                ],
+                "regions": 23,
+                "regions_higher": 22,
+                "regions_lower": 1,
+                "each_run": [
+                  0.056564498638106635,
+                  0.04342590805615589,
+                  0.06222739143975667
+                ],
+                "ci95_groups_100km": [
+                  0.03681492602105157,
+                  0.07703043598509045
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.016084800426143454,
+                "ci95": [
+                  0.003008092932343806,
+                  0.029346323265190703
+                ],
+                "regions": 23,
+                "regions_higher": 16,
+                "regions_lower": 6,
+                "each_run": [
+                  0.019647208750676243,
+                  0.018193027008133265,
+                  0.010414165519620844
+                ],
+                "ci95_groups_100km": [
+                  0.003158977923649717,
+                  0.03082678622514069
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 1.914360888888889,
+                "full_capped": 1.770624
+              }
+            },
+            "conturban_own": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.05782183091707223,
+                "ci95": [
+                  0.040118563901445546,
+                  0.07824734036921871
+                ],
+                "regions": 23,
+                "regions_higher": 22,
+                "regions_lower": 1,
+                "each_run": [
+                  0.06348185672513053,
+                  0.04775624458632949,
+                  0.06222739143975667
+                ],
+                "ci95_groups_100km": [
+                  0.039689202140555456,
+                  0.08057208955814157
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.022292926969931372,
+                "ci95": [
+                  0.00895918528492608,
+                  0.03637574300213483
+                ],
+                "regions": 23,
+                "regions_higher": 15,
+                "regions_lower": 8,
+                "each_run": [
+                  0.033769246324422054,
+                  0.022695369065751217,
+                  0.010414165519620844
+                ],
+                "ci95_groups_100km": [
+                  0.008583455998055942,
+                  0.03805217646376617
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 2.003486814814815,
+                "full_capped": 1.8282263703703705
+              }
+            }
+          }
+        },
+        "12": {
+          "regions_with_new_buildings": 23,
+          "new_buildings_x_windows": 65920,
+          "methods": {
+            "initial": {
+              "new_building_coverage": 0.05047019027994454,
+              "coverage_each_run": [
+                0.049012747590026315,
+                0.046463114479333004,
+                0.05593470877047428
+              ],
+              "iou": 0.2948438991296984,
+              "iou_each_run": [
+                0.2941086884093259,
+                0.2839248542787595,
+                0.3064981547010096
+              ],
+              "new_buildings_covered": 3939.6666666666665,
+              "drawn_hectares_per_window": 0.0,
+              "wrongly_drawn_hectares_per_window": 0.0,
+              "share_of_drawn_area_that_is_wrong": null
+            },
+            "current": {
+              "new_building_coverage": 0.13152062936683298,
+              "coverage_each_run": [
+                0.12040157375106741,
+                0.13345550152327848,
+                0.14070481282615296
+              ],
+              "iou": 0.30377896082066,
+              "iou_each_run": [
+                0.30416059117410127,
+                0.2931372283361147,
+                0.3140390629517643
+              ],
+              "new_buildings_covered": 6791.666666666667,
+              "drawn_hectares_per_window": 2.2901001481481478,
+              "wrongly_drawn_hectares_per_window": 0.8955638518518518,
+              "share_of_drawn_area_that_is_wrong": 0.39105881573608686
+            },
+            "catalogue": {
+              "new_building_coverage": 0.22773623953819208,
+              "coverage_each_run": [
+                0.22412838515546343,
+                0.21914982589509827,
+                0.23993050756401452
+              ],
+              "iou": 0.3124211748129549,
+              "iou_each_run": [
+                0.3112931719705405,
+                0.30243290544081924,
+                0.3235374470275051
+              ],
+              "new_buildings_covered": 11505.333333333334,
+              "drawn_hectares_per_window": 6.886366814814815,
+              "wrongly_drawn_hectares_per_window": 3.4336450370370373,
+              "share_of_drawn_area_that_is_wrong": 0.49861489075054055
+            },
+            "short": {
+              "new_building_coverage": 0.23995192577665,
+              "coverage_each_run": [
+                0.2348243160705043,
+                0.24298577408829009,
+                0.2420456871711555
+              ],
+              "iou": 0.30950175018907705,
+              "iou_each_run": [
+                0.30853004561440495,
+                0.29939811381205916,
+                0.32057709114076705
+              ],
+              "new_buildings_covered": 10901.0,
+              "drawn_hectares_per_window": 4.635958518518518,
+              "wrongly_drawn_hectares_per_window": 1.8991857777777779,
+              "share_of_drawn_area_that_is_wrong": 0.40966410078765925
+            },
+            "full": {
+              "new_building_coverage": 0.269334488174526,
+              "coverage_each_run": [
+                0.2736751157443696,
+                0.24673020540213023,
+                0.2875981433770784
+              ],
+              "iou": 0.30979090524384156,
+              "iou_each_run": [
+                0.30895790213067964,
+                0.29812296547304734,
+                0.32229184812779776
+              ],
+              "new_buildings_covered": 12198.666666666666,
+              "drawn_hectares_per_window": 5.110146370370371,
+              "wrongly_drawn_hectares_per_window": 2.393393777777778,
+              "share_of_drawn_area_that_is_wrong": 0.4683611005068551
+            },
+            "wrong": {
+              "new_building_coverage": 0.0946304533462586,
+              "coverage_each_run": [
+                0.09938981420864154,
+                0.08512146170028707,
+                0.0993800841298471
+              ],
+              "iou": 0.30480096761750153,
+              "iou_each_run": [
+                0.3040695861972079,
+                0.29475397700702394,
+                0.3155793396482726
+              ],
+              "new_buildings_covered": 5766.333333333333,
+              "drawn_hectares_per_window": 2.528192,
+              "wrongly_drawn_hectares_per_window": 0.9023644444444445,
+              "share_of_drawn_area_that_is_wrong": 0.35692085270598295
+            },
+            "conturban_best": {
+              "new_building_coverage": 0.2050941826234349,
+              "coverage_each_run": [
+                0.20672614275464704,
+                0.19715347990775592,
+                0.2114029252079019
+              ],
+              "iou": 0.30675890492873065,
+              "iou_each_run": [
+                0.3058758064244713,
+                0.2963024458537225,
+                0.3180984625079981
+              ],
+              "new_buildings_covered": 9528.0,
+              "drawn_hectares_per_window": 3.9470720000000004,
+              "wrongly_drawn_hectares_per_window": 1.6668965925925927,
+              "share_of_drawn_area_that_is_wrong": 0.422312182952982
+            },
+            "conturban_own": {
+              "new_building_coverage": 0.20273524271625656,
+              "coverage_each_run": [
+                0.2021550674341419,
+                0.19464773550672576,
+                0.2114029252079019
+              ],
+              "iou": 0.30729053284846414,
+              "iou_each_run": [
+                0.3076392944408055,
+                0.2961338415965888,
+                0.3180984625079981
+              ],
+              "new_buildings_covered": 9561.666666666666,
+              "drawn_hectares_per_window": 4.145941333333334,
+              "wrongly_drawn_hectares_per_window": 1.7201564444444446,
+              "share_of_drawn_area_that_is_wrong": 0.41490129891959665
+            },
+            "refresh": {
+              "new_building_coverage": 0.4511048086908195,
+              "coverage_each_run": [
+                0.45977313271147263,
+                0.42458183509967623,
+                0.46895945826130947
+              ],
+              "iou": 0.33005493087679766,
+              "iou_each_run": [
+                0.33319630098967956,
+                0.3182361526317596,
+                0.33873233900895383
+              ],
+              "new_buildings_covered": 30827.333333333332,
+              "drawn_hectares_per_window": 33.52681718518519,
+              "wrongly_drawn_hectares_per_window": 15.180949333333334,
+              "share_of_drawn_area_that_is_wrong": 0.45280019422903894
+            },
+            "full_capped_current": {
+              "new_building_coverage": 0.1704004975394199,
+              "coverage_each_run": [
+                0.175198314477622,
+                0.16217341879538905,
+                0.17382975934524866
+              ],
+              "iou": 0.30302923074395127,
+              "iou_each_run": [
+                0.3028565775563659,
+                0.29205096128210956,
+                0.3141801533933784
+              ],
+              "new_buildings_covered": 8002.0,
+              "drawn_hectares_per_window": 2.203501037037037,
+              "wrongly_drawn_hectares_per_window": 0.9396622222222223,
+              "share_of_drawn_area_that_is_wrong": 0.4264405627354503
+            },
+            "full_capped_conturban_best": {
+              "new_building_coverage": 0.23002580650176754,
+              "coverage_each_run": [
+                0.233769080341966,
+                0.2219348034809038,
+                0.23437353568243263
+              ],
+              "iou": 0.30617095877400535,
+              "iou_each_run": [
+                0.30521988290777846,
+                0.29535031118220795,
+                0.3179426822320296
+              ],
+              "new_buildings_covered": 10103.333333333334,
+              "drawn_hectares_per_window": 3.7450951111111115,
+              "wrongly_drawn_hectares_per_window": 1.6517404444444446,
+              "share_of_drawn_area_that_is_wrong": 0.44104098706171413
+            },
+            "full_capped_conturban_own": {
+              "new_building_coverage": 0.23254699464668335,
+              "coverage_each_run": [
+                0.24377515044677564,
+                0.2194922978108416,
+                0.23437353568243263
+              ],
+              "iou": 0.30663107923873445,
+              "iou_each_run": [
+                0.30624085462316786,
+                0.29570970086100584,
+                0.3179426822320296
+              ],
+              "new_buildings_covered": 10267.666666666666,
+              "drawn_hectares_per_window": 3.912886518518518,
+              "wrongly_drawn_hectares_per_window": 1.7178145185185185,
+              "share_of_drawn_area_that_is_wrong": 0.439014653348268
+            }
+          },
+          "coverage": {
+            "full_minus_current": {
+              "mean": 0.1378138588076931,
+              "ci95": [
+                0.10753946183535698,
+                0.1698031821051427
+              ],
+              "regions": 23,
+              "regions_higher": 23,
+              "regions_lower": 0,
+              "each_run": [
+                0.15327354199330215,
+                0.11327470387885166,
+                0.14689333055092538
+              ],
+              "ci95_groups_100km": [
+                0.11076223551289054,
+                0.17098001999103232
+              ]
+            },
+            "full_minus_conturban_best": {
+              "mean": 0.0642403055510911,
+              "ci95": [
+                0.04671614962881829,
+                0.08245916610079757
+              ],
+              "regions": 23,
+              "regions_higher": 22,
+              "regions_lower": 1,
+              "each_run": [
+                0.06694897298972256,
+                0.04957672549437434,
+                0.07619521816917647
+              ],
+              "ci95_groups_100km": [
+                0.04622224565205747,
+                0.08555932615763721
+              ]
+            },
+            "full_minus_conturban_own": {
+              "mean": 0.06659924545826953,
+              "ci95": [
+                0.049009270316999705,
+                0.08526124342071033
+              ],
+              "regions": 23,
+              "regions_higher": 22,
+              "regions_lower": 1,
+              "each_run": [
+                0.07152004831022767,
+                0.05208246989540446,
+                0.07619521816917647
+              ],
+              "ci95_groups_100km": [
+                0.0480367824858654,
+                0.08791610623835296
+              ]
+            },
+            "full_minus_catalogue": {
+              "mean": 0.04159824863633399,
+              "ci95": [
+                0.016809207916148136,
+                0.06780920804961792
+              ],
+              "regions": 23,
+              "regions_higher": 17,
+              "regions_lower": 6,
+              "each_run": [
+                0.049546730588906185,
+                0.027580379507031964,
+                0.04766763581306383
+              ],
+              "ci95_groups_100km": [
+                0.013264372672339939,
+                0.07359488722277466
+              ]
+            },
+            "full_minus_short": {
+              "mean": 0.029382562397876077,
+              "ci95": [
+                0.019128305162875624,
+                0.040090346401081965
+              ],
+              "regions": 23,
+              "regions_higher": 21,
+              "regions_lower": 2,
+              "each_run": [
+                0.038850799673865274,
+                0.0037444313138401395,
+                0.045552456205922784
+              ],
+              "ci95_groups_100km": [
+                0.01916685719319906,
+                0.041061952475402806
+              ]
+            },
+            "short_minus_wrong": {
+              "mean": 0.14532147243039142,
+              "ci95": [
+                0.10957548838205729,
+                0.18264397172939256
+              ],
+              "regions": 23,
+              "regions_higher": 23,
+              "regions_lower": 0,
+              "each_run": [
+                0.1354345018618628,
+                0.15786431238800305,
+                0.14266560304130843
+              ],
+              "ci95_groups_100km": [
+                0.11187115764950874,
+                0.18491964133613675
+              ]
+            },
+            "full_minus_initial": {
+              "mean": 0.21886429789458148,
+              "ci95": [
+                0.1721105210655394,
+                0.2669026682356065
+              ],
+              "regions": 23,
+              "regions_higher": 23,
+              "regions_lower": 0,
+              "each_run": [
+                0.2246623681543433,
+                0.2002670909227972,
+                0.23166343460660405
+              ],
+              "ci95_groups_100km": [
+                0.17591606129299825,
+                0.2694744052921531
+              ]
+            },
+            "refresh_minus_full": {
+              "mean": 0.1817703205162935,
+              "ci95": [
+                0.12064666192541698,
+                0.2420356982490212
+              ],
+              "regions": 23,
+              "regions_higher": 18,
+              "regions_lower": 5,
+              "each_run": [
+                0.18609801696710318,
+                0.1778516296975461,
+                0.18136131488423107
+              ],
+              "ci95_groups_100km": [
+                0.10769590389687501,
+                0.24701955745133425
+              ]
+            }
+          },
+          "iou": {
+            "full_minus_current": {
+              "mean": 0.006011944423181492,
+              "ci95": [
+                0.0030954660654424052,
+                0.009376501291372932
+              ],
+              "regions": 23,
+              "regions_higher": 18,
+              "regions_lower": 5,
+              "each_run": [
+                0.004797310956578384,
+                0.004985737136932682,
+                0.008252785176033409
+              ],
+              "ci95_groups_100km": [
+                0.002018655692494977,
+                0.010670687520934695
+              ]
+            },
+            "full_minus_conturban_best": {
+              "mean": 0.003032000315110901,
+              "ci95": [
+                0.0010055760651439176,
+                0.005553002288584686
+              ],
+              "regions": 23,
+              "regions_higher": 14,
+              "regions_lower": 9,
+              "each_run": [
+                0.003082095706208335,
+                0.001820519619324801,
+                0.004193385619799568
+              ],
+              "ci95_groups_100km": [
+                0.0007167560496254998,
+                0.005639923914755801
+              ]
+            },
+            "full_minus_conturban_own": {
+              "mean": 0.0025003723953773887,
+              "ci95": [
+                0.0006771331034799138,
+                0.004753231295578436
+              ],
+              "regions": 23,
+              "regions_higher": 14,
+              "regions_lower": 9,
+              "each_run": [
+                0.0013186076898740455,
+                0.001989123876458554,
+                0.004193385619799568
+              ],
+              "ci95_groups_100km": [
+                0.0005379976411076072,
+                0.004653690053460209
+              ]
+            },
+            "full_minus_catalogue": {
+              "mean": -0.002630269569113427,
+              "ci95": [
+                -0.005449648880020678,
+                -0.0003416623691078812
+              ],
+              "regions": 23,
+              "regions_higher": 10,
+              "regions_lower": 13,
+              "each_run": [
+                -0.002335269839860966,
+                -0.004309939967771939,
+                -0.001245598899707378
+              ],
+              "ci95_groups_100km": [
+                -0.006105577983002407,
+                0.00026499164481787695
+              ]
+            },
+            "full_minus_short": {
+              "mean": 0.0002891550547645171,
+              "ci95": [
+                -0.0007800159561449568,
+                0.0014397013169291182
+              ],
+              "regions": 23,
+              "regions_higher": 11,
+              "regions_lower": 12,
+              "each_run": [
+                0.00042785651627470295,
+                -0.001275148339011821,
+                0.0017147569870306694
+              ],
+              "ci95_groups_100km": [
+                -0.0007313900051024138,
+                0.001229480103957339
+              ]
+            },
+            "short_minus_wrong": {
+              "mean": 0.004700782571575501,
+              "ci95": [
+                0.0021591280972706843,
+                0.007730517210934723
+              ],
+              "regions": 23,
+              "regions_higher": 17,
+              "regions_lower": 6,
+              "each_run": [
+                0.004460459417196913,
+                0.0046441368050352,
+                0.004997751492494388
+              ],
+              "ci95_groups_100km": [
+                0.0018977739076080772,
+                0.007666414185384206
+              ]
+            },
+            "full_minus_initial": {
+              "mean": 0.014947006114143178,
+              "ci95": [
+                0.009314931783859908,
+                0.021719343699678567
+              ],
+              "regions": 23,
+              "regions_higher": 21,
+              "regions_lower": 2,
+              "each_run": [
+                0.014849213721353702,
+                0.014198111194287747,
+                0.01579369342678809
+              ],
+              "ci95_groups_100km": [
+                0.007628551111134705,
+                0.023596073863834742
+              ]
+            },
+            "refresh_minus_full": {
+              "mean": 0.020264025632956133,
+              "ci95": [
+                -0.0006811966774405716,
+                0.0454236534771794
+              ],
+              "regions": 23,
+              "regions_higher": 11,
+              "regions_lower": 12,
+              "each_run": [
+                0.02423839885899991,
+                0.020113187158712326,
+                0.016440490881156164
+              ],
+              "ci95_groups_100km": [
+                -0.005379436638987512,
+                0.048829500203316285
+              ]
+            }
+          },
+          "versus": {
+            "current": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.1378138588076931,
+                "ci95": [
+                  0.10753946183535698,
+                  0.1698031821051427
+                ],
+                "regions": 23,
+                "regions_higher": 23,
+                "regions_lower": 0,
+                "each_run": [
+                  0.15327354199330215,
+                  0.11327470387885166,
+                  0.14689333055092538
+                ],
+                "ci95_groups_100km": [
+                  0.11076223551289054,
+                  0.17098001999103232
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.03887986817258692,
+                "ci95": [
+                  0.026137374739670396,
+                  0.05203988471114993
+                ],
+                "regions": 23,
+                "regions_higher": 21,
+                "regions_lower": 2,
+                "each_run": [
+                  0.05479674072655458,
+                  0.02871791727211052,
+                  0.03312494651909568
+                ],
+                "ci95_groups_100km": [
+                  0.025321986562584643,
+                  0.054054815573589154
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 2.2901001481481478,
+                "full_capped": 2.203501037037037
+              }
+            },
+            "conturban_best": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.0642403055510911,
+                "ci95": [
+                  0.04671614962881829,
+                  0.08245916610079757
+                ],
+                "regions": 23,
+                "regions_higher": 22,
+                "regions_lower": 1,
+                "each_run": [
+                  0.06694897298972256,
+                  0.04957672549437434,
+                  0.07619521816917647
+                ],
+                "ci95_groups_100km": [
+                  0.04622224565205747,
+                  0.08555932615763721
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.024931623878332528,
+                "ci95": [
+                  0.011329837140445423,
+                  0.03932931131537549
+                ],
+                "regions": 23,
+                "regions_higher": 18,
+                "regions_lower": 5,
+                "each_run": [
+                  0.02704293758731897,
+                  0.02478132357314788,
+                  0.02297061047453074
+                ],
+                "ci95_groups_100km": [
+                  0.010634192248726073,
+                  0.041656199804320115
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 3.9470720000000004,
+                "full_capped": 3.7450951111111115
+              }
+            },
+            "conturban_own": {
+              "full_draws_more_wrong_area": true,
+              "result_is": "equal_added_area",
+              "as_drawn": {
+                "mean": 0.06659924545826953,
+                "ci95": [
+                  0.049009270316999705,
+                  0.08526124342071033
+                ],
+                "regions": 23,
+                "regions_higher": 22,
+                "regions_lower": 1,
+                "each_run": [
+                  0.07152004831022767,
+                  0.05208246989540446,
+                  0.07619521816917647
+                ],
+                "ci95_groups_100km": [
+                  0.0480367824858654,
+                  0.08791610623835296
+                ]
+              },
+              "equal_added_area": {
+                "mean": 0.029811751930426768,
+                "ci95": [
+                  0.015433910202105598,
+                  0.045802900661771576
+                ],
+                "regions": 23,
+                "regions_higher": 16,
+                "regions_lower": 6,
+                "each_run": [
+                  0.041620083012633716,
+                  0.024844562304115848,
+                  0.02297061047453074
+                ],
+                "ci95_groups_100km": [
+                  0.014685774692277009,
+                  0.04825436374783779
+                ]
+              },
+              "added_hectares_per_window": {
+                "opponent": 4.145941333333334,
+                "full_capped": 3.912886518518518
+              }
+            }
+          },
+          "coverage_by_region": {
+            "initial": [
+              0.028833967046894806,
+              0.03193727290112832,
+              0.06552706552706554,
+              0.0334716459197787,
+              0.03655145013905443,
+              0.010637714536382079,
+              0.03819444444444444,
+              0.11649726348709928,
+              0.0438269836723002,
+              0.03353057199211045,
+              0.05841121495327103,
+              0.01525974025974026,
+              0.0227231577041463,
+              0.06884251828072052,
+              0.08932305670072295,
+              0.06641445985708282,
+              0.08456375838926174,
+              0.09552739411774012,
+              0.0017452006980802793,
+              0.03645320197044335,
+              0.037199124726477024,
+              0.05095541401273886,
+              0.09438775510204082
+            ],
+            "current": [
+              0.10361216730038021,
+              0.05048766494549627,
+              0.06919006919006919,
+              0.10345781466113417,
+              0.2399682161303139,
+              0.04556670505017272,
+              0.2546296296296296,
+              0.16497263487099298,
+              0.11095197173684712,
+              0.1341222879684418,
+              0.14836448598130839,
+              0.05827922077922077,
+              0.05866376969038565,
+              0.1419654003923667,
+              0.12218438190834678,
+              0.12652374947456915,
+              0.08993288590604026,
+              0.12313509579635167,
+              0.09424083769633508,
+              0.18850574712643678,
+              0.31072210065645517,
+              0.16985138004246284,
+              0.11564625850340136
+            ],
+            "catalogue": [
+              0.17173637515842835,
+              0.1820615796519411,
+              0.0811965811965812,
+              0.24315352697095435,
+              0.39332538736591177,
+              0.14508965290343806,
+              0.21180555555555555,
+              0.2434193380244983,
+              0.2339348801680512,
+              0.15384615384615385,
+              0.29595015576323985,
+              0.1337121212121212,
+              0.10736918341481079,
+              0.4399857321205636,
+              0.2619943837007827,
+              0.24464060529634302,
+              0.1552572706935123,
+              0.13087158067935514,
+              0.193717277486911,
+              0.3582922824302135,
+              0.40408460977388766,
+              0.24840764331210194,
+              0.20408163265306123
+            ],
+            "short": [
+              0.25506970849176175,
+              0.33849684452094086,
+              0.11965811965811966,
+              0.39806362378976484,
+              0.3814064362336114,
+              0.07775401655974118,
+              0.3333333333333333,
+              0.2520198071409956,
+              0.20261625131289984,
+              0.20710059171597636,
+              0.30490654205607476,
+              0.10216450216450217,
+              0.08867463335143944,
+              0.342250757981095,
+              0.21144769074505587,
+              0.21437578814627992,
+              0.19149888143176733,
+              0.13030202351005427,
+              0.17277486910994766,
+              0.35467980295566504,
+              0.4872355944566011,
+              0.1974522292993631,
+              0.1556122448979592
+            ],
+            "full": [
+              0.2585551330798479,
+              0.35111876075731496,
+              0.14326414326414327,
+              0.41687413554633473,
+              0.3988875645609853,
+              0.11789219718155397,
+              0.33101851851851855,
+              0.3161323951003388,
+              0.26573092714599444,
+              0.2583826429980276,
+              0.30412772585669784,
+              0.11498917748917747,
+              0.08890095962339307,
+              0.35723203138933474,
+              0.2585887554519926,
+              0.2362337116435477,
+              0.19313944817300524,
+              0.13568117455345136,
+              0.23909249563699828,
+              0.438752052545156,
+              0.5091174325309993,
+              0.25690021231422505,
+              0.20408163265306123
+            ],
+            "wrong": [
+              0.03326996197718631,
+              0.034040925607190665,
+              0.06593406593406594,
+              0.06251728907330567,
+              0.12395709177592372,
+              0.022317267094368588,
+              0.06944444444444443,
+              0.14099556945530362,
+              0.09519717368471307,
+              0.05522682445759369,
+              0.1662772585669782,
+              0.04967532467532468,
+              0.06056491037479631,
+              0.1400035669698591,
+              0.12367807850869332,
+              0.1273644388398487,
+              0.08545861297539149,
+              0.1063015172370149,
+              0.0418848167539267,
+              0.15862068965517243,
+              0.2399708242159008,
+              0.07430997876857749,
+              0.09948979591836733
+            ],
+            "conturban_best": [
+              0.19518377693282637,
+              0.23656530885446547,
+              0.10215710215710216,
+              0.28962655601659754,
+              0.34723877632101713,
+              0.07089981904918573,
+              0.19212962962962962,
+              0.2460255407870732,
+              0.16432731786498614,
+              0.14595660749506903,
+              0.32009345794392524,
+              0.09870129870129869,
+              0.07772044178888286,
+              0.30979133226324235,
+              0.19573400250941028,
+              0.21984026902059686,
+              0.15630126771066366,
+              0.11566756846551807,
+              0.1413612565445026,
+              0.2821018062397373,
+              0.45368344274252365,
+              0.18259023354564755,
+              0.17346938775510204
+            ],
+            "conturban_own": [
+              0.20215462610899873,
+              0.27462229871868427,
+              0.10948310948310948,
+              0.29737206085753803,
+              0.3361144219308701,
+              0.060481438833141415,
+              0.19328703703703706,
+              0.21918165233255146,
+              0.16747827747541297,
+              0.1203155818540434,
+              0.3088006230529595,
+              0.09567099567099567,
+              0.0776299112801014,
+              0.3188871054039593,
+              0.19406106231702216,
+              0.2122740647330811,
+              0.1616703952274422,
+              0.11864192257186705,
+              0.12041884816753927,
+              0.2847290640394089,
+              0.4390955506929249,
+              0.1762208067940552,
+              0.17431972789115646
+            ],
+            "refresh": [
+              0.2347908745247148,
+              0.4503729202524383,
+              0.11375661375661376,
+              0.37372060857538036,
+              0.5613825983313468,
+              0.3680978231068707,
+              0.2476851851851852,
+              0.6270523846755277,
+              0.5517998663229257,
+              0.3037475345167653,
+              0.5802180685358255,
+              0.4516774891774891,
+              0.4083378598587724,
+              0.773319065453897,
+              0.6396606321324012,
+              0.5308953341740227,
+              0.47561521252796424,
+              0.46075592893192213,
+              0.30715532286212915,
+              0.5763546798029556,
+              0.48577680525164113,
+              0.3949044585987262,
+              0.4583333333333333
+            ],
+            "full_capped_current": [
+              0.13276299112801013,
+              0.13998852553069419,
+              0.09910459910459912,
+              0.20138312586445364,
+              0.2987683750496623,
+              0.05033722651751934,
+              0.3125,
+              0.25436538962731303,
+              0.14207963334288168,
+              0.17948717948717952,
+              0.17757009345794392,
+              0.07808441558441558,
+              0.06002172732210755,
+              0.1378633850543963,
+              0.14453008304953097,
+              0.173182009247583,
+              0.10768083519761373,
+              0.1263784074548705,
+              0.1849912739965096,
+              0.2436781609195402,
+              0.3646973012399708,
+              0.15074309978768577,
+              0.15901360544217688
+            ],
+            "full_capped_conturban_best": [
+              0.2008871989860583,
+              0.2903040734366035,
+              0.11436711436711437,
+              0.3698478561549101,
+              0.32220897894318634,
+              0.08976257059823435,
+              0.28703703703703703,
+              0.2984102163148293,
+              0.20003819344982335,
+              0.21301775147928992,
+              0.2955607476635514,
+              0.07981601731601731,
+              0.06631359768241897,
+              0.3137149991082575,
+              0.2132998745294856,
+              0.2122740647330811,
+              0.1563012677106637,
+              0.1181989336624108,
+              0.2181500872600349,
+              0.3490968801313629,
+              0.46389496717724293,
+              0.21656050955414016,
+              0.20153061224489796
+            ],
+            "full_capped_conturban_own": [
+              0.19898605830164764,
+              0.3067508127749092,
+              0.11518111518111518,
+              0.35076071922544955,
+              0.3317441398490266,
+              0.08565005209190107,
+              0.3101851851851852,
+              0.2947615324472244,
+              0.20376205480760048,
+              0.22682445759368838,
+              0.2963395638629283,
+              0.08463203463203463,
+              0.07007061379684953,
+              0.3217406812912431,
+              0.2112684471530143,
+              0.2105926860025221,
+              0.16167039522744223,
+              0.12228076004240036,
+              0.20767888307155322,
+              0.3507389162561576,
+              0.4646243617797228,
+              0.22080679405520173,
+              0.20153061224489796
+            ]
+          },
+          "regions_used": [
+            "L15-0331E-1257N",
+            "L15-0357E-1223N",
+            "L15-0368E-1245N",
+            "L15-0506E-1204N",
+            "L15-0544E-1228N",
+            "L15-0586E-1127N",
+            "L15-0595E-1278N",
+            "L15-0760E-0887N",
+            "L15-0977E-1187N",
+            "L15-1025E-1366N",
+            "L15-1200E-0847N",
+            "L15-1203E-1203N",
+            "L15-1204E-1202N",
+            "L15-1204E-1204N",
+            "L15-1209E-1113N",
+            "L15-1210E-1025N",
+            "L15-1289E-1169N",
+            "L15-1296E-1198N",
+            "L15-1298E-1322N",
+            "L15-1389E-1284N",
+            "L15-1615E-1206N",
+            "L15-1690E-1211N",
+            "L15-1716E-1211N"
+          ]
+        }
+      }
+    }
+  },
+  "verdict": {
+    "batch": "transfer33",
+    "full_beats_current_only": true,
+    "not_behind_conturban": true,
+    "ahead_of_conturban": true,
+    "lower_bounds": {
+      "current": 0.026137374739670396,
+      "conturban_best": 0.011329837140445423,
+      "conturban_own": 0.015433910202105598
+    },
+    "result_is": {
+      "current": "equal_added_area",
+      "conturban_best": "equal_added_area",
+      "conturban_own": "equal_added_area"
+    }
+  }
+}

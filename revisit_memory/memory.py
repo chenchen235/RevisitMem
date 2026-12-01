@@ -443,6 +443,7 @@ class RevisitMemoryPipeline:
         external_scores: np.ndarray | None = None,
         min_area: int = 4,
         min_visibility: float = 0.9,
+        write_back: bool = True,
     ) -> dict[str, np.ndarray]:
         """Run one online revisit cycle (Read -> Judge -> Write).
 
@@ -471,8 +472,10 @@ class RevisitMemoryPipeline:
         eligible = (areas >= min_area) & (vis_px >= min_visibility * areas)
         eligible[0] = False
 
-        # 1. Read + Write Long-Term Map M_{t-1} -> M_t (Eqs. 1 & 4)
-        is_new = self.long_term_map.step(shift_from_prev, [(labels, areas, q, eligible)])[0]
+        # 1. Read + optional Write Long-Term Map M_{t-1} -> M_t (Eqs. 1 & 4)
+        is_new = self.long_term_map.step(
+            shift_from_prev, [(labels, areas, q, eligible)], write_back=write_back
+        )[0]
 
         # 2. Read Short-Term Evidence E_{t-1} -> confirmation score p(c) (Eq. 2)
         n_cands = len(q)

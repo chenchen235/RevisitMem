@@ -1,0 +1,164 @@
+{
+  "official_test_used": true,
+  "split": "test",
+  "network": "small",
+  "runs": [
+    "seed0",
+    "seed1",
+    "seed2"
+  ],
+  "draws": 10000,
+  "seed": 20261127,
+  "top_area": 0.01,
+  "roofs": {
+    "seed0": "6ba4350ccfc841a6af470088dafde48314d411b2f2538dba6fad0303d00c9678",
+    "seed1": "172b3a350283c6151cc286c5d5f088ee3d20f799ae1f44a751a270326c38d8b7",
+    "seed2": "6f4739d68874330e5fbe01449ef283b21f72366455c0d3f2dc31bfb7ba9dfae3"
+  },
+  "code": {
+    "this": "a114b755c2161b234c93e9f7880f209bbccff0d611d4df1e2c5e8c859d7e8810",
+    "rehearsal": "e25351a6896786e047645bf0124af764cd239e038ab387153f2ae3dc8a36259d"
+  },
+  "positions": 128,
+  "pixels": 131072,
+  "changed_pixels": 14211,
+  "each_run": {
+    "seed0": {
+      "right_address": {
+        "average_precision": 0.5868065442240699,
+        "changed_share_of_top_area": 0.786590576171875
+      },
+      "wrong_address": {
+        "average_precision": 0.30839799129448203,
+        "changed_share_of_top_area": 0.2716064453125
+      },
+      "first_and_last": {
+        "average_precision": 0.5398176716464873,
+        "changed_share_of_top_area": 0.853515625
+      },
+      "largest_step": {
+        "average_precision": 0.5666065458693033,
+        "changed_share_of_top_area": 0.756072998046875
+      },
+      "range": {
+        "average_precision": 0.5692166649853154,
+        "changed_share_of_top_area": 0.77874755859375
+      }
+    },
+    "seed1": {
+      "right_address": {
+        "average_precision": 0.5799022406230457,
+        "changed_share_of_top_area": 0.793243408203125
+      },
+      "wrong_address": {
+        "average_precision": 0.3086591499811291,
+        "changed_share_of_top_area": 0.278472900390625
+      },
+      "first_and_last": {
+        "average_precision": 0.5240644834855286,
+        "changed_share_of_top_area": 0.79095458984375
+      },
+      "largest_step": {
+        "average_precision": 0.5753648645498369,
+        "changed_share_of_top_area": 0.76806640625
+      },
+      "range": {
+        "average_precision": 0.5737430482104635,
+        "changed_share_of_top_area": 0.7650146484375
+      }
+    },
+    "seed2": {
+      "right_address": {
+        "average_precision": 0.5683222903625066,
+        "changed_share_of_top_area": 0.777984619140625
+      },
+      "wrong_address": {
+        "average_precision": 0.32167463568923027,
+        "changed_share_of_top_area": 0.375152587890625
+      },
+      "first_and_last": {
+        "average_precision": 0.5389617796577225,
+        "changed_share_of_top_area": 0.840545654296875
+      },
+      "largest_step": {
+        "average_precision": 0.5718910793833722,
+        "changed_share_of_top_area": 0.7833251953125
+      },
+      "range": {
+        "average_precision": 0.5685329869616234,
+        "changed_share_of_top_area": 0.782562255859375
+      }
+    }
+  },
+  "mean_of_runs": {
+    "right_address": {
+      "average_precision": 0.5783436917365408,
+      "changed_share_of_top_area": 0.7859395345052084
+    },
+    "wrong_address": {
+      "average_precision": 0.31291059232161383,
+      "changed_share_of_top_area": 0.30841064453125
+    },
+    "first_and_last": {
+      "average_precision": 0.5342813115965795,
+      "changed_share_of_top_area": 0.828338623046875
+    },
+    "largest_step": {
+      "average_precision": 0.5712874966008376,
+      "changed_share_of_top_area": 0.7691548665364584
+    },
+    "range": {
+      "average_precision": 0.5704975667191341,
+      "changed_share_of_top_area": 0.7754414876302084
+    }
+  },
+  "resampling_check_unweighted": {
+    "seed0/right_address": [
+      0.5868067978297202,
+      0.786590576171875
+    ],
+    "seed0/wrong_address": [
+      0.30841756860196773,
+      0.2716064453125
+    ],
+    "seed1/right_address": [
+      0.5798443028009885,
+      0.793243408203125
+    ],
+    "seed1/wrong_address": [
+      0.30866011423832695,
+      0.278472900390625
+    ],
+    "seed2/right_address": [
+      0.5683256920908323,
+      0.777984619140625
+    ],
+    "seed2/wrong_address": [
+      0.32167983251667154,
+      0.375152587890625
+    ]
+  },
+  "right_minus_wrong_address": {
+    "average_precision": {
+      "observed": 0.26543309941492693,
+      "mean": 0.26554774512082885,
+      "ci95": [
+        0.20707397975518863,
+        0.32520080403137647
+      ]
+    },
+    "changed_share_of_top_area": {
+      "observed": 0.47752888997395837,
+      "mean": 0.4746982086181641,
+      "ci95": [
+        0.33663762410481773,
+        0.60614013671875
+      ]
+    }
+  },
+  "judgement": {
+    "rule": "right address minus wrong address, changed share of the top 1% of the area, mean of the runs: lower end of the 95% interval above 0",
+    "lower_end": 0.33663762410481773,
+    "passed": true
+  }
+}

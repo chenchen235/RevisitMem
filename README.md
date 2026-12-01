@@ -66,12 +66,17 @@ Run our self-contained 12-month revisit demo verifying repeat suppression, FFT 4
 python scripts/demo_synthetic_revisit.py
 ```
 
-### 3. Run Unit Tests & Storage Benchmark
+### 3. Run Unit Tests, Benchmarks & Verification Scripts
 
 ```bash
 python -m unittest discover -s tests -v
 python scripts/benchmark_storage.py
-python scripts/eval_spacenet7.py   # inspect exact 59-region SpaceNet 7 splits
+python scripts/eval_spacenet7.py                       # inspect exact 59-region SpaceNet 7 splits
+python scripts/inspect_paper_results.py                # verify headline Tables II, X, XII from saved JSONs
+python scripts/eval_geoprior_fft.py --synthetic        # FFT cross-source prior alignment (Eq. 5)
+python scripts/eval_tscd_zeroshot.py --synthetic       # zero-shot cross-sensor transfer & bootstrap CI
+python scripts/eval_continual_map.py --budget 10       # 12-month continual map-update simulation
+python scripts/train_pair_scorer.py --synthetic-smoke  # PairChangeNet training & tuning-AP smoke test
 ```
 
 ### 4. Minimal Python API
@@ -201,10 +206,16 @@ revisit-memory/
 │   └── models/                # ResNet-18 U-Net, DOFA, DINOv3, PairChangeNet, CVA/CCDC/BFAST, FC-Siam-diff/SNUNet/BIT/ScratchFormer
 ├── splits/
 │   └── spacenet7_59regions_splits.json
+├── results/                   # Saved SpaceNet 7, TSCD, GeoPrior, timing & storage summary JSONs (Tables II–XII)
 ├── scripts/
 │   ├── demo_synthetic_revisit.py
 │   ├── benchmark_storage.py
-│   └── eval_spacenet7.py
+│   ├── eval_spacenet7.py
+│   ├── train_pair_scorer.py   # Train PairChangeNet or vendored bi-temporal detectors (BCE + Dice, AP early stop)
+│   ├── eval_geoprior_fft.py   # Static external prior vs. Eq. (5) FFT alignment & M_0 warm-start
+│   ├── eval_tscd_zeroshot.py  # Zero-shot Chengdu WorldView-2 TSCD transfer & paired bootstrap CI
+│   ├── eval_continual_map.py  # 12-month continual map-update coverage simulation (K=10/month)
+│   └── inspect_paper_results.py
 ├── tests/
 │   └── test_revisit_memory.py
 ├── assets/                    # Figures for README

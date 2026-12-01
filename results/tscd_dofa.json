@@ -1,0 +1,100 @@
+{
+  "official_test_used": true,
+  "split": "test",
+  "network": "dofa",
+  "runs": [
+    "dofa"
+  ],
+  "draws": 10000,
+  "seed": 20261127,
+  "top_area": 0.01,
+  "roofs": {
+    "dofa": "a648b2990ed6ada7defc1d8d48508b9ed2963521fa7ca29d2de30f5707daa0de"
+  },
+  "code": {
+    "this": "a114b755c2161b234c93e9f7880f209bbccff0d611d4df1e2c5e8c859d7e8810",
+    "rehearsal": "e25351a6896786e047645bf0124af764cd239e038ab387153f2ae3dc8a36259d"
+  },
+  "positions": 128,
+  "pixels": 131072,
+  "changed_pixels": 14211,
+  "each_run": {
+    "dofa": {
+      "right_address": {
+        "average_precision": 0.38322846236384006,
+        "changed_share_of_top_area": 0.647735595703125
+      },
+      "wrong_address": {
+        "average_precision": 0.20787819233440608,
+        "changed_share_of_top_area": 0.17678833007812503
+      },
+      "first_and_last": {
+        "average_precision": 0.3092353663293546,
+        "changed_share_of_top_area": 0.59814453125
+      },
+      "largest_step": {
+        "average_precision": 0.38365981603153154,
+        "changed_share_of_top_area": 0.62615966796875
+      },
+      "range": {
+        "average_precision": 0.38211814526509724,
+        "changed_share_of_top_area": 0.63226318359375
+      }
+    }
+  },
+  "mean_of_runs": {
+    "right_address": {
+      "average_precision": 0.38322846236384006,
+      "changed_share_of_top_area": 0.647735595703125
+    },
+    "wrong_address": {
+      "average_precision": 0.20787819233440608,
+      "changed_share_of_top_area": 0.17678833007812503
+    },
+    "first_and_last": {
+      "average_precision": 0.3092353663293546,
+      "changed_share_of_top_area": 0.59814453125
+    },
+    "largest_step": {
+      "average_precision": 0.38365981603153154,
+      "changed_share_of_top_area": 0.62615966796875
+    },
+    "range": {
+      "average_precision": 0.38211814526509724,
+      "changed_share_of_top_area": 0.63226318359375
+    }
+  },
+  "resampling_check_unweighted": {
+    "dofa/right_address": [
+      0.3844970476516974,
+      0.647735595703125
+    ],
+    "dofa/wrong_address": [
+      0.20934078304979897,
+      0.17678833007812503
+    ]
+  },
+  "right_minus_wrong_address": {
+    "average_precision": {
+      "observed": 0.17535027002943399,
+      "mean": 0.17711830520158284,
+      "ci95": [
+        0.12250351033747994,
+        0.23474858202610463
+      ]
+    },
+    "changed_share_of_top_area": {
+      "observed": 0.470947265625,
+      "mean": 0.4695095397949219,
+      "ci95": [
+        0.3316650390625,
+        0.593353271484375
+      ]
+    }
+  },
+  "judgement": {
+    "rule": "right address minus wrong address, changed share of the top 1% of the area, mean of the runs: lower end of the 95% interval above 0",
+    "lower_end": 0.3316650390625,
+    "passed": true
+  }
+}
