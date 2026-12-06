@@ -42,8 +42,8 @@
 
 For every geographic location, **RevisitMem** keeps all neural weights fixed and integrates three mechanisms addressing three progressive challenges:
 
-1. **External Long- and Short-Term Spatial Memory** — pairs a cumulative **long-term building map** ($\mathcal{M}_t$, retaining standing roofs across clouds) with a **fixed-window short-term image buffer** ($\mathcal{E}_t$, at most $J=3$ co-registered recent revisits) behind a clean **outline-and-score interface**, enabling any unchanged extractor or change detector to plug in directly via multi-revisit pooling and new-first priority ranking.
-2. **Evidence-Guided Online Memory Updating** — combines **three-state buffered confirmation** (`Unoccupied ⇄ Tentative -> Confirmed`, locking reported alerts immediately while buffering unreviewed high-change outlines across three revisits) with a constant-size **forgetting building-presence grid** ($L_t$) that clears demolished roofs while ignoring cloud cover.
+1. **External Long- and Short-Term Spatial Memory** — pairs a cumulative **long-term building map** ($\mathcal{M}_t$, retaining standing roofs across clouds) with a **fixed-window short-term image buffer** ($\mathcal{E}_t$, at most $J=3$ co-registered recent revisits) behind a clean **polygon-and-score interface**, enabling any unchanged extractor or change detector to plug in directly via multi-revisit pooling and two-tier priority ranking.
+2. **Evidence-Guided Online Memory Updating** — combines **three-state buffered confirmation** (`Unoccupied ⇄ Tentative -> Confirmed`, locking reported alerts immediately while buffering unreviewed high-change outlines across three revisits) with a constant-size **forgetting building grid** ($L_t$) that clears demolished roofs while ignoring cloud cover.
 3. **Legacy-Map Registration & Compact 1-Bit Encoding** — safely reuses shifted existing external maps (e.g., OSM or municipal cadastres) via label-free **0.18 s Fourier registration**, and compresses footprints into a residual-tolerant **1-bit (+1 px dilated) binary map** (**31.7 KB/tile**; **0.23 MB/tile** with WebP-50 short-term buffer).
 
 ---
@@ -60,7 +60,7 @@ pip install -e .
 
 ### 2. Zero-Download End-to-End Demo
 
-Run our self-contained 12-month revisit demo verifying repeat suppression, label-free 4-pixel FFT legacy-map registration (0 px residual error), and bit-exact sparse + 1-bit + WebP-50 serialization:
+Run our self-contained 12-month revisit demo verifying repeat suppression, label-free 4-pixel FFT legacy-map registration (0 px residual error), and lossless sparse + 1-bit + WebP-50 serialization:
 
 ```bash
 python scripts/demo_synthetic_revisit.py
@@ -117,7 +117,7 @@ top_k_outlines = result["top_k_ids"]
 | Method | R18 P@1 | R18 P@5 | R18 P@10 | R18 R@10 | DINOv3 P@1 | DINOv3 P@5 | DINOv3 P@10 | DINOv3 R@10 | DINOv3 R@100 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Current-image baseline | 9.8 | 8.2 | 7.7 | 4.7 | 10.6 | 8.3 | 7.7 | 4.8 | 20.3 |
-| Other-place history (1 km shift) | 5.1 | 4.5 | 4.5 | 2.3 | 4.2 | 3.9 | 3.9 | 2.0 | 13.0 |
+| Mismatched-location history (1 km shift) | 5.1 | 4.5 | 4.5 | 2.3 | 4.2 | 3.9 | 3.9 | 2.0 | 13.0 |
 | ContUrbanCD (TGRS 2025) | 34.5 | 24.5 | 19.6 | 11.7 | 34.3 | 24.8 | 19.8 | 11.8 | 36.2 |
 | Long-term map only | 28.5 | 22.6 | 19.2 | 11.0 | 27.9 | 24.5 | 21.3 | 12.0 | 33.4 |
 | Short-term evidence only ($J=3$) | 37.1 | 26.6 | 21.7 | 13.6 | 35.9 | 27.1 | 21.9 | 13.9 | 39.0 |
@@ -145,7 +145,7 @@ top_k_outlines = result["top_k_ids"]
 | ResNet-18 fp16 feature cache ($J=3$) | 188.7 MB | 10.5 TB | 1× | — |
 | Per-place adapted weights (full copy) | 106.4 MB | 5.9 TB | 1.8× | — |
 | DINOv3 fp16 feature cache ($J=3$) | 56.6 MB | 3.1 TB | 3.3× | — |
-| RevisitMem — Bit-exact lossless (sparse + WebP-LL) | 3.64 MB | 201.8 GB | 52× smaller | 40.8% / 32.8% |
+| RevisitMem — Lossless archive (sparse + WebP-LL) | 3.64 MB | 201.8 GB | 52× smaller | 40.8% / 32.8% |
 | RevisitMem — Compact (sparse + JPEG-95) | 1.46 MB | 81.1 GB | 129× smaller | 40.8% / 32.7% |
 | **RevisitMem — Extreme (1-bit + WebP-50)** | **0.23 MB** | **12.9 GB** | **810× smaller** | **42.7% / 31.2%** |
 | Long-term map $\mathcal{M}_T$ alone (1-bit binary) | **31.7 KB** | **1.8 GB** | — | — |
@@ -199,7 +199,7 @@ RevisitMem/
 │   ├── memory.py              # CumulativeLongTermMap (exact/uint16/1bit), ShortTermEvidence, RevisitMemPipeline
 │   ├── geo_align.py           # Label-free 0.18 s FFT legacy-map registration
 │   ├── calibration.py         # Monotone isotonic roof-quality calibration (PAV)
-│   ├── storage.py             # Bit-exact tight-bbox zlib, 1-bit & WebP/JPEG FIFO codecs, wide-area projections
+│   ├── storage.py             # Lossless tight-bbox zlib, 1-bit & WebP/JPEG FIFO codecs, wide-area projections
 │   ├── registration.py        # Masked phase-correlation translation registration
 │   ├── metrics.py             # P@K, R@K, bipartite 1-to-1 matching, 5-way error decomposition, AP & bootstrap CI
 │   ├── data/splits.py         # Loader for the 59-region SpaceNet 7 benchmark splits
