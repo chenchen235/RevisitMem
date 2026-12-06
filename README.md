@@ -20,11 +20,11 @@
 
 ## Highlights
 
-> **Why a new task & paradigm?** Regular low-Earth-orbit satellite time series shift urban remote sensing toward continuous building monitoring for incremental map updating and land-use inspection, where analysts can verify only a finite shortlist per cycle. Single-date segmentation buries ~26 new buildings among ~6,300 standing roofs (0.4% base rate), stateless change detectors waste **16.4%–39.3%** of human review slots on repeat false alarms, static GIS maps age after compilation, weight-based test-time adaptation (TTA) cannot store per-building history, and dense feature caches impose heavy storage and encoder lock-in.
+> **Why a new task & paradigm?** Regular low-Earth-orbit satellite time series shift urban remote sensing toward continuous building monitoring for incremental map updating and land-use inspection, where analysts can verify only a finite shortlist per cycle. Single-date segmentation buries ~26 new buildings among ~6,300 standing roofs (0.4% base rate), stateless change detectors waste **16.4%–39.3%** of human review slots on repeat false alarms, static GIS maps age after compilation, test-time adaptation (TTA) cannot store per-building history, and dense feature caches impose heavy storage and encoder lock-in.
 
 | Dimension | Key Result |
 | :--- | :--- |
-| **Accuracy (SpaceNet 7, 33 Regions)** | **45.2% P@1** & **35.5% P@5** with DINOv3 (+27.1 pts over single-image ranking, **+10.7 pts** over ContUrbanCD, **+6.9 pts** over SNUNet, **>70×** larger gain than weight TTA) |
+| **Accuracy (SpaceNet 7, 33 Regions)** | **45.2% P@1** & **35.5% P@5** with DINOv3 (+27.1 pts over single-image ranking, **+10.7 pts** over ContUrbanCD, **+6.9 pts** over SNUNet, **>70×** larger gain than online TTA) |
 | **Repeat-Alert Elimination** | Cuts repeat false alarms by **>90%** (39.3% single-date / 16.4% ContUrbanCD → **1.1%**) |
 | **Plug-In Generality** | Attaching the cumulative long-term map lifts **8 / 8** unchanged detectors on both ResNet-18 (+5.5 P@5) and DINOv3 (**+8.5 P@5** mean gain) without retraining |
 | **Evidence-Guided Online Updating** | **Three-state buffered confirmation (1,2,3)** protects unreviewed new roofs from premature background marking (up to **47.8% P@1 / 36.9% P@5** on ContUrbanCD); **forgetting building grid** clears **85.1%–85.5%** of real demolitions with **0.0%** cloud forgetting |
