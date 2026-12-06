@@ -14,11 +14,11 @@
     dhaka: {
       before: "assets/dhaka_osm_raw_hd.jpg",
       after: "assets/dhaka_osm_aligned_hd.jpg",
-      labelBefore: "Raw 2017 OSM · 16.5 m Shift (Red)",
+      labelBefore: "Raw 2017 OSM · 18.0 m Shift (Red)",
       labelAfter: "FFT Aligned · 0 px Recovery (Blue)",
       badge: "Real 2017-01-01 OSM · Exact <strong>0 px recovery</strong> on 8/10 mapped tiles",
       caption:
-        "In Dhaka (256 × 256 m PlanetScope crop), real historical 2017-01-01 OpenStreetMap footprints exhibit a genuine 16.5 m cross-source georeferencing offset relative to PlanetScope mosaics. Label-free FFT alignment against t=1 calibrated roof quality snaps footprints cleanly onto building roofs with exact 0 px residual error.",
+        "In Dhaka (256 × 256 m PlanetScope crop), real historical 2017-01-01 OpenStreetMap footprints exhibit a genuine 18.0 m cross-source georeferencing offset relative to PlanetScope mosaics. Label-free FFT alignment against t=1 calibrated roof quality snaps footprints cleanly onto building roofs with exact 0 px residual error.",
     },
   };
 

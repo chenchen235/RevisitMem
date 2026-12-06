@@ -28,9 +28,9 @@
 | **Repeat-Alert Elimination** | Cuts repeat false alarms by **>90%** (39.3% single-date / 16.4% ContUrbanCD → **1.1%**) |
 | **Plug-In Generality** | Attaching the cumulative long-term map lifts **8 / 8** unchanged detectors on both ResNet-18 (+5.5 P@5) and DINOv3 (**+8.5 P@5** mean gain) without retraining |
 | **Evidence-Guided Online Updating** | **Three-state buffered confirmation (1,2,3)** protects unreviewed new roofs from premature background marking (up to **47.8% P@1 / 36.9% P@5** on ContUrbanCD); **forgetting building grid** clears **85.1%–85.5%** of real demolitions with **0.0%** cloud forgetting |
-| **Legacy-Map Reuse (0.18 s FFT)** | Cold-start already beats static 2017 OSM (+7.2 P@5) and static 100% maps (+3.8 P@5); label-free **0.18 s Fourier registration** snaps 16 m shifted maps to **0.03 px** error, lifting DINOv3 to **47.8% P@1 / 37.6% P@5** |
-| **Cross-Sensor Transfer & Map Updating** | Zero-shot transfer to **0.5 m WorldView-2** (128 Chengdu TSCD sites) reaches **92.5% top-1% precision / 0.682 AP**; **2.0×** higher 12-month automated map-updating coverage (**26.9%** vs. 13.2%) |
-| **Wide-Area Deployment Efficiency** | Only **5.3 ms/image** memory overhead (RTX 4090) and down to **0.23 MB per 18.0 km² tile** (**12.9 GB** for $10^6\text{ km}^2$ global urban land — **810× smaller** than CNN feature caches) |
+| **Legacy-Map Reuse (0.18 s FFT)** | Cold-start already beats static 2017 OSM (+7.1 P@5) and static 100% maps (+3.8 P@5); label-free **0.18 s Fourier registration** snaps 16 m shifted maps to **0.03 px** error (and real Dhaka 18.0 m OSM to 0 px), lifting DINOv3 to **47.8% P@1 / 37.6% P@5** |
+| **Cross-Sensor Transfer & Map Updating** | Zero-shot 4-date roof-history probing on **0.5 m WorldView-2** (128 Chengdu TSCD sites) reaches **92.5% top-1% precision / 0.682 AP** (+52.5 pts over native 0.5 m DINOv3-Siamese-CD at 40.0% / 0.316 AP); **2.0×** higher 12-month automated map-updating coverage (**26.9%** vs. 13.2%) |
+| **Wide-Area Deployment Efficiency** | Only **5.3 ms/image** in-memory state overhead (RTX 4090) and down to **0.23 MB per 18.0 km² tile** (**12.9 GB** for $10^6\text{ km}^2$ global urban land — **810× smaller** than ResNet-18 FP16 caches, **243× smaller** than DINOv3 FP16 caches) |
 
 ---
 
@@ -44,7 +44,7 @@ For every geographic location, **RevisitMem** keeps all neural weights fixed and
 
 1. **External Long- and Short-Term Spatial Memory** — pairs a cumulative **long-term building map** ($\mathcal{M}_t$, retaining standing roofs across clouds) with a **fixed-window short-term image buffer** ($\mathcal{E}_t$, at most $J=3$ co-registered recent revisits) behind a clean **polygon-and-score interface**, enabling any unchanged extractor or change detector to plug in directly via multi-revisit pooling and two-tier priority ranking.
 2. **Evidence-Guided Online Memory Updating** — combines **three-state buffered confirmation** (`Unoccupied ⇄ Tentative -> Confirmed`, locking reported alerts immediately while buffering unreviewed high-change outlines across three revisits) with a constant-size **forgetting building grid** ($L_t$) that clears demolished roofs while ignoring cloud cover.
-3. **Legacy-Map Registration & Compact 1-Bit Encoding** — safely reuses shifted existing external maps (e.g., OSM or municipal cadastres) via label-free **0.18 s Fourier registration**, and compresses footprints into a residual-tolerant **1-bit (+1 px dilated) binary map** (**31.7 KB/tile**; **0.23 MB/tile** with WebP-50 short-term buffer).
+3. **Legacy-Map Registration & Compact 1-Bit Encoding** — safely reuses shifted existing external maps (e.g., OSM or municipal cadastres) via label-free **0.18 s Fourier registration**, and compresses footprints into an undilated **1-bit binary map** with optional **+1 px lookup dilation** (**31.7 KB/tile**; **0.23 MB/tile** with WebP-50 short-term buffer).
 
 ---
 
@@ -142,9 +142,9 @@ top_k_outlines = result["top_k_ids"]
 
 | Memory Representation | Per Tile (18.0 km²) | Global Urban ($10^6\text{ km}^2$) | vs. CNN Features | SpaceNet 7 P@1 / P@5 |
 | :--- | :---: | :---: | :---: | :---: |
-| ResNet-18 fp16 feature cache ($J=3$) | 188.7 MB | 10.5 TB | 1× | — |
+| ResNet-18 FP16 feature cache ($J=3$) | 188.7 MB | 10.5 TB | 1× | — |
 | Per-place adapted weights (full copy) | 106.4 MB | 5.9 TB | 1.8× | — |
-| DINOv3 fp16 feature cache ($J=3$) | 56.6 MB | 3.1 TB | 3.3× | — |
+| DINOv3 FP16 feature cache ($J=3$) | 56.6 MB | 3.1 TB | 3.3× | — |
 | RevisitMem — Lossless archive (sparse + WebP-LL) | 3.64 MB | 201.8 GB | 52× smaller | 40.8% / 32.8% |
 | RevisitMem — Compact (sparse + JPEG-95) | 1.46 MB | 81.1 GB | 129× smaller | 40.8% / 32.7% |
 | **RevisitMem — Extreme (1-bit + WebP-50)** | **0.23 MB** | **12.9 GB** | **810× smaller** | **42.7% / 31.2%** |
@@ -159,7 +159,7 @@ top_k_outlines = result["top_k_ids"]
   <img src="assets/qualitative_sn7.png" alt="Four-method qualitative comparison on SpaceNet 7" width="100%">
 </p>
 
-### Label-Free FFT Legacy-Map Registration (Las Vegas 16 m Shift & Real 2017 Dhaka OSM 16.5 m Shift)
+### Label-Free FFT Legacy-Map Registration (Las Vegas 16 m Shift & Real 2017 Dhaka OSM 18.0 m Shift)
 <p align="center">
   <img src="assets/geoalign.png" alt="FFT cross-source legacy-map registration" width="100%">
 </p>

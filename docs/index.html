@@ -96,11 +96,11 @@
 
       <!-- Teaser Card -->
       <figure class="figure-card teaser-card">
-        <img src="assets/teaser.png?v=8" alt="RevisitMem motivation and three progressive challenges" />
+        <img src="assets/teaser.png?v=9" alt="RevisitMem motivation and three progressive challenges" />
         <figcaption>
           <strong>External long- and short-term spatial memory transforms continuous satellite monitoring.</strong>
-          (a) On a 4 km SpaceNet 7 city tile (0.4% new-building rate), stateless scoring scatters alerts across standing roofs and repeats (0/10 hits), whereas RevisitMem isolates active construction (9/10 hits, 1.1% repeats) and reaches 45.2% P@1 and 35.5% P@5 on DINOv3 at 0.23 MB/tile and 5.3 ms/image overhead.
-          (b)–(d) Three progressive challenges: cross-revisit memory gap, label-free update instability, and legacy-map reuse with wide-area deployment.
+          (a) On a ≈4.1 km (18.0 km²) SpaceNet 7 city tile (0.4% new-building rate), stateless scoring scatters alerts across standing roofs and repeats (0/10 hits), whereas RevisitMem isolates active construction (9/10 hits, 1.1% repeats) and reaches 45.2% P@1 and 35.5% P@5 on DINOv3 at 0.23 MB/tile and 5.3 ms/image in-memory state overhead (ResNet-18 seed 0).
+          (b)–(d) Three progressive challenges: cross-revisit memory gap, label-free update instability, and spatial misalignment with wide-area scaling.
         </figcaption>
       </figure>
     </div>
@@ -149,7 +149,7 @@
       <div class="abstract-box">
         <h3>Abstract</h3>
         <p>
-          Expanding low-Earth-orbit constellations deliver regular image time series for continuous urban building monitoring, where map updating and inspection verify a finite shortlist per cycle. Single-date and change detectors repeat alerts across passes, static maps age, test-time adaptation (TTA) cannot store per-building history, and feature caches impose heavy storage and encoder lock-in. We formalize this task, build a six-paradigm geographically disjoint benchmark, and introduce <strong>RevisitMem</strong>, the first persistent, model-agnostic external spatial memory framework decoupled from fixed weights. Building such memory faces three challenges: the cross-revisit memory gap, label-free update instability, and legacy-map reuse with wide-area deployment. To bridge the cross-revisit memory gap, we build external long- and short-term memory pairing a persistent map with a fixed-window image buffer behind a polygon-and-score interface. To resolve label-free update instability, we introduce three-state buffered confirmation (keeping unreviewed new roofs visible) and a forgetting building grid that clears demolished roofs while ignoring clouds. To enable legacy-map reuse and wide-area deployment, we align existing maps via label-free <strong>0.18 s</strong> Fourier registration and compress footprints into a residual-tolerant 1-bit binary map. On 33 SpaceNet 7 regions, RevisitMem lifts all eight unchanged detectors (<strong>+8.5</strong> mean top-5 on DINOv3), cuts repeats over <strong>90%</strong> to <strong>1.1%</strong>, and reaches <strong>45.2%</strong> top-1 and <strong>35.5%</strong> top-5 precision. It surpasses ContUrbanCD (<strong>+10.7</strong>), SNUNet (<strong>+6.9</strong>), TTA (<strong>&gt;70× gain</strong>), and stateful baselines, transfers zero-shot to 0.5 m WorldView-2 (<strong>92.5%</strong> top-1% precision), and uses <strong>5.3 ms/image</strong> and <strong>0.23 MB/tile</strong> (<strong>12.9 GB</strong> globally).
+          Expanding low-Earth-orbit constellations deliver regular image time series for continuous building monitoring, where map updating and inspection verify a finite shortlist per cycle. Single-date and change detectors repeat alerts across passes, static maps age, test-time adaptation (TTA) cannot store building history, and feature caches incur heavy storage and encoder lock-in. We formalize this task, build a six-paradigm geographically disjoint benchmark, and introduce <strong>RevisitMem</strong>, a persistent, model-agnostic external spatial memory framework decoupled from fixed weights. Building such memory faces three challenges: the cross-revisit memory gap, label-free update instability, and spatial misalignment with wide-area scaling. To bridge the cross-revisit memory gap, we pair a persistent long-term map with a fixed-window short-term image buffer behind a polygon-and-score interface. To resolve label-free update instability, we introduce three-state buffered confirmation (keeping unreviewed new roofs visible) and a forgetting building grid clearing demolished roofs while ignoring clouds. To resolve spatial misalignment and wide-area scaling, we align legacy maps via label-free <strong>0.18 s</strong> Fourier registration and compress footprints into a residual-tolerant 1-bit map. On 33 SpaceNet 7 regions, RevisitMem lifts all eight unchanged detectors (<strong>+8.5</strong> mean top-5 pts on DINOv3), cuts repeats over <strong>90%</strong> to <strong>1.1%</strong>, and reaches <strong>45.2%</strong> top-1 and <strong>35.5%</strong> top-5 precision. It leads standalone ContUrbanCD (<strong>+10.7 pts</strong>), SNUNet (<strong>+6.9 pts</strong>), TTA (<strong>&gt;70× R@10 gain</strong>, ResNet-18), and stateful baselines, transfers zero-shot roof-history scoring to 0.5 m WorldView-2 (<strong>92.5%</strong> top-1% precision), and needs <strong>5.3 ms/image</strong> in-memory overhead and <strong>0.23 MB/tile</strong> (<strong>12.9 GB</strong> globally; ResNet-18).
         </p>
       </div>
     </div>
@@ -167,10 +167,10 @@
       </div>
 
       <figure class="figure-card">
-        <img src="assets/framework.png?v=7" alt="RevisitMem external long- and short-term spatial memory architecture" />
+        <img src="assets/framework.png?v=9" alt="RevisitMem external long- and short-term spatial memory architecture" />
         <figcaption>
           <strong>RevisitMem overview during revisit <em>t</em>.</strong>
-          Replaceable fixed-weight neural backbones (building extractor, change scorer) interface with three external memory stages: external long- and short-term spatial memory (persistent map <em>M<sub>t−1</sub>/L<sub>t−1</sub></em>, fixed-window buffer <em>E<sub>t−1</sub></em>, multi-revisit pooling, known-building filter, and two-tier priority ranking), legacy-map registration with 1-bit (+1 px dilated) encoding, and evidence-guided online memory updating via three-state buffered confirmation or a forgetting building grid.
+          Replaceable fixed-weight neural backbones (building extractor, change scorer) interface with three external memory stages: external long- and short-term spatial memory (persistent map <em>𝓜<sub>t−1</sub>/M<sub>t−1</sub>/L<sub>t−1</sub></em>, fixed-window buffer <em>𝓔<sub>t−1</sub></em>, multi-revisit pooling, footprint matching with optional +1 px lookup dilation, known-building filter, and two-tier priority ranking), legacy-map FFT registration with undilated 1-bit storage, and evidence-guided online memory updating via three-state buffered confirmation or a forgetting building grid.
         </figcaption>
       </figure>
 
@@ -221,7 +221,7 @@
               Las Vegas · Controlled 16 m (4 px) Shift
             </button>
             <button class="scene-tab" data-scene="dhaka" role="tab" aria-selected="false">
-              Dhaka · Real 2017-01-01 OSM (16.5 m Shift)
+              Dhaka · Real 2017-01-01 OSM (18.0 m Shift)
             </button>
           </div>
           <div class="scene-badge" id="scene-badge">
@@ -397,10 +397,11 @@
                 </tr>
               </thead>
               <tbody>
+                <tr><td>DINOv3-Siamese-CD (0.5 m, zero-shot)</td><td>40.0%</td><td>0.316</td><td>—</td></tr>
                 <tr><td>ContUrbanCD (4 m, zero-shot)</td><td>80.5%</td><td>0.383</td><td>—</td></tr>
                 <tr><td>SNUNet (4 m, zero-shot)</td><td>80.3%</td><td>0.534</td><td>—</td></tr>
-                <tr><td>DOFA ViT-B/16 (4 m, 32 px, 4-date history)</td><td>64.8%</td><td>0.383</td><td>+47.1 [33.2, 59.3]</td></tr>
                 <tr><td>ResNet-18 U-Net (4 m, 96 px, 4-date history)</td><td class="sec">80.8%</td><td class="sec">0.539</td><td>+36.8 [22.4, 50.0]</td></tr>
+                <tr><td>DINOv3 ViT-L/16 (4 m, 96 px, 4-date history)</td><td>76.5%</td><td>0.531</td><td>+16.9 [3.8, 30.3]</td></tr>
                 <tr class="row-ours"><td><strong>DINOv3 ViT-L/16 (0.5 m, 256 px, 4-date history)</strong></td><td class="best">92.5%</td><td class="best">0.682</td><td class="best">+27.2 [12.6, 44.3]</td></tr>
               </tbody>
             </table>
@@ -453,9 +454,9 @@
               <option value="compact">Compact (Sparse M_T + JPEG-95 E_T) — 1.46 MB/tile</option>
               <option value="lossless">Lossless Archive (Sparse M_T + WebP-LL) — 3.64 MB/tile</option>
               <option value="maponly">Long-Term Map M_T Alone (1-bit binary) — 31.7 KB/tile</option>
-              <option value="dinov3feat">Baseline: DINOv3 fp16 Feature Cache (J=3) — 56.6 MB/tile</option>
+              <option value="dinov3feat">Baseline: DINOv3 FP16 Feature Cache (J=3) — 56.6 MB/tile</option>
               <option value="weights">Baseline: Per-Place Adapted Weights — 106.4 MB/tile</option>
-              <option value="r18feat">Baseline: ResNet-18 fp16 Feature Cache (J=3) — 188.7 MB/tile</option>
+              <option value="r18feat">Baseline: ResNet-18 FP16 Feature Cache (J=3) — 188.7 MB/tile</option>
             </select>
           </div>
           <div class="calc-group">
@@ -486,7 +487,7 @@
       </div>
 
       <figure class="figure-card">
-        <img src="assets/storage.png?v=7" alt="Per-place storage scalability and precision-storage trade-off" />
+        <img src="assets/storage.png?v=9" alt="Per-place storage scalability and precision-storage trade-off" />
         <figcaption>
           <strong>Storage scalability across all 33 SpaceNet 7 test regions (594.9 km², 23.7 months).</strong>
           (a) Log-scale per-tile footprint and global 10<sup>6</sup> km² urban projection.
@@ -513,7 +514,7 @@
       </figure>
 
       <figure class="figure-card">
-        <img src="assets/qualitative_tscd.png?v=7" alt="Zero-shot WorldView-2 TSCD transfer" />
+        <img src="assets/qualitative_tscd.png?v=9" alt="Zero-shot WorldView-2 TSCD transfer" />
         <figcaption>
           <strong>Zero-shot cross-sensor transfer from 4 m PlanetScope to 0.5 m WorldView-2 (Chengdu TSCD).</strong>
           Without retraining or tuning, reading same-location history accurately localizes newly constructed building complexes matching ground truth, whereas reading mismatched-location history yields spurious clutter.
@@ -521,7 +522,7 @@
       </figure>
 
       <figure class="figure-card">
-        <img src="assets/ablation.png?v=6" alt="Ablation, look-back synergy, threshold sensitivity and per-region scatter" />
+        <img src="assets/ablation.png?v=9" alt="Ablation, look-back synergy, threshold sensitivity and per-region scatter" />
         <figcaption>
           <strong>Mechanism ablations and look-back synergy.</strong>
           (a) Error composition across ablations and FFT-aligned legacy-map warm-start.
