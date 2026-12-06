@@ -32,7 +32,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from revisit_memory.models import DETECTOR_NAMES, PairChangeNet, build_detector
+from revisitmem.models import DETECTOR_NAMES, PairChangeNet, build_detector
 
 
 def pixel_average_precision(scores: np.ndarray, labels: np.ndarray) -> float:
@@ -142,7 +142,7 @@ def evaluate_ap(model: nn.Module, loader: DataLoader, device: torch.device) -> f
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Train Revisit Memory PairChangeNet or bi-temporal baselines.")
+    ap = argparse.ArgumentParser(description="Train RevisitMem PairChangeNet or bi-temporal baselines.")
     ap.add_argument("--model", choices=("pair_net", *DETECTOR_NAMES), default="pair_net")
     ap.add_argument("--pairs-dir", type=Path, default=None, help="Directory with train/ and tuning/ .npz pair caches.")
     ap.add_argument("--pretrained-resnet18", type=Path, default=None, help="Optional ResNet-18 ImageNet checkpoint.")

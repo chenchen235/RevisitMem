@@ -1,4 +1,4 @@
-/* Interactive components for the Revisit Memory project page */
+/* Interactive components for the RevisitMem project page */
 (function () {
   // 1. Interactive Before / After FFT Geographic Prior Alignment Slider
   const scenes = {

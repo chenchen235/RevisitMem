@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Zero-download end-to-end demo of Revisit Memory on a 12-month synthetic revisit stream.
+"""Zero-download end-to-end demo of RevisitMem on a 12-month synthetic revisit stream.
 
 Demonstrates:
   1. Stateless multi-lag change detection repeatedly reporting newly built structures
-     across consecutive months, versus Revisit Memory suppressing repeat reports via M_t.
+     across consecutive months, versus RevisitMem suppressing repeat reports via M_t.
   2. Label-free FFT cross-source geographic prior alignment (Eq. 5) recovering a 4-pixel
      (~16 m) cross-source offset with exact 0-pixel residual error.
   3. Bit-exact tight-bbox zlib and 1-bit + WebP-50 storage compression and roundtrip verification.
@@ -19,8 +19,8 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from revisit_memory import (
-    RevisitMemoryPipeline,
+from revisitmem import (
+    RevisitMemPipeline,
     RegionEvaluator,
     decode_exact_bbox_masks,
     encode_1bit_mask,
@@ -32,7 +32,7 @@ from revisit_memory import (
     project_geographic_footprint_gb,
     translate_array,
 )
-from revisit_memory.models.classic_detectors import cva_change_map
+from revisitmem.models.classic_detectors import cva_change_map
 
 
 def build_synthetic_stream(
@@ -101,15 +101,15 @@ def build_synthetic_stream(
 
 def main() -> None:
     print("=" * 72)
-    print("Revisit Memory — End-to-End Self-Contained Demo (12 Monthly Revisits)")
+    print("RevisitMem — End-to-End Self-Contained Demo (12 Monthly Revisits)")
     print("=" * 72)
     frames = build_synthetic_stream()
     k_budget = 5
 
-    # 1. Compare Stateless Short-Term CD (J=3) vs Cold-Start Revisit Memory vs FFT-Aligned Warm-Start
-    rm_cold = RevisitMemoryPipeline(admission_threshold=0.6, max_lags=3, map_mode="exact")
-    rm_warm = RevisitMemoryPipeline(admission_threshold=0.6, max_lags=3, map_mode="exact")
-    rm_1bit = RevisitMemoryPipeline(admission_threshold=0.6, max_lags=3, map_mode="1bit", shape=(384, 384))
+    # 1. Compare Stateless Short-Term CD (J=3) vs Cold-Start RevisitMem vs FFT-Aligned Warm-Start
+    rm_cold = RevisitMemPipeline(admission_threshold=0.6, max_lags=3, map_mode="exact")
+    rm_warm = RevisitMemPipeline(admission_threshold=0.6, max_lags=3, map_mode="exact")
+    rm_1bit = RevisitMemPipeline(admission_threshold=0.6, max_lags=3, map_mode="1bit", shape=(384, 384))
 
     # Build a misaligned (+4, -3) px external t=1 geographic prior and align via Eq. 5
     _, _, _, gt0, cand0, q0 = frames[0]
@@ -153,9 +153,9 @@ def main() -> None:
     print("  " + "-" * 72)
     for label, ev in (
         ("Stateless CD (J=3, no M_t)", eval_stateless),
-        ("Revisit Memory (Cold-Start, exact)", eval_cold),
-        ("Revisit Memory (Cold-Start, 1-bit)", eval_1bit),
-        ("Revisit Memory (Warm + FFT Align)", eval_warm),
+        ("RevisitMem (Cold-Start, exact)", eval_cold),
+        ("RevisitMem (Cold-Start, 1-bit)", eval_1bit),
+        ("RevisitMem (Warm + FFT Align)", eval_warm),
     ):
         s = ev.summarize()
         m = s["metrics"]

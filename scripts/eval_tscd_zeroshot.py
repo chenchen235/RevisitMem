@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from revisit_memory.metrics import paired_bootstrap_ci
+from revisitmem.metrics import paired_bootstrap_ci
 
 
 def pixel_average_precision(scores: np.ndarray, labels: np.ndarray) -> float:

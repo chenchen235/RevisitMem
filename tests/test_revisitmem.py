@@ -1,15 +1,15 @@
-"""Unit tests verifying Revisit Memory algorithms, codecs, metrics, splits, and PyTorch models."""
+"""Unit tests verifying RevisitMem algorithms, codecs, metrics, splits, and PyTorch models."""
 from __future__ import annotations
 
 import unittest
 import numpy as np
 import torch
 
-from revisit_memory import (
+from revisitmem import (
     Binary1BitMap,
     CumulativeLongTermMap,
     RegionEvaluator,
-    RevisitMemoryPipeline,
+    RevisitMemPipeline,
     SingleChannelU16Map,
     apply_calibration,
     average_precision,
@@ -26,8 +26,8 @@ from revisit_memory import (
     project_geographic_footprint_gb,
     translate_array,
 )
-from revisit_memory.data import load_spacenet7_splits
-from revisit_memory.models import (
+from revisitmem.data import load_spacenet7_splits
+from revisitmem.models import (
     DETECTOR_NAMES,
     DOFAEncoder,
     FoundationDecoderBase,
@@ -40,7 +40,7 @@ from revisit_memory.models import (
 )
 
 
-class TestRevisitMemoryCore(unittest.TestCase):
+class TestRevisitMemCore(unittest.TestCase):
     def test_multi_lag_confirmation_eq2(self):
         # Lag-1=0.2, Lag-2=0.8, Lag-3=0.9 -> means: j=1:(0.2+0.8+0.9)/3=0.633, j=2:(0.8+0.9)/2=0.85, j=3:0.9 -> max=0.9
         r = np.array([[0.2, 0.8, 0.9], [0.7, -1.0, -1.0], [-1.0, -1.0, -1.0]])

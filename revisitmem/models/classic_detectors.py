@@ -1,7 +1,7 @@
 """Training-free per-pixel temporal change detectors (CVA, CCDC-style, BFAST-Monitor-style).
 
 All three operate directly on co-registered monthly RGB imagery and can be run
-standalone or placed behind Revisit Memory's external cumulative long-term map.
+standalone or placed behind RevisitMem's external cumulative long-term map.
 """
 from __future__ import annotations
 

@@ -5,7 +5,7 @@ Simulates writing the top-K (default K=10) reported outlines per month back into
 persistent building map over 12 consecutive revisits, comparing:
   - Current image alone
   - Short-term evidence only (stateless J=3 look-back)
-  - Revisit Memory (ours: cumulative long-term map + short-term evidence)
+  - RevisitMem (ours: cumulative long-term map + short-term evidence)
 
 Reports cumulative new-building coverage (%) at months 1, 3, 6, and 12 and total added area.
 
@@ -24,8 +24,8 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from revisit_memory import RevisitMemoryPipeline, lexicographic_rank
-from revisit_memory.models.classic_detectors import cva_change_map
+from revisitmem import RevisitMemPipeline, lexicographic_rank
+from revisitmem.models.classic_detectors import cva_change_map
 from scripts.demo_synthetic_revisit import build_synthetic_stream
 
 
@@ -38,7 +38,7 @@ def simulate_12month_map_update(budget: int = 10, months: int = 12, seed: int = 
     _, _, _, gt0, cand0, _ = frames[0]
 
     def eval_strategy(mode: str):
-        pipe = RevisitMemoryPipeline(admission_threshold=0.6, max_lags=3, map_mode="exact")
+        pipe = RevisitMemPipeline(admission_threshold=0.6, max_lags=3, map_mode="exact")
         drawn_map = cand0 > 0
         init_px = int(drawn_map.sum())
         init_gt = gt0 > 0
@@ -75,7 +75,7 @@ def simulate_12month_map_update(budget: int = 10, months: int = 12, seed: int = 
     for label, mode in (
         ("Current image alone", "current"),
         ("Short-term only (J=3)", "short"),
-        ("Revisit Memory (ours)", "ours"),
+        ("RevisitMem (ours)", "ours"),
     ):
         ck, ha = eval_strategy(mode)
         print(

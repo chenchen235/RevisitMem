@@ -1,4 +1,4 @@
-"""Core Revisit Memory framework (Equations 1--4 and Algorithm 1).
+"""Core RevisitMem framework (Equations 1--4 and Algorithm 1).
 
 Decouples per-place temporal state from fixed neural networks through two
 label-free external stores:
@@ -374,7 +374,7 @@ class ShortTermEvidence:
         )
 
 
-class RevisitMemoryPipeline:
+class RevisitMemPipeline:
     """End-to-end Read-Judge-Write online cycle for one geographic place (Algorithm 1).
 
     Supports:
@@ -521,3 +521,7 @@ class RevisitMemoryPipeline:
             "confirmation_score": p_conf,
             "ranking_score": joint,
         }
+
+
+# Backward-compatible alias
+RevisitMemoryPipeline = RevisitMemPipeline

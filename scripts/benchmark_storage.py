@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Benchmark Revisit Memory storage tiers and planetary-scale footprint projections.
+"""Benchmark RevisitMem storage tiers and planetary-scale footprint projections.
 
 Measures bit-exact tight-bbox zlib, single-channel uint16/1-bit occupancy masks,
 and FIFO short-term codecs (WebP lossless, JPEG-95, WebP-75, WebP-50) on a
@@ -19,8 +19,8 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from revisit_memory.memory import Binary1BitMap, CumulativeLongTermMap
-from revisit_memory.storage import (
+from revisitmem.memory import Binary1BitMap, CumulativeLongTermMap
+from revisitmem.storage import (
     StorageTierSummary,
     decode_exact_bbox_masks,
     encode_1bit_mask,
@@ -30,7 +30,7 @@ from revisit_memory.storage import (
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Benchmark Revisit Memory storage tiers on a 1024x1024 tile.")
+    ap = argparse.ArgumentParser(description="Benchmark RevisitMem storage tiers on a 1024x1024 tile.")
     ap.add_argument("--outlines", type=int, default=6171, help="Number of admitted building outlines (SpaceNet 7 mean: 6171).")
     ap.add_argument("--tile-km2", type=float, default=18.027, help="Tile ground area in km^2 (SpaceNet 7 mean: 18.027).")
     ap.add_argument("--seed", type=int, default=0)

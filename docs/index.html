@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Revisit Memory: External Spatial State for New-Building Detection in Satellite Time Series</title>
-  <meta name="description" content="Revisit Memory decouples per-place temporal state from fixed neural weights for continuous monthly satellite new-building detection — 45.2% P@1, 8/8 plug-in detectors improved, 5.3 ms latency, and 0.23 MB/tile (12.9 GB global urban footprint)." />
+  <title>RevisitMem: External Spatial Memory for Continuous Building Monitoring in Satellite Time Series</title>
+  <meta name="description" content="RevisitMem is a persistent, model-agnostic external long- and short-term spatial memory framework for continuous satellite building monitoring — 45.2% P@1, 8/8 unchanged detectors lifted, 92.5% zero-shot WorldView-2 precision, 5.3 ms latency, and 0.23 MB/tile (12.9 GB globally)." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
@@ -16,7 +16,7 @@
     <div class="container topbar-inner">
       <a class="brand" href="#top">
         <span class="brand-dot"></span>
-        <span>Revisit Memory</span>
+        <span>RevisitMem</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#why-task">Why This Task</a>
@@ -39,8 +39,8 @@
       </div>
 
       <h1 class="paper-title">
-        Revisit Memory: External Spatial State for<br class="desktop-br" />
-        New-Building Detection in Satellite Time Series
+        RevisitMem: External Spatial Memory for Continuous<br class="desktop-br" />
+        Building Monitoring in Satellite Time Series
       </h1>
 
       <!-- Replace placeholder author names/affiliations before publishing -->
@@ -56,7 +56,7 @@
           <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
           Paper (PDF)
         </a>
-        <a class="btn btn-dark" href="https://github.com/chenchen235/revisit-memory" target="_blank" rel="noopener">
+        <a class="btn btn-dark" href="https://github.com/chenchen235/RevisitMem" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
           Code &amp; Splits
         </a>
@@ -79,12 +79,12 @@
         </div>
         <div class="kpi-card">
           <div class="kpi-value">1.1%</div>
-          <div class="kpi-label">Repeat-Report Rate</div>
+          <div class="kpi-label">Repeat-Alert Rate</div>
           <div class="kpi-note">Down &gt;90% from 16.4%–39.3% stateless CD</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-value">8 / 8</div>
-          <div class="kpi-label">Plug-In Detectors Improved</div>
+          <div class="kpi-label">Plug-In Detectors Lifted</div>
           <div class="kpi-note">+8.5 P@5 mean gain on DINOv3, zero retraining</div>
         </div>
         <div class="kpi-card kpi-highlight">
@@ -96,11 +96,11 @@
 
       <!-- Teaser Card -->
       <figure class="figure-card teaser-card">
-        <img src="assets/teaser.png?v=5" alt="Revisit Memory Paradigm Comparison and Results" />
+        <img src="assets/teaser.png?v=6" alt="RevisitMem motivation and three progressive challenges" />
         <figcaption>
-          <strong>External per-place memory transforms continuous satellite monitoring.</strong>
-          (a) Existing monitoring paradigms on monthly PlanetScope imagery: single-date segmentation buries rare new roofs (0.4% base rate; P@1 10.6%), stateless change detection repeatedly flags standing roofs (16.4%–39.3% repeats), and weight TTA or dense feature caches either fail to retain individual structures (≤0.15 pts) or lock memory to one backbone.
-          (b) Revisit Memory maintains a cumulative long-term map <em>M<sub>t−1</sub></em> and three-month evidence window <em>E<sub>t−1</sub></em> outside fixed weights, raising top-1 (P@1) and top-5 (P@5) precision across ResNet-18 U-Net, DOFA, and DINOv3 on 33 SpaceNet 7 test regions.
+          <strong>External long- and short-term spatial memory transforms continuous satellite monitoring.</strong>
+          (a) On a 4 km SpaceNet 7 city tile (0.4% new-building rate), stateless scoring scatters alerts across standing roofs and repeats (0/10 hits), whereas RevisitMem isolates active construction (9/10 hits, 1.1% repeats) and reaches 45.2% P@1 and 35.5% P@5 on DINOv3 at 0.23 MB/tile and 5.3 ms/image overhead.
+          (b)–(d) Three progressive challenges: cross-revisit memory gap, label-free update instability, and legacy-map reuse with wide-area deployment.
         </figcaption>
       </figure>
     </div>
@@ -111,9 +111,9 @@
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Problem &amp; Paradigm Shift</span>
-        <h2>Why Budgeted Revisit Monitoring Needs External Spatial State</h2>
+        <h2>Why Continuous Building Monitoring Needs External Spatial Memory</h2>
         <p class="section-lead">
-          Monthly satellite constellations turn Earth observation from occasional snapshots into a continuous stream over the same geographic places. Existing formulations leave an operational gap:
+          Regular satellite image time series support incremental map updating and land-use inspection over the same geographic areas. Existing formulations leave an operational gap:
         </p>
       </div>
 
@@ -123,7 +123,7 @@
           <h3>Single-Date Segmentation</h3>
           <p class="card-q"><em>"Which pixels are buildings today?"</em></p>
           <p>
-            Re-draws all ~6,300 standing roofs every month, burying ~26 genuinely new buildings (<strong>0.4% base rate</strong>). Single-image ranking reaches only <strong>10.6% P@1</strong> and <strong>8.3% P@5</strong>.
+            Re-extracts all ~6,300 standing roofs on every pass, burying ~26 genuinely new buildings (<strong>0.4% base rate</strong>). Single-image ranking reaches only <strong>10.6% P@1</strong> and <strong>8.3% P@5</strong>.
           </p>
         </article>
 
@@ -132,16 +132,16 @@
           <h3>Stateless Change Detection</h3>
           <p class="card-q"><em>"What changed between two isolated dates?"</em></p>
           <p>
-            Forgets prior revisits. Under multi-month look-back windows, clouds, or multi-month construction, a new roof keeps re-triggering high-confidence alerts month after month—wasting <strong>16.4%–39.3%</strong> of analyst budgets on repeats.
+            Forgets prior revisits. Under multi-revisit windows or cloud interruptions, newly built roofs keep triggering repeat false alarms across subsequent passes—wasting <strong>16.4%–39.3%</strong> of finite human review slots on repeats.
           </p>
         </article>
 
         <article class="paradigm-card card-blue">
           <div class="card-tag tag-blue">Our Formulation &amp; Paradigm</div>
-          <h3>Revisit Memory (External State)</h3>
+          <h3>RevisitMem (External Spatial Memory)</h3>
           <p class="card-q"><em>"Which K buildings are truly new &amp; unreported?"</em></p>
           <p>
-            Maintains persistent per-place state outside fixed weights: a sparse cumulative map suppresses known roofs across occlusions (<strong>1.1% repeats</strong>), while a 3-month window confirms recent construction—lifting DINOv3 to <strong>45.2% P@1</strong> and doubling 12-month map coverage.
+            Maintains persistent long- and short-term memory outside fixed weights: a cumulative map suppresses known roofs across clouds (<strong>1.1% repeats</strong>), while a fixed-window buffer confirms recent construction—lifting DINOv3 to <strong>45.2% P@1</strong> and doubling 12-month map coverage.
           </p>
         </article>
       </div>
@@ -149,7 +149,7 @@
       <div class="abstract-box">
         <h3>Abstract</h3>
         <p>
-          Monthly high-resolution satellite constellations shift urban mapping from single-date segmentation and one-shot bi-temporal change detection to continuous revisit monitoring, where analysts verify a fixed budget of new buildings at each pass. Because existing change detectors operate statelessly over isolated pairs or short windows without recording prior detections, newly built structures keep re-triggering alerts across subsequent months and waste budgets on repeat reports. Test-time adaptation absorbs history into weights, failing to retain individual buildings, whereas caching dense features incurs heavy storage and locks memory to one backbone. We propose <strong>Revisit Memory</strong>, an external per-place spatial memory decoupled from fixed network weights. For each place, it maintains two label-free stores: a cumulative long-term map of observed outlines compressing to <strong>31.7 KB per tile</strong> (cold-started or optionally warm-started via cross-source alignment of pre-existing maps), and a constant three-month window of co-registered images. At each revisit, it reads both stores to suppress known structures and confirm recent construction, ranks candidates under the budget, and updates memory online using only outlines and scalar scores. On 33 SpaceNet 7 regions with DINOv3, Revisit Memory raises top-1 and top-5 precision from 10.6% and 8.3% to <strong>45.2%</strong> and <strong>35.5%</strong> (+10.7 points over ContUrbanCD), outperforming test-time adaptation by over <strong>70×</strong> and surpassing static external maps. As a plug-in layer, the long-term map improves all eight detectors across CNN and foundation-model backbones with <strong>5.3 ms/image</strong> latency and down to <strong>0.23 MB per 18.0 km² tile</strong> (<strong>12.9 GB</strong> for 10<sup>6</sup> km² global urban land), generalizing to WorldView-2 and 12-month continual map updates.
+          Expanding low-Earth-orbit constellations deliver regular image time series for continuous urban building monitoring, where map updating and inspection verify a finite shortlist per cycle. Single-date and change detectors repeat alerts across passes, static maps age, weight-based test-time adaptation (TTA) cannot store per-building history, and feature caches impose heavy storage and encoder lock-in. We formalize this task, build a six-paradigm geographically disjoint benchmark, and introduce <strong>RevisitMem</strong>, the first persistent, model-agnostic external spatial memory framework decoupled from fixed weights. Building such memory faces three challenges: the cross-revisit memory gap, label-free update instability, and legacy-map reuse with wide-area deployment. To bridge the cross-revisit memory gap, we build external long- and short-term memory pairing a persistent map with a fixed-window image buffer behind an outline-and-score interface. To resolve label-free update instability, we introduce three-state buffered confirmation (keeping unreviewed new roofs visible) and a forgetting building grid that clears demolished roofs while ignoring clouds. To enable legacy-map reuse and wide-area deployment, we align existing maps via label-free <strong>0.18 s</strong> Fourier registration and compress footprints into a residual-tolerant 1-bit binary map. On 33 SpaceNet 7 regions, RevisitMem lifts all eight unchanged detectors (<strong>+8.5</strong> mean top-5 on DINOv3), cuts repeats over <strong>90%</strong> to <strong>1.1%</strong>, and reaches <strong>45.2%</strong> top-1 and <strong>35.5%</strong> top-5 precision. It surpasses ContUrbanCD (<strong>+10.7</strong>), SNUNet (<strong>+6.9</strong>), weight TTA (<strong>&gt;70×</strong>), and stateful baselines, transfers zero-shot to 0.5 m WorldView-2 (<strong>92.5%</strong> top-1% precision), and uses <strong>5.3 ms/image</strong> and <strong>0.23 MB/tile</strong> (<strong>12.9 GB</strong> globally).
         </p>
       </div>
     </div>
@@ -160,44 +160,44 @@
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Architecture</span>
-        <h2>Five-Step Online Read–Judge–Write Cycle</h2>
+        <h2>Three-Step Online Read–Judge–Write Cycle</h2>
         <p class="section-lead">
-          By communicating exclusively through calibrated candidate outlines and scalar scores, Revisit Memory remains completely backbone-agnostic and requires zero test-time weight updates.
+          By communicating exclusively through calibrated candidate outlines and scalar scores, RevisitMem remains completely backbone-agnostic and requires zero test-time weight updates.
         </p>
       </div>
 
       <figure class="figure-card">
-        <img src="assets/framework.png?v=5" alt="Revisit Memory five-step online architecture" />
+        <img src="assets/framework.png?v=6" alt="RevisitMem external long- and short-term spatial memory architecture" />
         <figcaption>
-          <strong>Revisit Memory overview during revisit <em>t</em>.</strong>
-          A replaceable building extractor produces candidates <em>C<sub>t</sub></em> and calibrated roof quality <em>q(c)</em>. Reading cumulative map <em>M<sub>t−1</sub></em> yields novelty <em>n<sub>t</sub>(c)</em> (Eq. 1); a replaceable change scorer compares <em>x<sub>t</sub></em> with recent images <em>E<sub>t−1</sub></em> for multi-lag confirmation <em>p(c)</em> (Eq. 2). Lexicographic ranking emits top-<em>K</em> reports <em>R<sub>t</sub></em> (Eq. 3), and newly admitted outlines plus <em>x<sub>t</sub></em> update memory online (Eq. 4).
+          <strong>RevisitMem overview during revisit <em>t</em>.</strong>
+          Replaceable fixed-weight neural backbones (building extractor, change scorer) interface with three external memory stages: external long- and short-term spatial memory (persistent map <em>M<sub>t−1</sub>/L<sub>t−1</sub></em>, fixed-window buffer <em>E<sub>t−1</sub></em>, multi-revisit pooling, known-roof filter, and new-first ranking), legacy-map registration with 1-bit (+1 px dilated) encoding, and evidence-guided online memory updating via three-state buffered confirmation or a forgetting building-presence grid.
         </figcaption>
       </figure>
 
       <div class="steps-grid">
         <div class="step-card">
-          <div class="step-num">Eq. (1)</div>
-          <h4>Cumulative Map Matching</h4>
-          <div class="eq-box">n<sub>t</sub>(c) = 1[ q(c) ≥ τ ∧ unexplained by M<sub>t−1</sub> ]</div>
-          <p>Eligible candidates visit in descending pixel area with 1-to-1 IoU ≥ 0.25 matching, retaining buildings even across single-month clouds or shadows.</p>
+          <div class="step-num">Eq. (1)–(3)</div>
+          <h4>Long- &amp; Short-Term Memory</h4>
+          <div class="eq-box">Rank by ( n<sub>t</sub>(c), q(c)·p(c) )</div>
+          <p>Persistent map <em>M<sub>t−1</sub></em> retains standing roofs across clouds (1-to-1 IoU ≥ 0.25), while fixed-window buffer <em>E<sub>t−1</sub></em> pools multi-revisit change scores before new-first ranking.</p>
         </div>
         <div class="step-card">
-          <div class="step-num">Eq. (2)</div>
-          <h4>Multi-Lag Confirmation</h4>
-          <div class="eq-box">p(c) = max<sub>1≤j≤J</sub> mean<sub>l=j..J</sub> r<sub>l</sub>(c)</div>
-          <p>Pools agreeing look-backs within the constant 3-month window <em>E<sub>t−1</sub></em> to suppress single-frame haze while catching recent construction.</p>
+          <div class="step-num">Eq. (4)–(5)</div>
+          <h4>Three-State Buffered Confirmation</h4>
+          <div class="eq-box">Unoccupied ⇄ T<sub>t</sub> → M<sub>t</sub> &nbsp;(1, 2, 3)</div>
+          <p>Locks reported alerts immediately to block repeats while buffering unreported high-change roofs for three revisits so emerging buildings stay visible.</p>
         </div>
         <div class="step-card">
-          <div class="step-num">Eq. (3)–(4)</div>
-          <h4>Lexicographic Rank &amp; Online Write</h4>
-          <div class="eq-box">Rank by ( n<sub>t</sub>(c), q(c)·p(c) ) &nbsp;→&nbsp; M<sub>t</sub> = M<sub>t−1</sub> ∪ {n<sub>t</sub>=1}</div>
-          <p>New outlines strictly precede known structures; writing back all credible new outlines keeps <em>M<sub>t</sub></em> independent of budget <em>K</em>.</p>
+          <div class="step-num">Eq. (6)–(7)</div>
+          <h4>Forgetting Building Grid</h4>
+          <div class="eq-box">L<sub>t</sub> = clip( L<sub>t−1</sub> + Δ<sup>+</sup> − λ<sub>abs</sub>·1<sub>clr</sub> )</div>
+          <p>Constant-size <em>O</em>(1) raster that clears demolished roofs after sustained cloud-free absence while holding values strictly unchanged beneath clouds.</p>
         </div>
         <div class="step-card">
-          <div class="step-num">Eq. (5)</div>
-          <h4>Optional FFT Prior Alignment</h4>
+          <div class="step-num">Eq. (8)</div>
+          <h4>Legacy-Map FFT &amp; 1-Bit Map</h4>
           <div class="eq-box">Δ̂<sub>geo</sub> = argmax<sub>‖δ‖≤R</sub> F<sup>−1</sup>( F(S̃<sub>1</sub>) ⊙ F*(B̃<sub>geo</sub>) )</div>
-          <p>One-time 0.18 s label-free FFT alignment snaps shifted external maps (e.g., OSM) onto <em>x<sub>1</sub></em> roofs with 0.03 px residual error before online updates.</p>
+          <p>One-time 0.18 s label-free Fourier registration snaps shifted external maps onto <em>x<sub>1</sub></em> roofs (0.03 px error), paired with +1 px dilated 1-bit encoding.</p>
         </div>
       </div>
     </div>
@@ -208,9 +208,9 @@
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Interactive Comparison</span>
-        <h2>Label-Free FFT Cross-Source Prior Alignment (Eq.&nbsp;5)</h2>
+        <h2>Label-Free FFT Legacy-Map Registration (Eq.&nbsp;8)</h2>
         <p class="section-lead">
-          Drag the slider to compare misaligned external footprints (<strong>red</strong>) against our 0.18 s label-free FFT-aligned prior (<strong>blue</strong>) on real 4 m PlanetScope imagery.
+          Drag the slider to compare misaligned existing external footprints (<strong>red</strong>) against our 0.18 s label-free FFT-aligned prior (<strong>blue</strong>) on real 4 m PlanetScope imagery.
         </p>
       </div>
 
@@ -257,14 +257,14 @@
         <span class="eyebrow">Benchmark Evidence</span>
         <h2>Quantitative Evaluation Across Sensors, Detectors &amp; Backbones</h2>
         <p class="section-lead">
-          All SpaceNet 7 methods train on the exact same 14 geographic regions and rank identical candidate outlines under matched report budgets (3-seed means over 33 main test regions).
+          All SpaceNet 7 methods train on the exact same 14 geographic regions and rank identical candidate outlines under matched review quotas (3-seed means over 33 main test regions).
         </p>
       </div>
 
       <div class="result-tabs" role="tablist">
         <button class="res-tab active" data-panel="panel-main">Main SpaceNet 7</button>
         <button class="res-tab" data-panel="panel-plugin">8 Plug-In Detectors</button>
-        <button class="res-tab" data-panel="panel-prior">Static Maps &amp; FFT Warm-Start</button>
+        <button class="res-tab" data-panel="panel-prior">Legacy Maps &amp; FFT</button>
         <button class="res-tab" data-panel="panel-transfer">WorldView-2 &amp; 12-Mo Maps</button>
       </div>
 
@@ -287,18 +287,18 @@
               </tr>
             </thead>
             <tbody>
-              <tr><td>Current image alone</td><td>9.8</td><td>8.2</td><td>7.7</td><td>4.7</td><td>10.6</td><td>8.3</td><td>7.7</td><td>4.8</td><td>20.3</td></tr>
-              <tr><td>Other-place evidence (1 km shift)</td><td>5.1</td><td>4.5</td><td>4.5</td><td>2.3</td><td>4.2</td><td>3.9</td><td>3.9</td><td>2.0</td><td>13.0</td></tr>
+              <tr><td>Current-image baseline</td><td>9.8</td><td>8.2</td><td>7.7</td><td>4.7</td><td>10.6</td><td>8.3</td><td>7.7</td><td>4.8</td><td>20.3</td></tr>
+              <tr><td>Other-place history (1 km shift)</td><td>5.1</td><td>4.5</td><td>4.5</td><td>2.3</td><td>4.2</td><td>3.9</td><td>3.9</td><td>2.0</td><td>13.0</td></tr>
               <tr><td>ContUrbanCD (TGRS 2025)</td><td>34.5</td><td>24.5</td><td>19.6</td><td>11.7</td><td>34.3</td><td>24.8</td><td>19.8</td><td>11.8</td><td>36.2</td></tr>
               <tr><td>Long-term map only</td><td>28.5</td><td>22.6</td><td>19.2</td><td>11.0</td><td>27.9</td><td>24.5</td><td>21.3</td><td>12.0</td><td>33.4</td></tr>
               <tr><td>Short-term evidence only (J=3)</td><td class="sec">37.1</td><td class="sec">26.6</td><td class="sec">21.7</td><td class="sec">13.6</td><td class="sec">35.9</td><td class="sec">27.1</td><td class="sec">21.9</td><td class="sec">13.9</td><td class="sec">39.0</td></tr>
               <tr class="row-ours">
-                <td><strong>Revisit Memory (ours, cold-start)</strong></td>
+                <td><strong>RevisitMem (ours, from scratch)</strong></td>
                 <td class="best">41.5</td><td class="best">31.6</td><td class="best">25.3</td><td class="best">14.9</td>
                 <td class="best">45.2</td><td class="best">35.5</td><td class="best">28.8</td><td class="best">17.3</td><td class="best">41.4</td>
               </tr>
               <tr class="row-meta">
-                <td><em>Gain over current alone [95% CI]</em></td>
+                <td><em>Gain over current-image [95% CI]</em></td>
                 <td>+31.7</td><td>+23.4</td><td>+17.6</td><td>+10.2</td>
                 <td>+34.6</td><td>+27.1 [22.7, 32.1]</td><td>+21.1</td><td>+12.5</td><td>+21.1</td>
               </tr>
@@ -306,7 +306,7 @@
           </table>
         </div>
         <p class="panel-note">
-          Shifting short-term evidence by 1 km collapses DINOv3 P@5 from 27.1% to 3.9%, confirming causal reliance on same-place history. Test-time adaptation (TENT / feature alignment) shifts R@10 by at most +0.15 pts vs. +10.97 pts for Revisit Memory (&gt;70× larger).
+          Shifting short-term history by 1 km collapses DINOv3 P@5 from 27.1% to 3.9%, confirming causal reliance on same-place history. Weight-based TTA (TENT / feature alignment) shifts R@10 by at most +0.15 pts vs. +10.97 pts for RevisitMem (&gt;70× larger).
         </p>
       </div>
 
@@ -337,7 +337,7 @@
               <tr><td>Bi-temporal</td><td>ScratchFormer</td><td>35.5</td><td>27.0</td><td>43.6</td><td>33.9</td><td>16.4</td><td>+6.8</td><td>+2.4</td></tr>
               <tr><td>Multi-temporal</td><td>ContUrbanCD</td><td>34.3</td><td>24.8</td><td>42.9</td><td>32.8</td><td>16.2</td><td>+8.1</td><td>+4.4</td></tr>
               <tr class="row-summary">
-                <td colspan="2"><em>Mean gain across all 8 existing detectors (8/8 improved)</em></td>
+                <td colspan="2"><em>Mean gain across all 8 unchanged detectors (8/8 lifted)</em></td>
                 <td colspan="2"><em>Weights unchanged</em></td>
                 <td>+9.4</td><td>+8.5</td><td>+3.6</td><td>+8.5</td><td>+3.6</td>
               </tr>
@@ -345,11 +345,11 @@
           </table>
         </div>
         <p class="panel-note">
-          Standalone detectors barely benefit from upgrading ResNet-18 → DINOv3 (ContUrbanCD: 24.5% → 24.8% P@5), whereas attaching our external long-term map unlocks DINOv3 across every detector (ContUrbanCD +8.1 pts to 32.8%; FC-Siam-diff to 36.0%; SNUNet to 45.9% P@1).
+          Standalone detectors barely move when upgrading ResNet-18 → DINOv3 (ContUrbanCD: 24.5% → 24.8% P@5), whereas attaching our external long-term map translates sharper DINOv3 delineation into immediate gains across every detector (ContUrbanCD +8.1 pts to 32.8%; FC-Siam-diff to 36.0%; SNUNet to 45.9% P@1).
         </p>
       </div>
 
-      <!-- Panel 3: Static Maps & FFT Warm-Start -->
+      <!-- Panel 3: Legacy Maps & FFT Registration -->
       <div class="res-panel" id="panel-prior">
         <div class="table-wrap">
           <table class="pub-table">
@@ -367,18 +367,18 @@
               </tr>
             </thead>
             <tbody>
-              <tr><td>Real 2017 OSM (static, no online write) + short-term</td><td>37.3</td><td>27.3</td><td>15.3</td><td>36.6</td><td>28.3</td><td>14.5</td><td>24.6</td><td>21.2</td></tr>
-              <tr><td>100% baseline map (static, no online write) + short-term</td><td>40.5</td><td>29.8</td><td>6.0</td><td>41.7</td><td>31.7</td><td>16.2</td><td>21.8</td><td class="sec">7.5</td></tr>
-              <tr class="row-summary"><td><strong>Revisit Memory (cold-start, M<sub>0</sub> = ∅, label-free)</strong></td><td>41.5</td><td>31.6</td><td>14.5</td><td>45.2</td><td>35.5</td><td>17.3</td><td>1.1</td><td>22.3</td></tr>
-              <tr><td>+ Real 2017 OSM prior (FFT aligned) + online write</td><td>41.7</td><td>31.7</td><td>14.2</td><td>45.4</td><td>35.5</td><td>17.2</td><td>1.1</td><td>21.9</td></tr>
-              <tr><td>+ 100% baseline prior (0 px shift) + online write</td><td class="best">43.3</td><td class="best">32.9</td><td class="best">5.4</td><td class="sec">47.8</td><td class="best">37.6</td><td class="best">18.2</td><td>1.0</td><td class="best">7.4</td></tr>
+              <tr><td>Real 2017 OSM (static, no online updates) + short-term</td><td>37.3</td><td>27.3</td><td>15.3</td><td>36.6</td><td>28.3</td><td>14.5</td><td>24.6</td><td>21.2</td></tr>
+              <tr><td>100% t=1 reference map (static, no online updates) + short-term</td><td>40.5</td><td>29.8</td><td>6.0</td><td>41.7</td><td>31.7</td><td>16.2</td><td>21.8</td><td class="sec">7.5</td></tr>
+              <tr class="row-summary"><td><strong>RevisitMem (no prior, M<sub>0</sub> = ∅, zero labels)</strong></td><td>41.5</td><td>31.6</td><td>14.5</td><td>45.2</td><td>35.5</td><td>17.3</td><td>1.1</td><td>22.3</td></tr>
+              <tr><td>+ Real 2017 OSM prior (FFT aligned) + online updates</td><td>41.7</td><td>31.7</td><td>14.2</td><td>45.4</td><td>35.5</td><td>17.2</td><td>1.1</td><td>21.9</td></tr>
+              <tr><td>+ 100% t=1 prior (0 px shift) + online updates</td><td class="best">43.3</td><td class="best">32.9</td><td class="best">5.4</td><td class="sec">47.8</td><td class="best">37.6</td><td class="best">18.2</td><td>1.0</td><td class="best">7.4</td></tr>
               <tr><td>+ 100% prior shifted 16 m / 4 px (unaligned)</td><td>41.7</td><td>31.5</td><td>14.0</td><td>45.7</td><td>35.1</td><td>17.0</td><td>1.1</td><td>22.2</td></tr>
               <tr class="row-ours"><td><strong>+ 100% prior shifted 16 m / 4 px (FFT aligned, 0.18 s)</strong></td><td class="best">43.3</td><td class="best">32.9</td><td class="sec">5.5</td><td class="best">47.9</td><td class="best">37.6</td><td class="sec">18.1</td><td>1.0</td><td class="sec">7.5</td></tr>
             </tbody>
           </table>
         </div>
         <p class="panel-note">
-          Static external maps fail to suppress repeat reports of newly constructed buildings (16.6%–24.6% repeats) and trail pure cold-start Revisit Memory. Warm-starting <em>M<sub>0</sub></em> with FFT-aligned footprints cuts old-building errors by two-thirds and lifts DINOv3 to 47.9% P@1 / 37.6% P@5.
+          Static external maps fail to suppress repeat alerts of newly constructed buildings (16.6%–24.6% repeats) and trail scratch-initialized RevisitMem. Initializing <em>M<sub>0</sub></em> with FFT-aligned legacy footprints cuts old-building errors by two-thirds and lifts DINOv3 to 47.9% P@1 / 37.6% P@5.
         </p>
       </div>
 
@@ -390,38 +390,40 @@
             <table class="pub-table">
               <thead>
                 <tr>
-                  <th>Extractor (SN7-only)</th>
-                  <th>Other-Place Top-1%</th>
-                  <th>Same-Place Top-1%</th>
-                  <th>Gain</th>
-                  <th>Same-Place AP</th>
+                  <th>Method (SN7 seed-0 weights, zero-shot)</th>
+                  <th>Top-1%</th>
+                  <th>AP</th>
+                  <th>ΔTop-1% (Same−Oth.)</th>
                 </tr>
               </thead>
               <tbody>
-                <tr><td>ResNet-18 U-Net (3 seeds)</td><td>30.8%</td><td class="best">78.6%</td><td class="best">+47.8</td><td class="best">0.58</td></tr>
-                <tr><td>DOFA ViT-B/16</td><td>17.7%</td><td class="sec">64.8%</td><td class="sec">+47.1</td><td class="sec">0.38</td></tr>
-                <tr><td>DINOv3 ViT-L/16 (3 seeds)</td><td>43.1%</td><td>59.5%</td><td>+16.3</td><td>0.31</td></tr>
+                <tr><td>ContUrbanCD (4 m, zero-shot)</td><td>80.5%</td><td>0.383</td><td>—</td></tr>
+                <tr><td>SNUNet (4 m, zero-shot)</td><td>80.3%</td><td>0.534</td><td>—</td></tr>
+                <tr><td>DOFA ViT-B/16 (4 m, 32 px, 4-date history)</td><td>64.8%</td><td>0.383</td><td>+47.1 [33.2, 59.3]</td></tr>
+                <tr><td>ResNet-18 U-Net (4 m, 96 px, 4-date history)</td><td class="sec">80.8%</td><td class="sec">0.539</td><td>+36.8 [22.4, 50.0]</td></tr>
+                <tr class="row-ours"><td><strong>DINOv3 ViT-L/16 (0.5 m, 256 px, 4-date history)</strong></td><td class="best">92.5%</td><td class="best">0.682</td><td class="best">+27.2 [12.6, 44.3]</td></tr>
               </tbody>
             </table>
           </div>
 
           <div class="table-wrap">
-            <h4 class="mini-title">12-Month Continual Map Coverage (10 Reports/Month)</h4>
+            <h4 class="mini-title">12-Month Automated Map Updating (10 Reports/Month)</h4>
             <table class="pub-table">
               <thead>
                 <tr>
-                  <th>Update Strategy</th>
-                  <th>3 mo</th>
-                  <th>6 mo</th>
-                  <th>12 mo Coverage</th>
-                  <th>Added Area</th>
+                  <th>Map Update Policy</th>
+                  <th>M1</th>
+                  <th>M3</th>
+                  <th>M6</th>
+                  <th>M12 Cov.</th>
+                  <th>Added / Wrg.</th>
                 </tr>
               </thead>
               <tbody>
-                <tr><td>Current image alone</td><td>6.8%</td><td>10.5%</td><td>13.2%</td><td>2.8 ha</td></tr>
-                <tr><td>ContUrbanCD</td><td>10.3%</td><td>16.4%</td><td class="sec">20.5%</td><td>4.4 ha</td></tr>
-                <tr class="row-ours"><td><strong>Revisit Memory (ours)</strong></td><td class="best">14.2%</td><td class="best">21.3%</td><td class="best">26.9%</td><td>5.1 ha</td></tr>
-                <tr><td><em>Unconstrained redraw (ref.)</em></td><td><em>47.1%</em></td><td><em>45.2%</em></td><td><em>45.1%</em></td><td><em>33.5 ha</em></td></tr>
+                <tr><td>Current-image baseline</td><td>14.3%</td><td>13.2%</td><td>13.2%</td><td>13.2%</td><td>2.3 / 0.9 ha</td></tr>
+                <tr><td>ContUrbanCD</td><td>20.4%</td><td>19.6%</td><td>20.5%</td><td class="sec">20.5%</td><td>3.9 / 1.7 ha</td></tr>
+                <tr class="row-ours"><td><strong>RevisitMem (ours)</strong></td><td class="best">24.2%</td><td class="best">24.4%</td><td class="best">25.9%</td><td class="best">26.9%</td><td>5.1 / 2.4 ha</td></tr>
+                <tr><td><em>Monthly full-scene redraw (ref.)</em></td><td><em>42.4%</em></td><td><em>42.2%</em></td><td><em>43.6%</em></td><td><em>45.1%</em></td><td><em>33.5 / 15.2 ha</em></td></tr>
               </tbody>
             </table>
           </div>
@@ -430,14 +432,14 @@
     </div>
   </section>
 
-  <!-- Interactive Planetary-Scale Storage Explorer -->
+  <!-- Interactive Wide-Area Storage Explorer -->
   <section id="storage-calc" class="section section-alt">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow">Planetary Scalability</span>
+        <span class="eyebrow">Wide-Area Scalability</span>
         <h2>Interactive Geographic Storage Explorer</h2>
         <p class="section-lead">
-          Unlike dense neural feature caches (56.6–188.7 MB/tile) or per-place weight copies (106.4 MB/tile), symbolic outlines + a 3-month RGB FIFO window compress down to <strong>0.23 MB per 18.0 km² tile</strong> (<strong>12.9 GB</strong> globally).
+          Unlike dense neural feature caches (56.6–188.7 MB/tile) or per-place weight copies (106.4 MB/tile), a 1-bit binary map plus a fixed-window 3-revisit image buffer compress down to <strong>0.23 MB per 18.0 km² tile</strong> (<strong>12.9 GB</strong> globally).
         </p>
       </div>
 
@@ -484,11 +486,11 @@
       </div>
 
       <figure class="figure-card">
-        <img src="assets/storage.png?v=5" alt="Per-place storage scalability and precision-storage trade-off" />
+        <img src="assets/storage.png?v=6" alt="Per-place storage scalability and precision-storage trade-off" />
         <figcaption>
           <strong>Storage scalability across all 33 SpaceNet 7 test regions (594.9 km², 23.7 months).</strong>
           (a) Log-scale per-tile footprint and global 10<sup>6</sup> km² urban projection.
-          (b) P@5 remains well above stateless ContUrbanCD (24.5%) and current image alone (8.2%) all the way down to 0.23 MB/tile.
+          (b) P@5 remains well above matched seed-0 ContUrbanCD (24.6%) and current-image baseline (7.7%) down to 0.23 MB/tile.
         </figcaption>
       </figure>
     </div>
@@ -503,15 +505,15 @@
       </div>
 
       <figure class="figure-card">
-        <img src="assets/qualitative_sn7.png?v=5" alt="Four-method qualitative comparison on SpaceNet 7" />
+        <img src="assets/qualitative_sn7.png?v=6" alt="Four-method qualitative comparison on SpaceNet 7" />
         <figcaption>
           <strong>Four consecutive monthly PlanetScope acquisitions (SpaceNet 7 region L15-1289E-1169N).</strong>
-          Current image alone (0/10), ContUrbanCD (6/10, 2 repeats), and FC-Siam-diff (8/10, rank-1 repeat) waste slots on previously flagged structures, while Revisit Memory achieves 9/10 correct with zero repeats (57/240 across all scored months).
+          Current-image baseline (0/10), ContUrbanCD (6/10, 2 repeats), and FC-Siam-diff (8/10, rank-1 repeat) waste review slots on previously flagged structures, while RevisitMem achieves 9/10 correct with zero repeats (57/240 across all scored months).
         </figcaption>
       </figure>
 
       <figure class="figure-card">
-        <img src="assets/qualitative_tscd.png?v=5" alt="Zero-shot WorldView-2 TSCD transfer" />
+        <img src="assets/qualitative_tscd.png?v=6" alt="Zero-shot WorldView-2 TSCD transfer" />
         <figcaption>
           <strong>Zero-shot cross-sensor transfer from 4 m PlanetScope to 0.5 m WorldView-2 (Chengdu TSCD).</strong>
           Without retraining or tuning, reading same-place history accurately localizes newly constructed building complexes matching ground truth, whereas reading other-place history yields spurious clutter.
@@ -519,21 +521,21 @@
       </figure>
 
       <figure class="figure-card">
-        <img src="assets/ablation.png?v=5" alt="Ablation, look-back synergy, threshold sensitivity and per-region scatter" />
+        <img src="assets/ablation.png?v=6" alt="Ablation, look-back synergy, threshold sensitivity and per-region scatter" />
         <figcaption>
           <strong>Mechanism ablations and look-back synergy.</strong>
-          (a) Error composition across ablations and aligned warm-start.
+          (a) Error composition across ablations and FFT-aligned legacy-map warm-start.
           (b) Without the long-term map (dashed), increasing look-back <em>J</em> triples repeats and plateaus P@5; with the long-term map (solid), P@5 increases monotonically (+2.1 pts).
           (c) Broad optimal plateau across <em>τ</em> ∈ [0.45, 0.70].
-          (d) Revisit Memory beats current-only in 33/33 regions and ContUrbanCD in 30/33 regions.
+          (d) RevisitMem beats current-image in 33/33 regions and ContUrbanCD in 30/33 regions.
         </figcaption>
       </figure>
 
       <figure class="figure-card">
-        <img src="assets/curves.png?v=5" alt="Operating curves across report budgets K=1 to 100" />
+        <img src="assets/curves.png?v=6" alt="Operating curves across review quotas K=1 to 100" />
         <figcaption>
-          <strong>Operating curves across report budgets <em>K</em> = 1 to 100.</strong>
-          Revisit Memory leads precision across all operational budgets (<em>K</em> ≤ 20, shaded) and extends three-month detection rate to 41.4% R@100 with DINOv3.
+          <strong>Operating curves across review quotas <em>K</em> = 1 to 100.</strong>
+          RevisitMem leads precision across all practical human-review quotas (<em>K</em> ≤ 20, shaded) and extends three-month detection rate to 41.4% R@100 with DINOv3.
         </figcaption>
       </figure>
     </div>
@@ -548,8 +550,8 @@
       </div>
       <div class="bibtex-box">
         <button class="copy-btn" id="copy-bib" type="button">Copy BibTeX</button>
-        <pre id="bib-content"><code>@article{revisitmemory2026,
-  title   = {Revisit Memory: External Spatial State for New-Building Detection in Satellite Time Series},
+        <pre id="bib-content"><code>@article{revisitmem2026,
+  title   = {RevisitMem: External Spatial Memory for Continuous Building Monitoring in Satellite Time Series},
   author  = {Author Names},
   journal = {Preprint},
   year    = {2026}
@@ -560,7 +562,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <p>Revisit Memory · Open-source code and 59-region SpaceNet 7 splits released under the MIT License.</p>
+      <p>RevisitMem · Open-source code and 59-region SpaceNet 7 splits released under the MIT License.</p>
       <p><a href="#top">Back to top ↑</a></p>
     </div>
   </footer>

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Evaluate cross-source geographic prior alignment (Eq. 5) and warm-start M_0.
 
-Compares four policies from Section V-E & Table X using `RevisitMemoryPipeline`
+Compares four policies from Section V-E & Table X using `RevisitMemPipeline`
 and `RegionEvaluator`:
-  1. cold_start       : Label-free Revisit Memory (M_0 = empty, online updates)
+  1. cold_start       : Label-free RevisitMem (M_0 = empty, online updates)
   2. static_prior     : Frozen external prior (no online updates) + short-term score
   3. warm_unaligned   : Warm-start M_0 with shifted external prior (no FFT alignment)
   4. warm_fft_aligned : Warm-start M_0 after label-free Eq. (5) FFT alignment (R=8 px)
@@ -27,13 +27,13 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from revisit_memory import (
-    RevisitMemoryPipeline,
+from revisitmem import (
+    RevisitMemPipeline,
     RegionEvaluator,
     estimate_fft_shift,
     translate_array,
 )
-from revisit_memory.models.classic_detectors import cva_change_map
+from revisitmem.models.classic_detectors import cva_change_map
 from scripts.demo_synthetic_revisit import build_synthetic_stream
 
 
@@ -62,7 +62,7 @@ def run_synthetic_geoprior_benchmark(shift_px: int = 4, radius: int = 8, seed: i
     print(f"{'Policy':28s} | {'P@1':>6s} | {'P@5':>6s} | {'R@10':>6s} | {'Repeat@10':>9s} | {'Old@10':>7s}")
     print("-" * 78)
     for label, prior, do_fft, write_back in configs:
-        pipe = RevisitMemoryPipeline(admission_threshold=0.6, max_lags=3, map_mode="exact")
+        pipe = RevisitMemPipeline(admission_threshold=0.6, max_lags=3, map_mode="exact")
         if prior is not None:
             pipe.warm_start_with_prior(prior, roof_map_t1, align_fft=do_fft, search_radius=radius)
         ev = RegionEvaluator(budgets=(1, 5, 10))

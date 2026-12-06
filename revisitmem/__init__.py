@@ -1,10 +1,11 @@
-"""Revisit Memory: External Spatial State for New-Building Detection in Satellite Time Series."""
+"""RevisitMem: External Spatial Memory for Continuous Building Monitoring in Satellite Time Series."""
 
 from .calibration import fit_isotonic_curve, apply_calibration
 from .geo_align import estimate_fft_shift, align_prior_to_roof_map, translate_array
 from .memory import (
     Binary1BitMap,
     CumulativeLongTermMap,
+    RevisitMemPipeline,
     RevisitMemoryPipeline,
     ShortTermEvidence,
     SingleChannelU16Map,
@@ -35,6 +36,7 @@ __all__ = [
     "SingleChannelU16Map",
     "Binary1BitMap",
     "ShortTermEvidence",
+    "RevisitMemPipeline",
     "RevisitMemoryPipeline",
     "multi_lag_confirmation",
     "lexicographic_rank",

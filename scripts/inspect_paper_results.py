@@ -24,7 +24,7 @@ def main() -> None:
         ("conturban", "ContUrbanCD"),
         ("catalogue", "Long-term map only"),
         ("short", "Short-term only (J=3)"),
-        ("full", "Revisit Memory (ours)"),
+        ("full", "RevisitMem (ours)"),
     ):
         r = t33["small"]["methods"][key]
         d = t33["dinov3"]["methods"][key]
@@ -38,7 +38,7 @@ def main() -> None:
     print("\n=== Table X: Static External Maps vs. FFT Warm-Start (DINOv3, 33 regions, %) ===")
     for key, label in (
         ("static_100_st", "100% static baseline map + ST"),
-        ("cold_start", "Revisit Memory (cold-start)"),
+        ("cold_start", "RevisitMem (cold-start)"),
         ("warm_100_s0", "+ 100% baseline prior (0 px)"),
         ("warm_100_s4_unaligned", "+ 100% prior shifted 16 m (raw)"),
         ("warm_100_s4_aligned", "+ 100% prior shifted 16 m (FFT)"),
