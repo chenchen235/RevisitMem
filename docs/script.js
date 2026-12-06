@@ -95,7 +95,7 @@
     compact:    { mb: 1.462,   acc: "40.8% P@1 · 32.7% P@5" },
     lossless:   { mb: 3.638,   acc: "40.8% P@1 · 32.8% P@5" },
     maponly:    { mb: 0.0317,  acc: "42.9% P@1 · 32.9% P@5 (w/ WebP-LL)" },
-    dinov3feat: { mb: 56.623,  acc: "Backbone-locked latent cache" },
+    dinov3feat: { mb: 100.663, acc: "Backbone-locked 1× full-tile latent cache" },
     weights:    { mb: 106.400, acc: "Per-place model copy" },
     r18feat:    { mb: 188.744, acc: "Backbone-locked latent cache" },
   };

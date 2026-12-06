@@ -29,8 +29,8 @@
 | **Plug-In Generality** | Attaching the cumulative long-term map lifts **8 / 8** unchanged detectors on both ResNet-18 (+5.5 P@5) and DINOv3 (**+8.5 P@5** mean gain) without retraining |
 | **Evidence-Guided Online Updating** | **Three-state buffered confirmation (1,2,3)** protects unreviewed new roofs from premature background marking (up to **47.8% P@1 / 36.9% P@5** on ContUrbanCD); **forgetting building grid** clears **85.1%–85.5%** of real demolitions with **0.0%** cloud forgetting |
 | **Legacy-Map Reuse (0.18 s FFT)** | Cold-start already beats static 2017 OSM (+7.1 P@5) and static 100% maps (+3.8 P@5); label-free **0.18 s Fourier registration** snaps 16 m shifted maps to **0.03 px** error (and real Dhaka 18.0 m OSM to 0 px), lifting DINOv3 to **47.8% P@1 / 37.6% P@5** |
-| **Cross-Sensor Transfer & Map Updating** | Zero-shot 4-date roof-history probing on **0.5 m WorldView-2** (128 Chengdu TSCD sites) reaches **92.5% top-1% precision / 0.682 AP** (+52.5 pts over native 0.5 m DINOv3-Siamese-CD at 40.0% / 0.316 AP); **2.0×** higher 12-month automated map-updating coverage (**26.9%** vs. 13.2%) |
-| **Wide-Area Deployment Efficiency** | Only **5.3 ms/image** in-memory state overhead (RTX 4090) and down to **0.23 MB per 18.0 km² tile** (**12.9 GB** for $10^6\text{ km}^2$ global urban land — **810× smaller** than ResNet-18 FP16 caches, **243× smaller** than DINOv3 FP16 caches) |
+| **Cross-Sensor Transfer & Map Updating** | Zero-shot 4-date pixel roof-history probing on **0.5 m WorldView-2** (128 Chengdu TSCD sites, seed 0) reaches **92.5% top-1% precision / 0.682 AP** (+52.5 points over fixed-$1\times$ 0.5 m DINOv3-Siamese-CD at 40.0% / 0.316 AP); **2.0×** higher 12-month automated map-updating coverage (**26.9%** vs. 13.2%) |
+| **Wide-Area Deployment Efficiency** | Decoupled operating tiers (ResNet-18): **5.3 ms/image** in-memory RAM state overhead (**14.7 MB/tile**), recommended lossless-equivalent JPEG-95 at **1.46 MB/tile** (**81.1 GB** per $10^6\text{ km}^2$ urban land, 39.5 ms I/O), or extreme archival **0.23 MB/tile** (**12.9 GB** per $10^6\text{ km}^2$ — **810× smaller** than ResNet-18 FP16 caches and **432× smaller** than full-tile $1\times$ DINOv3 FP16 caches) |
 
 ---
 
@@ -144,7 +144,7 @@ top_k_outlines = result["top_k_ids"]
 | :--- | :---: | :---: | :---: | :---: |
 | ResNet-18 FP16 feature cache ($J=3$) | 188.7 MB | 10.5 TB | 1× | — |
 | Per-place adapted weights (full copy) | 106.4 MB | 5.9 TB | 1.8× | — |
-| DINOv3 FP16 feature cache ($J=3$) | 56.6 MB | 3.1 TB | 3.3× | — |
+| DINOv3 FP16 feature cache ($J=3$, full $1\times$ tile) | 100.7 MB | 5.6 TB | 1.9× | — |
 | RevisitMem — Lossless archive (sparse + WebP-LL) | 3.64 MB | 201.8 GB | 52× smaller | 40.8% / 32.8% |
 | RevisitMem — Compact (sparse + JPEG-95) | 1.46 MB | 81.1 GB | 129× smaller | 40.8% / 32.7% |
 | **RevisitMem — Extreme (1-bit + WebP-50)** | **0.23 MB** | **12.9 GB** | **810× smaller** | **42.7% / 31.2%** |
