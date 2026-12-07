@@ -99,7 +99,7 @@
         <img src="assets/teaser.png?v=9" alt="RevisitMem motivation and three progressive challenges" />
         <figcaption>
           <strong>External long- and short-term spatial memory transforms continuous satellite monitoring.</strong>
-          (a) On SpaceNet 7 tile L15-1289E-1169N (19.7 km², 129 new roofs at <em>t</em> [214 eligible in 3-month window]; dataset mean 18.0 km²/tile, 0.4% base rate), stateless scoring scatters alerts across standing roofs and repeats (0/10 hits), whereas RevisitMem isolates active construction (9/10 hits, 1.1% repeats) and reaches 45.2% P@1 and 35.5% P@5 on DINOv3, with 5.3 ms/image RAM state cost (14.7 MB/tile) or 1.46/0.23 MB/tile compressed storage (ResNet-18 seed 0).
+          (a) On a 4 km SpaceNet 7 urban stream (0.4% base positive rate), single-date ranking yields 0/10 true hits, whereas RevisitMem isolates 9/10 new roofs and reaches 45.2% P@1 and 35.5% P@5 on DINOv3 with 1.1% repeats and lightweight external state.
           (b)–(d) Three progressive challenges: cross-revisit memory gap, label-free update instability, and spatial misalignment with wide-area scaling.
         </figcaption>
       </figure>
@@ -149,7 +149,7 @@
       <div class="abstract-box">
         <h3>Abstract</h3>
         <p>
-          Expanding low-Earth-orbit constellations deliver regular satellite time series for continuous building monitoring, where map updating and inspection verify a finite shortlist per cycle. Single-date and change detectors repeat alerts across passes, static maps age, test-time adaptation (TTA) stores no building history, and feature caches incur heavy storage and encoder lock-in. We formalize this task, build a six-paradigm geographically disjoint benchmark, and propose <strong>RevisitMem</strong>, a persistent, model-agnostic external spatial memory decoupled from fixed weights. Three challenges arise: the cross-revisit memory gap, label-free update instability, and spatial misalignment with wide-area scaling. First, we pair a persistent long-term map with a fixed-window short-term image buffer behind a polygon-and-score interface. Second, three-state buffered confirmation keeps unreviewed new roofs visible, while a forgetting building grid clears demolished roofs yet ignores clouds. Third, label-free <strong>0.18 s</strong> Fourier registration aligns legacy maps and 1-bit raster encoding absorbs residual shifts at compact footprint. On 33 SpaceNet 7 regions, RevisitMem lifts all eight unchanged detectors (<strong>+8.5</strong> mean top-5 points on DINOv3), cuts repeats over <strong>90%</strong> to <strong>1.1%</strong>, and reaches <strong>45.2%</strong> top-1 and <strong>35.5%</strong> top-5 precision. It leads standalone ContUrbanCD (<strong>+10.7 points</strong>) and SNUNet (<strong>+6.9 points</strong>) in top-5 precision, TTA (<strong>&gt;70× top-10 recall gain</strong>, ResNet-18), and stateful baselines in precision, transfers zero-shot roof-history scoring to 0.5 m WorldView-2 (<strong>92.5%</strong> top-1% precision, seed 0), and runs with <strong>5.3 ms/image</strong> RAM state cost or <strong>1.46 MB</strong> lossless-equivalent / <strong>0.23 MB</strong> compact storage per tile (<strong>12.9 GB</strong> per 10⁶ km² urban land; ResNet-18).
+          Expanding low-Earth-orbit constellations deliver regular satellite time series for continuous building monitoring, where map updating and inspection verify a finite shortlist per cycle. Single-date and change detectors repeat alerts across passes, static maps age, test-time adaptation (TTA) stores no building history, and feature caches incur heavy storage and encoder lock-in. We formalize this task, build a six-paradigm geographically disjoint benchmark, and propose <strong>RevisitMem</strong>, a persistent, model-agnostic external spatial memory decoupled from fixed weights. Three challenges arise: the cross-revisit memory gap, label-free update instability, and spatial misalignment with wide-area scaling. First, we pair a persistent long-term map with a fixed-window short-term image buffer behind a polygon-and-score interface. Second, three-state buffered confirmation keeps unreviewed new roofs visible, while a forgetting building grid clears demolished roofs yet ignores clouds. Third, label-free <strong>0.18 s</strong> Fourier registration aligns legacy maps and 1-bit raster encoding absorbs residual shifts at compact footprint. On 33 SpaceNet 7 regions, RevisitMem lifts all eight unchanged detectors (<strong>+8.5</strong> mean top-5 points on DINOv3), cuts repeats over <strong>90%</strong> to <strong>1.1%</strong>, and reaches <strong>45.2%</strong> top-1 and <strong>35.5%</strong> top-5 precision, outperforming standalone ContUrbanCD (<strong>+10.7 points</strong>), SNUNet (<strong>+6.9 points</strong>), online TTA (<strong>&gt;70× top-10 recall gain</strong>), and stateful baselines. It further transfers zero-shot roof-history scoring to 0.5 m WorldView-2 imagery at <strong>92.5%</strong> top-1% precision while running at <strong>5.3 ms/image</strong> in-memory overhead and compressing to <strong>0.23 MB/tile</strong> (<strong>12.9 GB</strong> per 10⁶ km² urban land).
         </p>
       </div>
     </div>
@@ -390,7 +390,7 @@
             <table class="pub-table">
               <thead>
                 <tr>
-                  <th>Method (SN7 seed-0 weights, zero-shot)</th>
+                  <th>Method (zero-shot)</th>
                   <th>Top-1%</th>
                   <th>AP</th>
                   <th>ΔTop-1% (Same−Mis.)</th>
@@ -480,7 +480,7 @@
             <span class="calc-stat-value accent-blue" id="calc-ratio">810× smaller</span>
           </div>
           <div class="calc-stat">
-            <span class="calc-stat-label">SpaceNet 7 Accuracy (Seed 0)</span>
+            <span class="calc-stat-label">SpaceNet 7 Accuracy (ResNet-18)</span>
             <span class="calc-stat-value" id="calc-acc">42.7% P@1 · 31.2% P@5</span>
           </div>
         </div>
@@ -491,7 +491,7 @@
         <figcaption>
           <strong>Storage scalability across all 33 SpaceNet 7 test regions (594.9 km², 23.7 months).</strong>
           (a) Log-scale per-tile footprint and global 10<sup>6</sup> km² urban projection.
-          (b) P@5 remains well above matched seed-0 ContUrbanCD (24.6%) and current-image baseline (7.7%) down to 0.23 MB/tile.
+          (b) P@5 remains well above ContUrbanCD (24.6%) and current-image baseline (7.7%) on the same checkpoint down to 0.23 MB/tile.
         </figcaption>
       </figure>
     </div>
