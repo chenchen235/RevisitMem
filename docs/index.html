@@ -97,12 +97,12 @@
 
       <!-- Teaser Card -->
       <figure class="figure-card teaser-card">
-        <img src="assets/teaser.png?v=13" alt="RevisitMem new online Top-K building monitoring task, paradigm shift, and three progressive challenges" />
+        <img src="assets/teaser.png?v=14" alt="RevisitMem paradigm shift and three progressive challenges" />
         <figcaption>
-          <strong>New task formulation, paradigm shift, and three progressive challenges of continuous online satellite building monitoring.</strong>
-          (a) (1) Under regular satellite revisits (~6,300 roofs/pass, 0.4% new), finite human review capacity permits only a Top-<em>K</em> shortlist <em>&#8475;<sub>t</sub></em> per pass; ground-truth new roofs born at <em>t</em><sub>0</sub> match 1-to-1 (IoU &gt; 0.25) within a three-pass timely window and are removed once alerted so re-alerts count as repeats (P@<em>K</em>, R@<em>K</em>).
-          (2) Existing paradigms bury rare builds or repeat alerts (16.4%–39.3%), whereas RevisitMem externalizes persistent state outside fixed weights to lift 8/8 unchanged detectors (0/10 to 9/10 hits in Fig.&nbsp;3).
-          (3) On 33 SpaceNet&nbsp;7 regions (DINOv3), RevisitMem reaches 45.2% P@1 / 35.5% P@5 with 1.1% repeats.
+          <strong>Paradigm shift and three progressive challenges of continuous online satellite building monitoring.</strong>
+          (a) (1) Regular satellite revisits contain ~6,300 standing roofs per pass with only 0.4% (~26) newly constructed, forcing a finite Top-<em>K</em> review shortlist <em>&#8475;<sub>t</sub></em> (protocol detailed below).
+          (2) Existing paradigms bury rare builds or waste 16.4%–39.3% of review slots on repeats, whereas RevisitMem externalizes persistent state (<em>&#8499;, &#8496;</em>) outside fixed weights to lift 8/8 unchanged detectors with zero retraining (0/10 to 9/10 hits in Fig.&nbsp;4).
+          (3) On 33 SpaceNet&nbsp;7 regions (DINOv3), RevisitMem reaches 45.2% P@1 and 35.5% P@5 with 1.1% repeats and compact external state.
           (b)–(d) Three challenges addressed by RevisitMem: the cross-revisit memory gap, label-free update instability, and spatial misalignment with wide-area scaling.
         </figcaption>
       </figure>
@@ -148,6 +148,16 @@
           </p>
         </article>
       </div>
+
+      <figure class="figure-card" style="margin-top: 2rem;">
+        <img src="assets/task_protocol.png?v=1" alt="Continuous online top-K building monitoring protocol, dynamic GT pool, and cross-pass synergy" />
+        <figcaption>
+          <strong>Continuous online top-<em>K</em> building monitoring protocol and ranking rationale (Fig.&nbsp;2).</strong>
+          (a) Without test-time labels, ~6,300 mixed candidates are triaged by (<em>n<sub>t</sub>, q&middot;p</em>) into a priority review queue spanning high-cost field dispatch/auto-ingest (<em>K</em>=1), rapid analyst triage (<em>K</em>=5), and monthly map updating (<em>K</em>=10), alongside <em>K</em>=100 and quota-free AP.
+          (b) All 18,787 first-appearance persistent SpaceNet&nbsp;7 building IDs form the full dynamic ground-truth pool <em>&#8492;<sub>g</sub></em> (unranked and never truncated to <em>K</em>); each roof born at <em>t</em><sub>0</sub> matches 1-to-1 (IoU &gt; 0.25) within three passes and is removed once alerted so re-alerts count as repeats.
+          (c) When monthly builds (~26) exceed <em>K</em>=10, confidence ranking alerts and locks the clearest 10 roofs in <em>&#8499;<sub>t<sub>0</sub></sub></em> while buffered confirmation <em>&#119983;<sub>t<sub>0</sub></sub></em> preserves emerging roofs for clean recovery in pass <em>t</em><sub>0</sub>+1.
+        </figcaption>
+      </figure>
 
       <div class="abstract-box">
         <h3>Abstract</h3>
