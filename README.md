@@ -11,7 +11,7 @@
 *Persistent, model-agnostic external long- and short-term spatial memory decoupled from fixed neural weights for continuous satellite building monitoring.*
 
 <p align="center">
-  <img src="assets/teaser.png" alt="RevisitMem motivation and three progressive challenges" width="100%">
+  <img src="assets/teaser.png" alt="RevisitMem new task formulation, online top-K protocol, and paradigm shift on real SpaceNet 7 scenes" width="100%">
 </p>
 
 </div>

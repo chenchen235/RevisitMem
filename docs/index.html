@@ -97,13 +97,11 @@
 
       <!-- Teaser Card -->
       <figure class="figure-card teaser-card">
-        <img src="assets/teaser.png?v=16" alt="RevisitMem paradigm shift and three progressive challenges" />
+        <img src="assets/teaser.png?v=17" alt="RevisitMem new task formulation, online top-K protocol, and paradigm shift on real SpaceNet 7 scenes" />
         <figcaption>
-          <strong>Paradigm shift and three progressive challenges of continuous online satellite building monitoring.</strong>
-          (a) (1) Regular satellite revisits contain ~6,300 standing roofs per pass with only 0.4% (~26) newly constructed, forcing a finite Top-<em>K</em> review shortlist <em>&#8475;<sub>t</sub></em> (protocol detailed below).
-          (2) Existing paradigms bury rare builds or waste 16.4%–39.3% of review slots on repeats, whereas RevisitMem externalizes persistent state (<em>&#8499;, &#8496;</em>) outside fixed weights to lift 8/8 unchanged detectors with zero retraining (0/10 to 9/10 hits in Fig.&nbsp;4).
-          (3) On 33 SpaceNet&nbsp;7 regions (DINOv3), RevisitMem reaches 45.2% P@1 and 35.5% P@5 with 1.1% repeats and compact external state.
-          (b)–(d) Three challenges addressed by RevisitMem: the cross-revisit memory gap, label-free update instability, and spatial misalignment with wide-area scaling.
+          <strong>New task formulation and paradigm shift for continuous online satellite building monitoring (Fig.&nbsp;1).</strong>
+          (a) New task and online top-<em>K</em> evaluation protocol: from a causal revisit stream (~6,300 roofs/pass, 0.4% new), a causal monitor emits a ranked shortlist <em>&#8475;<sub>t</sub></em> bounded by human review capacity (<em>K</em>=1 field/auto-ingest, <em>K</em>=5 analyst triage, <em>K</em>=10 monthly map update; <em>K</em>=100/AP check full ranking); all 18,787 first-appearance persistent SpaceNet&nbsp;7 IDs form the full dynamic ground-truth pool <em>&#8492;<sub>g</sub></em> (unranked, never truncated to <em>K</em>), where 1-to-1 matching (IoU &gt; 0.25) within three passes removes each hit once so re-alerts count as repeats (P@<em>K</em>, R@<em>K</em>).
+          (b) Paradigm shift on real SpaceNet&nbsp;7 scenes: single-date segmentation buries rare new roofs (8.3% P@5) and stateless detectors repeat alerts (16.4%–39.3%), whereas RevisitMem externalizes persistent state (<em>&#8499;, &#8496;</em>) to lift 8/8 unchanged detectors with zero retraining (0/10 to 9/10 hits in Fig.&nbsp;4), reaching 45.2% P@1, 35.5% P@5, and 1.1% repeats on DINOv3.
         </figcaption>
       </figure>
     </div>
@@ -150,12 +148,12 @@
       </div>
 
       <figure class="figure-card" style="margin-top: 2rem;">
-        <img src="assets/task_protocol.png?v=3" alt="Continuous online top-K building monitoring protocol, dynamic GT pool, and cross-pass synergy" />
+        <img src="assets/challenges.png?v=1" alt="Three progressive challenges of building persistent external spatial memory" />
         <figcaption>
-          <strong>Continuous online top-<em>K</em> building monitoring protocol and ranking rationale (Fig.&nbsp;2).</strong>
-          (a) Without test-time labels, ~6,300 mixed candidates are triaged by (<em>n<sub>t</sub>, q&middot;p</em>) into a priority review queue spanning high-cost field dispatch/auto-ingest (<em>K</em>=1), rapid analyst triage (<em>K</em>=5), and monthly map updating (<em>K</em>=10), alongside <em>K</em>=100 and quota-free AP.
-          (b) All 18,787 first-appearance persistent SpaceNet&nbsp;7 building IDs form the full dynamic ground-truth pool <em>&#8492;<sub>g</sub></em> (unranked and never truncated to <em>K</em>); each roof born at <em>t</em><sub>0</sub> matches 1-to-1 (IoU &gt; 0.25) within three passes and is removed once alerted so re-alerts count as repeats.
-          (c) When monthly builds (~26) exceed <em>K</em>=10, confidence ranking alerts and locks the clearest 10 roofs in <em>&#8499;<sub>t<sub>0</sub></sub></em> while buffered confirmation <em>&#119983;<sub>t<sub>0</sub></sub></em> preserves emerging roofs for clean recovery in pass <em>t</em><sub>0</sub>+1.
+          <strong>Three progressive challenges of building persistent external spatial memory (Fig.&nbsp;2).</strong>
+          (a) Cross-revisit memory gap: single-pass masks drop standing roofs under cloud cover, causing post-cloud amnesia repeats when clear sky returns.
+          (b) Label-free update instability: immediate writing marks unreviewed new roofs ranked below <em>K</em> as old background in <em>&#8499;<sub>t</sub></em>, while append-only maps retain stale footprints after demolition and block rebuilding alerts.
+          (c) Spatial misalignment and scaling: legacy external maps carry multi-pixel cross-source offsets (16&nbsp;m Las Vegas example), while monthly revisits retain &plusmn;1–3&nbsp;px co-registration residuals.
         </figcaption>
       </figure>
 
