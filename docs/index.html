@@ -97,11 +97,13 @@
 
       <!-- Teaser Card -->
       <figure class="figure-card teaser-card">
-        <img src="assets/teaser.png?v=12" alt="RevisitMem new task formulation and three progressive challenges" />
+        <img src="assets/teaser.png?v=13" alt="RevisitMem new online Top-K building monitoring task, paradigm shift, and three progressive challenges" />
         <figcaption>
-          <strong>External long- and short-term spatial memory transforms continuous satellite monitoring.</strong>
-          (a) On a 4 km SpaceNet 7 urban stream (0.4% base positive rate), a monthly ResNet-18 example shows single-date ranking yielding 0/10 true hits versus 9/10 for RevisitMem, while 33-region DINOv3 evaluation reaches 45.2% P@1 and 35.5% P@5 with 1.1% repeats and lightweight external state.
-          (b)–(d) Three progressive challenges: cross-revisit memory gap, label-free update instability, and spatial misalignment with wide-area scaling.
+          <strong>New task formulation, paradigm shift, and three progressive challenges of continuous online satellite building monitoring.</strong>
+          (a) (1) Under regular satellite revisits (~6,300 roofs/pass, 0.4% new), finite human review capacity permits only a Top-<em>K</em> shortlist <em>&#8475;<sub>t</sub></em> per pass; ground-truth new roofs born at <em>t</em><sub>0</sub> match 1-to-1 (IoU &gt; 0.25) within a three-pass timely window and are removed once alerted so re-alerts count as repeats (P@<em>K</em>, R@<em>K</em>).
+          (2) Existing paradigms bury rare builds or repeat alerts (16.4%–39.3%), whereas RevisitMem externalizes persistent state outside fixed weights to lift 8/8 unchanged detectors (0/10 to 9/10 hits in Fig.&nbsp;3).
+          (3) On 33 SpaceNet&nbsp;7 regions (DINOv3), RevisitMem reaches 45.2% P@1 / 35.5% P@5 with 1.1% repeats.
+          (b)–(d) Three challenges addressed by RevisitMem: the cross-revisit memory gap, label-free update instability, and spatial misalignment with wide-area scaling.
         </figcaption>
       </figure>
     </div>
