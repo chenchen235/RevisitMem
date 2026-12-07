@@ -24,13 +24,13 @@
 
 | Dimension | Key Result |
 | :--- | :--- |
-| **Accuracy (SpaceNet 7, 33 Regions)** | **45.2% P@1** & **35.5% P@5** with DINOv3 (+27.1 pts over single-image ranking, **+10.7 pts** over ContUrbanCD, **+6.9 pts** over SNUNet, **>70×** larger gain than online TTA) |
+| **Accuracy (SpaceNet 7, 33 Regions)** | **45.2% P@1** & **35.5% P@5** with DINOv3 (over **85×** above the 0.4% base rate; +27.1 pts over single-image ranking, **+10.7 pts** over ContUrbanCD, **+6.9 pts** over SNUNet; online TTA shifts ResNet-18 R@10 by at most **0.15 pts** vs. **+10.97 pts** from external memory, with all four TTA 95% CIs spanning zero) |
 | **Repeat-Alert Elimination** | Cuts repeat false alarms by **>90%** (39.3% single-date / 16.4% ContUrbanCD → **1.1%**) |
 | **Plug-In Generality** | Attaching the cumulative long-term map lifts **8 / 8** unchanged detectors on both ResNet-18 (+5.5 P@5) and DINOv3 (**+8.5 P@5** mean gain) without retraining |
 | **Evidence-Guided Online Updating** | **Three-state buffered confirmation (1,2,3)** protects unreviewed new roofs from premature background marking (up to **47.8% P@1 / 36.9% P@5** on ContUrbanCD); **forgetting building grid** clears **85.1%–85.5%** of real demolitions with **0.0%** cloud forgetting |
-| **Legacy-Map Reuse (0.18 s FFT)** | Cold-start already beats static 2017 OSM (+7.1 P@5) and static 100% maps (+3.8 P@5); label-free **0.18 s Fourier registration** snaps 16 m shifted maps to **0.03 px** error (and real Dhaka 18.0 m OSM to 0 px), lifting DINOv3 to **47.8% P@1 / 37.6% P@5** |
-| **Cross-Sensor Transfer & Map Updating** | Zero-shot 4-date roof-history scoring on **0.5 m WorldView-2** (128 Chengdu TSCD sites) reaches **92.5% top-1% precision / 0.682 AP** (+52.5 points over fixed-$1\times$ 0.5 m DINOv3-Siamese-CD at 40.0% / 0.316 AP); **2.0×** higher 12-month automated map-updating coverage (**26.9%** vs. 13.2%) |
-| **Wide-Area Deployment Efficiency** | Decoupled operating tiers (ResNet-18): **5.3 ms/image** in-memory RAM state overhead (**14.7 MB/tile**), recommended lossless-equivalent JPEG-95 at **1.46 MB/tile** (**81.1 GB** per $10^6\text{ km}^2$ urban land, 39.5 ms I/O), or extreme archival **0.23 MB/tile** (**12.9 GB** per $10^6\text{ km}^2$ — **810× smaller** than ResNet-18 FP16 caches and **432× smaller** than full-tile $1\times$ DINOv3 FP16 caches) |
+| **Legacy-Map Reuse (0.18 s FFT)** | Cold-start already beats static 2017 OSM (+7.1 P@5) and static 100% maps (+3.8 P@5); label-free **0.18 s Fourier registration** snaps 16 m shifted maps to **0.03 px** error (and real Dhaka 18.0 m OSM to 0 px), lifting DINOv3 to **47.9% P@1 / 37.6% P@5** |
+| **Cross-Sensor Transfer & Map Updating** | Zero-shot cross-sensor 4-date roof-history localization on **0.5 m WorldView-2** (128 Chengdu TSCD sites) reaches **92.5% top-1% precision / 0.682 AP** (+52.5 points over fixed-$1\times$ 0.5 m DINOv3-Siamese-CD at 40.0% / 0.316 AP); **2.0×** higher 12-month automated map-updating coverage (**26.9%** vs. 13.2%) |
+| **Wide-Area Deployment Efficiency** | Decoupled operating tiers (ResNet-18): **5.3 ms/image** in-memory RAM state overhead (**14.7 MB/tile**), recommended near-lossless JPEG-95 at **1.46 MB/tile** (**81.1 GB** per $10^6\text{ km}^2$ urban land, 39.5 ms I/O), or extreme archival **0.23 MB/tile** (**12.9 GB** per $10^6\text{ km}^2$ — **810× smaller** than ResNet-18 FP16 caches and **432× smaller** than full-tile $1\times$ DINOv3 FP16 caches) |
 
 ---
 
@@ -148,7 +148,7 @@ top_k_outlines = result["top_k_ids"]
 | RevisitMem — Lossless archive (sparse + WebP-LL) | 3.64 MB | 201.8 GB | 52× smaller | 40.8% / 32.8% |
 | RevisitMem — Compact (sparse + JPEG-95) | 1.46 MB | 81.1 GB | 129× smaller | 40.8% / 32.7% |
 | **RevisitMem — Extreme (1-bit + WebP-50)** | **0.23 MB** | **12.9 GB** | **810× smaller** | **42.7% / 31.2%** |
-| Long-term map $\mathcal{M}_T$ alone (1-bit binary) | **31.7 KB** | **1.8 GB** | — | — |
+| Long-term map $B_T$ alone (1-bit binary) | **31.7 KB** | **1.8 GB** | — | — |
 
 ---
 
