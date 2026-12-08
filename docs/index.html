@@ -97,7 +97,7 @@
 
       <!-- Teaser Card -->
       <figure class="figure-card teaser-card">
-        <img src="assets/teaser.png?v=25" alt="RevisitMem unified paradigm comparison, external spatial memory, and SpaceNet 7 proof" />
+        <img src="assets/teaser.png?v=26" alt="RevisitMem unified paradigm comparison, external spatial memory, and SpaceNet 7 proof" />
         <figcaption>
           <strong>Paradigm shift and proof for continuous online top-<em>K</em> building monitoring (Fig.&nbsp;1).</strong>
           Left: unlike single-date segmentation (burying 0.4% new roofs) and stateless change detection (16.4%–39.3% repeats), <em>RevisitMem</em> wraps an unchanged detector with persistent external spatial memory (<em>&#8499;<sub>t&minus;1</sub>, &#8496;<sub>t&minus;1</sub></em>) via compact <em>Read/Update</em> operations (<em>O</em>(1) space, 0.23&nbsp;MB/tile, 0.18&nbsp;s alignment), cutting repeats to 1.1%.
@@ -148,7 +148,7 @@
       </div>
 
       <figure class="figure-card" style="margin-top: 2rem;">
-        <img src="assets/challenges.png?v=3" alt="Three progressive challenges of building persistent external spatial memory" style="max-width: 560px; margin: 0 auto;" />
+        <img src="assets/challenges.png?v=4" alt="Three progressive challenges of building persistent external spatial memory" style="max-width: 560px; margin: 0 auto;" />
         <figcaption>
           <strong>Three progressive challenges of building persistent external spatial memory (Fig.&nbsp;2).</strong>
           (a) Cross-revisit memory gap: single-pass masks drop standing roofs under cloud cover, causing post-cloud amnesia repeats when clear sky returns.
@@ -178,7 +178,7 @@
       </div>
 
       <figure class="figure-card">
-        <img src="assets/framework.png?v=14" alt="RevisitMem external long- and short-term spatial memory architecture" />
+        <img src="assets/framework.png?v=15" alt="RevisitMem external long- and short-term spatial memory architecture" />
         <figcaption>
           <strong>RevisitMem overview during revisit <em>t</em>.</strong>
           Replaceable fixed-weight neural backbones (building extractor, change scorer) interface with three external memory stages: external long- and short-term spatial memory (persistent map <em>𝓜<sub>t−1</sub>/𝓣<sub>t−1</sub>/B<sub>t−1</sub>/L<sub>t−1</sub></em>, fixed-window buffer <em>𝓔<sub>t−1</sub></em>, multi-revisit pooling, footprint matching with optional +1 px lookup dilation, known-building filter, and two-tier priority ranking), legacy-map FFT registration with undilated 1-bit storage <em>B<sub>t</sub></em>, and evidence-guided online memory updating via three-state buffered confirmation or a forgetting building grid.
@@ -498,7 +498,7 @@
       </div>
 
       <figure class="figure-card">
-        <img src="assets/storage.png?v=12" alt="Per-place storage scalability and precision-storage trade-off" />
+        <img src="assets/storage.png?v=13" alt="Per-place storage scalability and precision-storage trade-off" />
         <figcaption>
           <strong>Storage scalability across all 33 SpaceNet 7 test regions (594.9 km², 23.7 months).</strong>
           (a) Log-scale per-tile footprint and global 10<sup>6</sup> km² urban projection.
@@ -517,7 +517,7 @@
       </div>
 
       <figure class="figure-card">
-        <img src="assets/qualitative_sn7.png?v=9" alt="Four-method qualitative comparison on SpaceNet 7" />
+        <img src="assets/qualitative_sn7.png?v=10" alt="Four-method qualitative comparison on SpaceNet 7" />
         <figcaption>
           <strong>Four consecutive monthly PlanetScope acquisitions (SpaceNet 7 region L15-1289E-1169N).</strong>
           Current-image baseline (0/10), ContUrbanCD (6/10, 2 repeats), and FC-Siam-diff (8/10, rank-1 repeat) waste review slots on previously flagged structures, while RevisitMem achieves 9/10 correct with zero repeats (57/240 across all scored months).
@@ -525,7 +525,7 @@
       </figure>
 
       <figure class="figure-card">
-        <img src="assets/qualitative_tscd.png?v=12" alt="Zero-shot WorldView-2 TSCD transfer" />
+        <img src="assets/qualitative_tscd.png?v=13" alt="Zero-shot WorldView-2 TSCD transfer" />
         <figcaption>
           <strong>Zero-shot cross-sensor transfer from 4 m PlanetScope to 0.5 m WorldView-2 (Chengdu TSCD).</strong>
           Without retraining or tuning, reading same-location history accurately localizes newly constructed building complexes matching ground truth, whereas reading mismatched-location history yields spurious clutter.
@@ -533,7 +533,7 @@
       </figure>
 
       <figure class="figure-card">
-        <img src="assets/ablation.png?v=11" alt="Ablation, look-back synergy, threshold sensitivity and per-region scatter" />
+        <img src="assets/ablation.png?v=12" alt="Ablation, look-back synergy, threshold sensitivity and per-region scatter" />
         <figcaption>
           <strong>Mechanism ablations and look-back synergy.</strong>
           (a) Error composition across ablations and FFT-aligned legacy-map warm-start.
@@ -544,7 +544,7 @@
       </figure>
 
       <figure class="figure-card">
-        <img src="assets/curves.png?v=11" alt="Operating curves across review quotas K=1 to 100" />
+        <img src="assets/curves.png?v=12" alt="Operating curves across review quotas K=1 to 100" />
         <figcaption>
           <strong>Operating curves across review quotas <em>K</em> = 1 to 100.</strong>
           RevisitMem leads precision across all practical human-review quotas (<em>K</em> ≤ 20, shaded) and extends three-month detection rate to 41.4% R@100 with DINOv3.
